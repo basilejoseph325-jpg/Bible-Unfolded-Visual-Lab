@@ -1,0 +1,386 @@
+--- LIVE hideAll
+
++++ TEST hideAll
+
+@@ -1 +1 @@
+
+-function hideAll(){['home','modes','journey','levels','episodes','gallery','play','bu3857-screen','crossword-screen','cross-pick','watch-pick','watch-player','rewards','bu3857-screen','btn3926-home','btn3926-play'].forEach(id=>$(id).hidden=true);}
++function hideAll(){for(const id of ['bu3864-modal-layer','bu3863-dialog-layer','bu3898-scripture-layer']){const layer=document.getElementById(id);if(layer){if(layer.buClose)layer.buClose();else layer.remove();}}['home','modes','journey','levels','episodes','gallery','play','bu3857-screen','crossword-screen','cross-pick','watch-pick','watch-player','rewards','bu3857-screen','btn3926-home','btn3926-play'].forEach(id=>$(id).hidden=true);}
+--- LIVE bu3857ReadSave
+
++++ TEST bu3857ReadSave
+
+@@ -0,0 +1,6 @@
+
++function bu3857ReadSave(key){
++ for(const candidate of [key,key+'-recovery-v1']){
++  try{const value=JSON.parse(localStorage.getItem(candidate)||'null');if(value&&typeof value==='object'&&!Array.isArray(value))return value;}catch(_){}
++ }
++ return {};
++}
+--- LIVE bu3857Save
+
++++ TEST bu3857Save
+
+@@ -4,7 +4,11 @@
+
+  try{
+     const isGenesis=BU_GENESIS_IDS.includes(bu3857State.book);
+     const ids=isGenesis?BU_GENESIS_IDS:BU3857_IDS;
+-    const only=Object.fromEntries(ids.filter(id=>!!bu3857Saved[id]).map(id=>[id,bu3857Saved[id]]));
+-    localStorage.setItem(isGenesis?BU_GENESIS_KEY:BU3857_KEY,JSON.stringify(only));
+-  }catch(e){console.warn('Adventure checkpoint save unavailable',e)}
++    const key=isGenesis?BU_GENESIS_KEY:BU3857_KEY;
++    const only={...bu3857ReadSave(key),...Object.fromEntries(ids.filter(id=>!!bu3857Saved[id]).map(id=>[id,bu3857Saved[id]]))};
++    const json=JSON.stringify(only);localStorage.setItem(key,json);
++    if(localStorage.getItem(key)!==json)throw Error('Adventure checkpoint verification failed');
++    try{localStorage.setItem(key+'-recovery-v1',json)}catch(_){}
++    bu3857SaveFailed=false;return true;
++  }catch(e){console.warn('Adventure checkpoint save unavailable',e);if(!bu3857SaveFailed)notify('Your Story progress could not be saved. Keep this page open and try again.');bu3857SaveFailed=true;return false;}
+ }
+--- LIVE bu3857Open
+
++++ TEST bu3857Open
+
+@@ -1,8 +1,19 @@
+
+ function bu3857Open(id,fromStart=false){
+  const ch=bu3857Chapter(id);if(!ch)return;
+  const old=bu3857Saved[id]||{};
+- let pos=fromStart?0:Math.min(Math.max(0,Number(old.step)||0),ch.discoveries.length-1);
++ if(!old.hints||typeof old.hints!=='object'||Array.isArray(old.hints))old.hints={};
++ for(const d of ch.discoveries){
++  const word=BU_HQ_WORDS[d.id],max=word&&!['genesis_ep10','genesis_ep11'].includes(id)?2+word.answer.length:3;
++  const safe=n=>Number.isFinite(Number(n))?Math.max(0,Math.trunc(Number(n))):0;
++  old.hints[d.id]=Math.min(max,Math.max(safe(old.hints[d.id]),safe(economy.hints['story-assist-v1:'+id+':'+d.id])));
++  const work=old.work?.[d.id],array=['order_cards','route_trace','find_hotspots','doorframe_trace'].includes(d.interaction.type);
++  if(work!==undefined&&(!work||typeof work!=='object'||Array.isArray(work)!==array))delete old.work[d.id];
++ }
++ if(bu3857State&&bu3857State.book!==id)bu3857Save();
++ for(const key of ['solved','revealed','hints','work'])if(!old[key]||typeof old[key]!=='object'||Array.isArray(old[key]))old[key]={};
++ let pos=fromStart?0:Math.min(Math.max(0,Math.trunc(Number(old.step)||0)),ch.discoveries.length-1);
+  bu3857State={book:id,step:pos,complete:!fromStart&&!!old.complete,wasComplete:!!old.complete||!!completedChapters[id],solved:fromStart?{}:{...(old.solved||{})},revealed:{...(old.revealed||{})},hints:{...(old.hints||{})},work:!fromStart&&old.work&&typeof old.work==='object'?JSON.parse(JSON.stringify(old.work)):{},pick:null,feedback:''};
++ for(const d of ch.discoveries)if(economy.earned.includes('story-reveal-'+id+'-'+d.id))bu3857State.revealed[d.id]=true;
+  if(fromStart){bu3857State.complete=false;bu3857State.work={}}
+  closeMenu();closeDialog();hideAll();$('bu3857-screen').hidden=false;lastHub='episodes';
+  document.title='Bible Unfolded · '+ch.title;syncMusic();bu3857Render();
+--- LIVE buHQUpdate
+
++++ TEST buHQUpdate
+
+@@ -1,6 +1,8 @@
+
+ function buHQUpdate(){const screen=document.getElementById('bu3857-screen');if(!screen)return;
+  const entry=BU_HQ_WORDS[bu3857Current()?.id];if(!entry)return;const letters=buHQShuffle(entry.answer,bu3857Current().id);
+- screen.querySelectorAll('[data-buhq]').forEach(b=>b.classList.toggle('picked',buHQPath.includes(+b.dataset.buhq)));
++ const count=buHQHintLetters[bu3857Current().id]||0,used=new Set();
++ for(let n=0;n<count;n++){const i=letters.findIndex((x,i)=>x.ch===entry.answer[n]&&!used.has(i));if(i>=0)used.add(i);}
++ screen.querySelectorAll('[data-buhq]').forEach(b=>{b.classList.toggle('picked',buHQPath.includes(+b.dataset.buhq));b.classList.toggle('bu-story-guided-letter',used.has(+b.dataset.buhq));b.setAttribute('aria-label','Letter '+b.textContent+(used.has(+b.dataset.buhq)?', revealed hint letter':''));});
+  screen.querySelectorAll('.buhq-slots span').forEach((el,i)=>el.textContent=buHQPath[i]===undefined?(entry.answer[i]&&i<(buHQHintLetters[bu3857Current().id]||0)?entry.answer[i]:'·'):letters[buHQPath[i]].ch);
+  const line=screen.querySelector('#buhq-trail-line');if(line){
+   const selected=buHQPath.map(i=>screen.querySelector('[data-buhq="'+i+'"]')).filter(Boolean);
+--- LIVE buHQPick
+
++++ TEST buHQPick
+
+@@ -3,6 +3,7 @@
+
+  if(buHQPath.length===entry.answer.length){const actual=buHQPath.map(i=>buHQShuffle(entry.answer,d.id)[i].ch).join('');
+   if(actual===entry.answer){try{window.bu3822FinishTrace?.(document.getElementById('buhq-wheel'))}catch(_){}buHQPath=[];bu3857Solve(false);return;}
+   const node=document.querySelector('.buhq-clue');if(node)node.classList.add('buhq-incorrect');
++  try{bu3846WrongTone()}catch(_){}
+   buHQWrongTimer=setTimeout(()=>{buHQWrongTimer=null;if(bu3857State&&bu3857Current()?.id===d.id){buHQPath=[];buHQUpdate();node?.classList.remove('buhq-incorrect');}},700);
+  }
+ }
+--- LIVE buHQBind
+
++++ TEST buHQBind
+
+@@ -1,9 +1,14 @@
+
+ function buHQBind(){const wrap=document.getElementById('bu3857-content');if(!wrap||!bu3868Genesis())return;
+- buHQPath=[];if(BU_HQ_WORDS[bu3857Current()?.id])buHQHintLetters[bu3857Current().id]=(bu3857State.book==='genesis_ep10'||bu3857State.book==='genesis_ep11')?0:Math.max(0,Number(bu3857State.hints[bu3857Current().id]||0)-2);const wheel=wrap.querySelector('#buhq-wheel');if(!wheel)return;
++ buHQPath=[];buHQPointer=null;buHQGestureStart=null;buHQDragged=false;
++ if(buHQWrongTimer){clearTimeout(buHQWrongTimer);buHQWrongTimer=null;}
++ if(BU_HQ_WORDS[bu3857Current()?.id])buHQHintLetters[bu3857Current().id]=(bu3857State.book==='genesis_ep10'||bu3857State.book==='genesis_ep11')?0:Math.max(0,Number(bu3857State.hints[bu3857Current().id]||0)-2);const wheel=wrap.querySelector('#buhq-wheel');if(!wheel)return;
+  wheel.querySelectorAll('[data-buhq]').forEach(b=>b.onclick=()=>{if(buHQPointer===null&&Date.now()>buHQSuppressClickUntil)buHQPick(+b.dataset.buhq)});
+  wrap.querySelector('[data-buhq-clear]')?.addEventListener('click',()=>{buHQPath=[];buHQUpdate()});
+  wrap.querySelector('[data-buhq-shuffle]')?.addEventListener('click',()=>{buHQShuffleSerial++;buHQPath=[];bu3857Render();try{playFx('tap',.16)}catch(_){}});
+  wheel.addEventListener('pointerdown',e=>{const btn=e.target.closest('[data-buhq]');if(!btn)return;e.preventDefault();buHQPointer=e.pointerId;buHQGestureStart={x:e.clientX,y:e.clientY,index:+btn.dataset.buhq};buHQDragged=false;buHQSuppressClickUntil=Date.now()+550;buHQPick(+btn.dataset.buhq);try{wheel.setPointerCapture(e.pointerId)}catch(_){}});
+  wheel.addEventListener('pointermove',e=>{if(e.pointerId!==buHQPointer)return;if(buHQGestureStart&&Math.hypot(e.clientX-buHQGestureStart.x,e.clientY-buHQGestureStart.y)>9)buHQDragged=true;const el=document.elementFromPoint(e.clientX,e.clientY)?.closest('[data-buhq]');if(el&&wheel.contains(el))buHQPick(+el.dataset.buhq)});
+- const end=e=>{if(e.pointerId===buHQPointer){const wasDrag=buHQDragged;buHQPointer=null;buHQGestureStart=null;buHQDragged=false;buHQSuppressClickUntil=Date.now()+550;try{wheel.releasePointerCapture(e.pointerId)}catch(_){}if(wasDrag&&!buHQWrongTimer){buHQPath=[];buHQUpdate();}}};wheel.addEventListener('pointerup',end);wheel.addEventListener('pointercancel',end);
++ const end=e=>{if(e.pointerId===buHQPointer){const wasDrag=buHQDragged;buHQPointer=null;buHQGestureStart=null;buHQDragged=false;buHQSuppressClickUntil=Date.now()+550;try{wheel.releasePointerCapture(e.pointerId)}catch(_){}if(wasDrag&&!buHQWrongTimer){buHQPath=[];buHQUpdate();}}};wheel.addEventListener('pointerup',end);
++ const cancel=e=>{if(e.pointerId!==buHQPointer)return;buHQPointer=null;buHQGestureStart=null;buHQDragged=false;buHQPath=[];buHQUpdate();};
++ wheel.addEventListener('pointercancel',cancel);wheel.addEventListener('lostpointercapture',cancel);
++ buHQUpdate();
+ }
+--- LIVE bu3857Puzzle
+
++++ TEST bu3857Puzzle
+
+@@ -14,8 +14,8 @@
+
+   const items=t==='find_hotspots'?d.hotspots:d.sections;
+   const tiles=items.map((x,j)=>`<button type="button" data-action="toggle" data-id="${bu3857Esc(x.id)}" class="bu3857-find ${isGenesisObservation?'bu3862-choice':''} ${w.includes(x.id)?'selected':''}" aria-pressed="${w.includes(x.id)}"><span>${bu3857Esc(x.label)}</span><span class="bu3857-found">${w.includes(x.id)?'✓ Selected':''}</span></button>`).join('');
+   if(isGenesisObservation)return `<div class="bu3857-visual bu3862-observation"><div class="bu3857-section-caption">DISCOVER WHAT THE ACCOUNT TELLS US</div><p>Choose the details supported by the Bible account. You can change your choices before checking.</p><div class="bu3857-object-grid">${tiles}</div></div>`;
+-  const symbol='<div class="bu3857-door-art" aria-hidden="true"><i></i><span>DOORWAY</span></div>';
+-  return `<div class="bu3857-visual bu3857-search">${symbol}<div class="bu3857-section-caption">MARK THE DOORWAY REGIONS</div><div class="bu3857-object-grid">${tiles}</div></div>`;
++  const symbol=t==='doorframe_trace'?'<div class="bu3857-door-art" aria-hidden="true"><i></i><span>DOORWAY</span></div>':'';
++  return `<div class="bu3857-visual bu3857-search">${symbol}<div class="bu3857-section-caption">${t==='doorframe_trace'?'MARK THE DOORWAY REGIONS':'FIND THE DETAILS IN THE ACCOUNT'}</div><div class="bu3857-object-grid">${tiles}</div></div>`;
+  }
+  const asg=typeof w==='object'&&!Array.isArray(w)?w:{};
+  const left=bu3857Options(),right=bu3857Choices(t);
+--- LIVE buStoryRevealPayment
+
++++ TEST buStoryRevealPayment
+
+@@ -0,0 +1,9 @@
+
++function buStoryRevealPayment(rewardKey,penalty){
++ bu3824RefreshWallet();
++ if(economy.earned.includes(penalty)&&economy.earned.includes(rewardKey))return true;
++ const before=JSON.parse(JSON.stringify(economy));
++ if(!economy.earned.includes(rewardKey))economy.earned.push(rewardKey);
++ if(!economy.earned.includes(penalty)){economy.earned.push(penalty);economy.points-=25;}
++ if(saveEconomy()!==true){economy=before;updateWallet();notify('The answer could not be saved. No Points were deducted. Please try again.');return false;}
++ updateWallet();return true;
++}
+--- LIVE bu3857SolutionText
+
++++ TEST bu3857SolutionText
+
+@@ -0,0 +1,12 @@
+
++function bu3857SolutionText(d){
++ const word=BU_HQ_WORDS[d.id];if(word)return 'Answer: '+word.answer+'.';
++ const {type,data,solution}=d.interaction;
++ const names=new Map(Object.values(data||{}).filter(Array.isArray).flat().filter(x=>x&&x.id).map(x=>[x.id,x.label||x.id]));
++ const name=id=>names.get(id)||id;
++ const sequence=solution.order||solution.path;
++ if(sequence)return 'The sequence: '+sequence.map((id,i)=>(i+1)+'. '+name(id)).join('; ')+'.';
++ const chosen=solution.targetIds||solution.markedIds;
++ if(chosen)return 'Choose: '+chosen.map(name).join('; ')+'.';
++ const pairs=solution.pairs||Object.entries(solution.assignments||solution.placements||solution.directionsByStage||solution.filterByScene||{});
++ return 'The matches: '+pairs.map(([a,b])=>name(a)+' → '+name(b)).join('; ')+'.';
++}
+--- LIVE bu3857Solve
+
++++ TEST bu3857Solve
+
+@@ -1,13 +1,10 @@
+
+ function bu3857Solve(revealed=false){
+- const s=bu3857State,disc=bu3857Current();
+- s.solved[disc.id]=true;if(revealed)s.revealed[disc.id]=true;
++ const s=bu3857State,disc=bu3857Current();if(s.complete||s.solved[disc.id])return;
+  if(revealed){
+-  const penalty='story-reveal-'+s.book+'-'+disc.id;
+-  // A reveal deducts 25 achievement Points once, never more on replay or refresh.
+-  if(!economy.earned.includes(penalty)){
+-   economy.earned.push(penalty);economy.points-=25;saveEconomy();updateWallet();
+-  }
++  if(!buStoryRevealPayment('story-'+s.book+'-'+disc.id,'story-reveal-'+s.book+'-'+disc.id))return;
++  s.revealed[disc.id]=true;
+  }else if(!s.revealed[disc.id])awardOnce('story-'+s.book+'-'+disc.id,45,10,true);
++ s.solved[disc.id]=true;
+  s.pick=null;s.feedback='';bu3857Save();bu3857Render();
+  try{if(!revealed)playChime()}catch(_){}
+ }
+--- LIVE bu3863Modal
+
++++ TEST bu3863Modal
+
+@@ -1,11 +1,13 @@
+
+ function bu3863Modal(title, body, options={}){
+  const root=document.getElementById('bu3857-screen');if(!root)return;
+- root.querySelector('#bu3863-dialog-layer')?.remove();
++ root.querySelector('#bu3863-dialog-layer')?.buClose?.();
+  const layer=document.createElement('div');layer.id='bu3863-dialog-layer';layer.className='bu3863-dialog-layer';
+  const safe=(x)=>bu3857Esc(String(x||''));
+  layer.innerHTML=`<div class="bu3863-dialog" role="dialog" aria-modal="true" aria-labelledby="bu3863-dialog-title"><button class="bu3863-close" aria-label="Close information" type="button">×</button><div class="bu3863-dialog-kicker">BIBLE UNFOLDED</div><h2 id="bu3863-dialog-title">${safe(title)}</h2><p class="bu3863-dialog-body">${safe(body)}</p><div class="bu3863-dialog-actions"><button class="gold-button bu3863-dialog-done" type="button">${options.next?'Next Discovery →':'Got it'}</button></div></div>`;
+  root.appendChild(layer);
+- const close=()=>{layer.remove();document.removeEventListener('keydown',keyHandler);};
++ const restore=document.activeElement;
++ const close=()=>{layer.remove();document.removeEventListener('keydown',keyHandler);if(restore?.isConnected)restore.focus({preventScroll:true});};
++ layer.buClose=close;
+  const keyHandler=(e)=>{if(e.key==='Escape'){e.preventDefault();close()}else if(e.key==='Tab'){
+   const targets=[...layer.querySelectorAll('button')];const n=targets.indexOf(document.activeElement);
+   if(e.shiftKey&&n===0){e.preventDefault();targets[targets.length-1].focus()}else if(!e.shiftKey&&n===targets.length-1){e.preventDefault();targets[0].focus()}
+--- LIVE bu3857Render
+
++++ TEST bu3857Render
+
+@@ -7,12 +7,12 @@
+
+  root.querySelector('#bu3857-progress').textContent=progress+'/'+ch.discoveries.length;
+  const tc=root.querySelector('#bu3857-token-count'),pc=root.querySelector('#bu3857-point-count');if(tc)tc.textContent=economy.coins.toLocaleString();if(pc)pc.textContent=economy.points.toLocaleString();
+  root.querySelector('#bu3857-bar').style.width=(progress/ch.discoveries.length*100)+'%';
+- root.querySelector('#bu3863-dialog-layer')?.remove();
++ root.querySelector('#bu3863-dialog-layer')?.buClose?.();
+  const wrap=$('bu3857-content');
+  const scroll=root.querySelector('.bu3857-scroll');
+  if(scroll)scroll.scrollTop=0;
+  if(s.complete){
+-  wrap.innerHTML=`<div class="bu3863-finale"><div class="bu3857-finale-icon">✦</div><h2>${bu3857Esc(ch.title)}</h2><p>Chapter complete! All ten discoveries finished.</p><button class="gold-button" id="bu3857-next-episode">${BU_GENESIS_IDS.includes(s.book)?(ch.chapterNumber<11?'Next Genesis Episode →':'Return to Genesis →'):(ch.chapterNumber<12?'Next Adventure →':'Return to Exodus →')}</button><button class="secondary-button" id="bu3857-replay">Replay This Chapter</button></div>`;
++  wrap.innerHTML=`<div class="bu3863-finale"><div class="bu3857-finale-icon">✦</div><h2>${bu3857Esc(ch.title)}</h2><p>${bu3857Esc(ch.completionMessage||'Chapter complete! All ten discoveries finished.')}</p><button class="gold-button" id="bu3857-next-episode">${BU_GENESIS_IDS.includes(s.book)?(ch.chapterNumber<11?'Next Genesis Episode →':'Return to Genesis →'):(ch.chapterNumber<12?'Next Adventure →':'Return to Exodus →')}</button><button class="secondary-button" id="bu3857-replay">Replay This Chapter</button></div>`;
+   $('bu3857-next-episode').onclick=()=>BU_GENESIS_IDS.includes(s.book)?(ch.chapterNumber<11?bu3857Open('genesis_ep'+String(ch.chapterNumber+1).padStart(2,'0')):bu3857Exit()):(ch.chapterNumber<12?bu3857Open('exodus-'+(ch.chapterNumber+1)):bu3857Exit());
+   $('bu3857-replay').onclick=()=>bu3857Open(s.book,true);
+   return;
+@@ -27,15 +27,16 @@
+
+     ?`${primaryScripture?'<button type="button" class="bu3863-toolbtn" id="bu3863-scripture" title="Read scripture" aria-label="Read scripture">📖</button>':''}<button type="button" class="bu3863-toolbtn" id="bu3863-story" title="Read story" aria-label="Read story">📜</button><button type="button" class="bu3863-toolbtn" id="bu3857-hint" title="Hint" aria-label="Hint">💡</button><button type="button" class="bu3863-toolbtn" id="bu3863-shuffle" title="Shuffle letters" aria-label="Shuffle letters">⤨</button><button type="button" class="bu3863-toolbtn" id="bu3863-clear" title="Clear selection" aria-label="Clear selection">↺</button><button type="button" class="bu3863-toolbtn" id="bu3857-reveal" title="Reveal answer" aria-label="Reveal answer">👁</button><span class="bu3863-progresschip">${progress}/${ch.discoveries.length}</span>`
+     :`${primaryScripture?'<button type="button" class="bu3863-toolbtn" id="bu3863-scripture" title="Read scripture" aria-label="Read scripture">📖</button>':''}<button type="button" class="bu3863-toolbtn" id="bu3863-story" title="Read story" aria-label="Read story">📜</button><button type="button" class="bu3863-toolbtn" id="bu3857-hint" title="Hint" aria-label="Hint">💡</button><button type="button" class="bu3863-toolbtn" id="bu3857-check" title="Check" aria-label="Check answer">✓</button><button type="button" class="bu3863-toolbtn" id="bu3857-clear" title="Reset" aria-label="Reset">↺</button><button type="button" class="bu3863-toolbtn" id="bu3857-reveal" title="Reveal answer" aria-label="Reveal answer">👁</button><span class="bu3863-progresschip">${progress}/${ch.discoveries.length}</span>`);
+  const intro=`<div class="bu3863-heading"><div class="bu3863-headcopy"><div class="bu3863-overline">DISCOVERY ${s.step+1} OF ${ch.discoveries.length}</div><h2>${bu3857Esc(d.title)}</h2></div><div class="bu3863-toolbar">${toolbar}</div></div>`;
++ const explanation=(s.revealed[d.id]?bu3857SolutionText(d)+' ': '')+d.explanation;
+  const footer=solved?`<div class="bu3863-footer"><div class="bu3863-result">✓ Discovery complete</div><div class="bu3863-controls"><button class="gold-button" id="bu3857-continue">${s.step===9?'Complete Chapter ✦':'Next Discovery →'}</button><button class="secondary-button" id="bu3863-learn">Read explanation</button></div></div>`:'<div class="bu3863-footer-empty"></div>';
+  wrap.innerHTML=`<div class="bu3863-stage">${sceneHtml}${intro}<div class="bu3863-question ${bu3868Genesis()?'bu3868-brief':''}">${questionText}</div><div class="bu3863-board">${solved?'<div class="bu3863-solved-hint">You solved this scene. Continue or read the explanation.</div>':bu3857Puzzle()}</div>${footer}</div>`;
+  wrap.querySelector('#bu3863-story')?.addEventListener('click',()=>bu3863Modal(d.title,d.narration));
+- wrap.querySelector('#bu3863-scripture')?.addEventListener('click',()=>bu3898ScriptureDialog(d.scripture||[]));
++ wrap.querySelector('#bu3863-scripture')?.addEventListener('click',()=>bu3898ScriptureDialog(buStoryScriptureReferences(d.scripture||[])));
+  buHQBind();
+  wrap.querySelectorAll('[data-action]').forEach(b=>b.onclick=()=>b.dataset.action==='well'?bu3870WellAction(b.dataset.id):b.dataset.action==='arcade'?bu3868Answer(b.dataset.id):b.dataset.action==='arcade-complete'?bu3857Solve(false):bu3857Act(b.dataset.action,b.dataset.id));
+  if(solved){
+   $('bu3857-continue').onclick=bu3857Next;
+-  $('bu3863-learn').onclick=()=>bu3863Modal(s.revealed[d.id]?'Answer: '+(BU_HQ_WORDS[d.id]?.answer||'Revealed'):'Discovery complete',d.explanation);
++  $('bu3863-learn').onclick=()=>bu3863Modal(s.revealed[d.id]?'Answer: '+(BU_HQ_WORDS[d.id]?.answer||'Revealed'):'Discovery complete',explanation);
+  }else{
+   if(bu3868Genesis()){
+    wrap.querySelector('#bu3863-clear')?.addEventListener('click',()=>wrap.querySelector('[data-buhq-clear]')?.click());
+@@ -50,5 +51,5 @@
+
+  wrap.dataset.discoveryId=d.id;
+  requestAnimationFrame(bu3863Fit);
+  if(s.feedback){const msg=s.feedback;s.feedback='';requestAnimationFrame(()=>bu3863Modal('Helpful information',msg));}
+- else if(solved&&s._modalShownFor!==d.id){s._modalShownFor=d.id;requestAnimationFrame(()=>bu3863Modal(s.revealed[d.id]?'Answer: '+(BU_HQ_WORDS[d.id]?.answer||'Revealed'):'Discovery complete',d.explanation,{next:true}));}
++ else if(solved&&s._modalShownFor!==d.id){s._modalShownFor=d.id;requestAnimationFrame(()=>bu3863Modal(s.revealed[d.id]?'Answer: '+(BU_HQ_WORDS[d.id]?.answer||'Revealed'):'Discovery complete',explanation,{next:true}));}
+ }
+--- LIVE openMenu
+
++++ TEST openMenu
+
+@@ -1 +1,8 @@
+
+-function openMenu(){try{updateWallet()}catch(_){}drawerReturn=['home','modes','journey','levels','episodes','gallery','play','bu3857-screen','crossword-screen','cross-pick','watch-pick','watch-player','rewards','btn3926-home','btn3926-play','wb36'].find(id=>!$(id).hidden)||'home';$('menu-mask').hidden=false;$('game-menu').hidden=false;$('menu-close').focus()}
++function openMenu(){try{updateWallet()}catch(_){}drawerReturn=['home','modes','journey','levels','episodes','gallery','play','bu3857-screen','crossword-screen','cross-pick','watch-pick','watch-player','rewards','btn3926-home','btn3926-play','wb36'].find(id=>!$(id).hidden)||'home';let restart=$('bu-story-restart');
++ if(!restart){restart=document.createElement('button');restart.id='bu-story-restart';restart.type='button';restart.textContent='Restart this Story chapter';document.querySelector('#game-menu .drawer-links').appendChild(restart);}
++ restart.hidden=!['play','bu3857-screen'].includes(drawerReturn);
++ restart.onclick=()=>{
++  const modern=drawerReturn==='bu3857-screen',book=modern?bu3857State?.book:activeBook;closeMenu();
++  bu3864Modal('Restart this chapter?', 'Start again from the first discovery? Your earned rewards, completed chapters, and purchased hints stay saved.',{confirm:'Restart chapter',onConfirm:()=>{if(modern)bu3857Open(book,true);else resetPreview();}});
++ };
++ $('menu-mask').hidden=false;$('game-menu').hidden=false;$('menu-close').focus()}
+--- LIVE bu3894SceneContext
+
++++ TEST bu3894SceneContext
+
+@@ -8,5 +8,5 @@
+
+  const context='This part of '+String(chapter.title||'the account')+' is about '+title.toLowerCase()+'. '+intro+
+   (sceneMoment?' The scene is set during '+sceneMoment+'.':'')+
+   (beat.reference?' You can also read '+beat.reference+' using the Bible icon.':'');
+- bu3864Modal(title,context);
++ bu3864Modal(title,beat.narration||context);
+ }
+--- LIVE bu3893RevealEarly
+
++++ TEST bu3893RevealEarly
+
+@@ -4,8 +4,7 @@
+
+  bu3864Modal('Reveal the answer?', 'Show the word and continue for −25 Achievement Points? You will not earn discovery rewards for this question.',{confirm:'Reveal · −25 Points',onConfirm:()=>{
+   if(mode!=='clue')return;
+   const rewardKey='story-'+activeBook+'-'+stage;
+-  if(!economy.earned.includes(rewardKey))awardOnce(rewardKey,0,0,true);
+-  economy.points=Number(economy.points||0)-25;saveEconomy();
++  if(!buStoryRevealPayment(rewardKey,'story-reveal-'+activeBook+'-'+stage))return;
+   bu3814LatestDiscovery={book:activeBook,step:stage,earned:false};
+   clearTimeout(tapResetTimer);clearTimeout(revealTimer);selected=[];updateTrace();
+   mode='reveal';
+--- LIVE render
+
++++ TEST render
+
+@@ -25,7 +25,7 @@
+
+  };
+  w.onpointercancel=cancelStoryGesture;
+  w.onlostpointercapture=cancelStoryGesture;
+- {const key='story-'+activeBook+'-'+stage;const n=Number(economy.hints[key]||0);bu3864HintButton(n)}$('scene-hint').onclick=()=>bu3864AskHint(b);$('scene-restart').onclick=()=>{if(confirm('Replay this chapter from the beginning? Your completed chapters and rewards stay saved.'))resetPreview()};$('scene-scripture').onclick=()=>bu3898ScriptureDialog([{reference:b.reference,url:scriptureUrl(b.reference)}]);$('scene-context').onclick=bu3894SceneContext;$('scene-reveal').onclick=bu3893RevealEarly;$('scene-clear').onclick=()=>resetSelected(false);$('scene-shuffle').onclick=()=>{b.scramble=[...b.scramble].sort(()=>Math.random()-.5).join('');resetSelected(false);render()};
++ {const key='story-'+activeBook+'-'+stage;const n=Number(economy.hints[key]||0);bu3864HintButton(n)}$('scene-hint').onclick=()=>bu3864AskHint(b);$('scene-restart').onclick=()=>{if(confirm('Replay this chapter from the beginning? Your completed chapters and rewards stay saved.'))resetPreview()};$('scene-scripture').onclick=()=>bu3898ScriptureDialog(buStoryScriptureReferences([{reference:b.reference,url:scriptureUrl(b.reference)}]));$('scene-context').onclick=bu3894SceneContext;$('scene-reveal').onclick=bu3893RevealEarly;$('scene-clear').onclick=()=>resetSelected(false);$('scene-shuffle').onclick=()=>{b.scramble=[...b.scramble].sort(()=>Math.random()-.5).join('');resetSelected(false);render()};
+  selected=[];updateTrace();
+  }else if(mode==='reveal'){
+  // A brief toast keeps the solved puzzle visible; full interstitial only for a NEW midchapter milestone.
+--- LIVE addLetter
+
++++ TEST addLetter
+
+@@ -2,5 +2,5 @@
+
+  selected.push(i);updateTrace();const b=BEATS[stage];
+  if(selected.length===b.word.length){const word=selected.map(ix=>b.scramble[ix]).join('');
+  if(word===b.word){const earned=!inReplay&&awardOnce('story-'+activeBook+'-'+stage,45,10,true);bu3814LatestDiscovery={book:activeBook,step:stage,earned:!!earned};bu3822FinishTrace($('wheel'));playChime();mode='reveal';clearTimeout(tapResetTimer);fingerPointer=null;setTimeout(()=>{if(mode==='reveal'&&!$('play').hidden)render()},210)}
+- else{$('note').textContent='Almost! Try a different order.';clearTimeout(tapResetTimer);tapResetTimer=setTimeout(()=>{if(mode==='clue')resetSelected(false)},430)}
++ else{try{bu3846WrongTone()}catch(_){}$('note').textContent='Almost! Try a different order.';clearTimeout(tapResetTimer);tapResetTimer=setTimeout(()=>{if(mode==='clue')resetSelected(false)},430)}
+  }}
+--- LIVE updateTrace
+
++++ TEST updateTrace
+
+@@ -1,4 +1,7 @@
+
+ function updateTrace(){const w=$('wheel');if(!w)return;const b=BEATS[stage];
+  bu3822DrawTrace($('trace'),selected.map(i=>{const a=i*Math.PI*2/b.scramble.length-Math.PI/2;return [50+Math.cos(a)*37,50+Math.sin(a)*37]}));w.querySelectorAll('.tile').forEach(t=>t.classList.toggle('chosen',selected.includes(+t.dataset.id)));
++ const guide=Math.max(0,Math.min(2,Number(economy.hints['story-'+activeBook+'-'+stage]||0)-1)),used=new Set();
++ for(const ch of b.word.slice(0,guide)){const i=[...b.scramble].findIndex((x,i)=>x===ch&&!used.has(i));if(i>=0)used.add(i);}
++ w.querySelectorAll('.tile').forEach(t=>{t.classList.toggle('bu-story-guided-letter',used.has(+t.dataset.id));t.setAttribute('aria-label','Letter '+t.textContent+(used.has(+t.dataset.id)?', revealed hint letter':''));});
+  const ans=$('answer'),txt=selected.map(i=>b.scramble[i]).join('');ans.textContent=txt||'Swipe or tap the letters';ans.classList.toggle('empty',!txt);
+ }
+--- LIVE endSwipe
+
++++ TEST endSwipe
+
+@@ -3,5 +3,5 @@
+
+  clearTimeout(tapResetTimer);
+  // Swipe release instantly clears the trace and highlighted bubbles. Sequential taps remain supported.
+  if(wasDrag)resetSelected(false);
+- else tapResetTimer=setTimeout(()=>{if(mode==='clue')resetSelected()},2900);
++ else tapResetTimer=setTimeout(()=>{if(mode==='clue')resetSelected()},selected.length===BEATS[stage].word.length?430:2900);
+ }
+--- LIVE buStoryScriptureReferences
+
++++ TEST buStoryScriptureReferences
+
+@@ -0,0 +1,16 @@
+
++function buStoryScriptureReferences(references){
++ const books=[...HEBREW,...GREEK],out=[];
++ for(const ref of references||[]){
++  let book='',chapter='';
++  for(const raw of String(ref.reference||'').split(';')){
++   let reference=raw.trim();if(!reference)continue;
++   const full=reference.match(/^(.+?)\s+(\d+)(?=:|$)/);
++   if(full&&books.includes(full[1])){book=full[1];chapter=full[2];}
++   else if(book&&/^\d+:/.test(reference)){chapter=reference.match(/^\d+/)[0];reference=book+' '+reference;}
++   else if(book&&chapter&&/^\d+(?:[–—,-]\s*\d+)*$/.test(reference)){reference=book+' '+chapter+':'+reference;}
++   const url=book?scriptureUrl(reference):ref.url;
++   if(!out.some(x=>x.reference===reference&&x.url===url))out.push({reference,url});
++  }
++ }
++ return out;
++}
+--- LIVE bu3898ScriptureDialog
+
++++ TEST bu3898ScriptureDialog
+
+@@ -12,6 +12,7 @@
+
+  if(!refs.length){const note=document.createElement('p');note.textContent='The exact verse reference for this discovery is not available.';list.append(note);}
+  dialog.append(list);layer.append(dialog);document.body.append(layer);
+  const escape=e=>{if(e.key==='Escape'){e.preventDefault();exit();}};
+- const exit=()=>{layer.remove();document.removeEventListener('keydown',escape);};
++ const restore=document.activeElement;
++ const exit=()=>{layer.remove();document.removeEventListener('keydown',escape);if(restore?.isConnected)restore.focus({preventScroll:true});};layer.buClose=exit;
+  close.addEventListener('click',exit);layer.addEventListener('click',e=>{if(e.target===layer)exit();});document.addEventListener('keydown',escape);close.focus();
+ }

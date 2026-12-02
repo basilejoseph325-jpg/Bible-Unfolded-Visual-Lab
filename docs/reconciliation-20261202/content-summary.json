@@ -1,0 +1,13 @@
+{
+  "effectiveBanks": 135,
+  "equalBanks": 119,
+  "differentBanks": 16,
+  "fieldDifferencesIncludingMirrors": 953,
+  "canonicalFieldRows": 420,
+  "canonicalByCategory": {
+    "B": 400,
+    "A": 12,
+    "E": 8
+  },
+  "normalization": "Sort scramble letters only: suppress random order, retain missing/extra letters. Mirrors retained and labeled, not counted as separate improvements."
+}

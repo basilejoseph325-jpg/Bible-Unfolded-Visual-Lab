@@ -1,0 +1,2 @@
+const fs=require('fs'),vm=require('vm'),cp=require('child_process');
+for(const [t,ref,file]of [['test','62407b9be1be2fdd501e0a6f0aa80d080472ae96','daily-discovery-insights-content-test-v1.js'],['live','86411fb76d1856b2c481847ebac1d1a08de051d7','daily-discovery-insights-content-v1.js']]){let c={window:{}};vm.createContext(c);vm.runInContext(cp.execFileSync('git',['show',ref+':'+file],{encoding:'utf8'}),c);fs.writeFileSync(`/tmp/bu-reconcile/${t}-daily.json`,JSON.stringify(c.window,null,2));console.log(t,Object.keys(c.window),c.window.BUDailyDiscoveryLibrary.length)}

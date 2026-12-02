@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-02",
+  "scope": "Pinned local sources; disposable browser contexts only. Render/navigation/content checks, not complete gameplay certification or physical devices.",
+  "cases": [
+    {
+      "engine": "chromium",
+      "width": 320,
+      "tag": "test",
+      "checks": [
+        "60 unique Daily discoveries; 33 runtime Crossword packs; 87 modern wheel answers; 11 modern chapters registered",
+        "All 117 modern discoveries rendered, no unavailable puzzle",
+        "Native free hint tap works",
+        "Refresh returns Home; G10 resumes discovery 6 with hint retained",
+        "66-book shelf renders",
+        "Genesis 23-part reader opens and selects final section"
+      ],
+      "errors": [],
+      "render": {
+        "modern": 117,
+        "errors": [],
+        "overflow": []
+      },
+      "hint": {
+        "level": 1,
+        "coins": 60
+      },
+      "resume": {
+        "home": true,
+        "step": 5,
+        "hints": 1
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "chromium",
+      "width": 320,
+      "tag": "live",
+      "checks": [
+        "60 unique Daily discoveries; 33 runtime Crossword packs; 87 modern wheel answers; 11 modern chapters registered",
+        "All 117 modern discoveries rendered, no unavailable puzzle",
+        "Native free hint tap works",
+        "Refresh returns Home; G10 resumes discovery 6 with hint retained",
+        "66-book shelf renders",
+        "Genesis 23-part reader opens and selects final section"
+      ],
+      "errors": [],
+      "render": {
+        "modern": 117,
+        "errors": [],
+        "overflow": []
+      },
+      "hint": {
+        "level": 1,
+        "coins": 60
+      },
+      "resume": {
+        "home": true,
+        "step": 5,
+        "hints": 1
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "chromium",
+      "width": 430,
+      "tag": "test",
+      "checks": [
+        "60 unique Daily discoveries; 33 runtime Crossword packs; 87 modern wheel answers; 11 modern chapters registered",
+        "All 117 modern discoveries rendered, no unavailable puzzle",
+        "Native free hint tap works",
+        "Refresh returns Home; G10 resumes discovery 6 with hint retained",
+        "66-book shelf renders",
+        "Genesis 23-part reader opens and selects final section"
+      ],
+      "errors": [],
+      "render": {
+        "modern": 117,
+        "errors": [],
+        "overflow": []
+      },
+      "hint": {
+        "level": 1,
+        "coins": 60
+      },
+      "resume": {
+        "home": true,
+        "step": 5,
+        "hints": 1
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "chromium",
+      "width": 430,
+      "tag": "live",
+      "checks": [
+        "60 unique Daily discoveries; 33 runtime Crossword packs; 87 modern wheel answers; 11 modern chapters registered",
+        "All 117 modern discoveries rendered, no unavailable puzzle",
+        "Native free hint tap works",
+        "Refresh returns Home; G10 resumes discovery 6 with hint retained",
+        "66-book shelf renders",
+        "Genesis 23-part reader opens and selects final section"
+      ],
+      "errors": [],
+      "render": {
+        "modern": 117,
+        "errors": [],
+        "overflow": []
+      },
+      "hint": {
+        "level": 1,
+        "coins": 60
+      },
+      "resume": {
+        "home": true,
+        "step": 5,
+        "hints": 1
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "tag": "test",
+      "checks": [
+        "60 unique Daily discoveries; 33 runtime Crossword packs; 87 modern wheel answers; 11 modern chapters registered",
+        "All 117 modern discoveries rendered, no unavailable puzzle",
+        "Native free hint tap works",
+        "Refresh returns Home; G10 resumes discovery 6 with hint retained",
+        "66-book shelf renders",
+        "Genesis 23-part reader opens and selects final section"
+      ],
+      "errors": [],
+      "render": {
+        "modern": 117,
+        "errors": [],
+        "overflow": []
+      },
+      "hint": {
+        "level": 1,
+        "coins": 60
+      },
+      "resume": {
+        "home": true,
+        "step": 5,
+        "hints": 1
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "tag": "live",
+      "checks": [
+        "60 unique Daily discoveries; 33 runtime Crossword packs; 87 modern wheel answers; 11 modern chapters registered",
+        "All 117 modern discoveries rendered, no unavailable puzzle",
+        "Native free hint tap works",
+        "Refresh returns Home; G10 resumes discovery 6 with hint retained",
+        "66-book shelf renders",
+        "Genesis 23-part reader opens and selects final section"
+      ],
+      "errors": [],
+      "render": {
+        "modern": 117,
+        "errors": [],
+        "overflow": []
+      },
+      "hint": {
+        "level": 1,
+        "coins": 60
+      },
+      "resume": {
+        "home": true,
+        "step": 5,
+        "hints": 1
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "width": 430,
+      "tag": "test",
+      "checks": [
+        "60 unique Daily discoveries; 33 runtime Crossword packs; 87 modern wheel answers; 11 modern chapters registered",
+        "All 117 modern discoveries rendered, no unavailable puzzle",
+        "Native free hint tap works",
+        "Refresh returns Home; G10 resumes discovery 6 with hint retained",
+        "66-book shelf renders",
+        "Genesis 23-part reader opens and selects final section"
+      ],
+      "errors": [],
+      "render": {
+        "modern": 117,
+        "errors": [],
+        "overflow": []
+      },
+      "hint": {
+        "level": 1,
+        "coins": 60
+      },
+      "resume": {
+        "home": true,
+        "step": 5,
+        "hints": 1
+      },
+      "status": "PASS"
+    },
+    {
+      "engine": "webkit",
+      "width": 430,
+      "tag": "live",
+      "checks": [
+        "60 unique Daily discoveries; 33 runtime Crossword packs; 87 modern wheel answers; 11 modern chapters registered",
+        "All 117 modern discoveries rendered, no unavailable puzzle",
+        "Native free hint tap works",
+        "Refresh returns Home; G10 resumes discovery 6 with hint retained",
+        "66-book shelf renders",
+        "Genesis 23-part reader opens and selects final section"
+      ],
+      "errors": [],
+      "render": {
+        "modern": 117,
+        "errors": [],
+        "overflow": []
+      },
+      "hint": {
+        "level": 1,
+        "coins": 60
+      },
+      "resume": {
+        "home": true,
+        "step": 5,
+        "hints": 1
+      },
+      "status": "PASS"
+    }
+  ]
+}

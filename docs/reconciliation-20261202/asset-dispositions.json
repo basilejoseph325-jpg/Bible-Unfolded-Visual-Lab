@@ -1,0 +1,268 @@
+[
+  {
+    "path": "assets/ui/daily-complete-score-plaque-v1.svg",
+    "literalReferences": [
+      "daily-completion-premium-test.css"
+    ],
+    "category": "E",
+    "disposition": "Legacy Daily quiz/explanation/completion assets; illustrated 60-lesson reader already LIVE; review only if legacy UI is intentionally revived",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "assets/ui/daily-discovery-explanation-scroll-v1.webp",
+    "literalReferences": [
+      "daily-discovery-explanation-scroll.css"
+    ],
+    "category": "E",
+    "disposition": "Legacy Daily quiz/explanation/completion assets; illustrated 60-lesson reader already LIVE; review only if legacy UI is intentionally revived",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "assets/ui/daily-discovery-explanation-scroll-v2.webp",
+    "literalReferences": [
+      "daily-discovery-explanation-scroll.css"
+    ],
+    "category": "E",
+    "disposition": "Legacy Daily quiz/explanation/completion assets; illustrated 60-lesson reader already LIVE; review only if legacy UI is intentionally revived",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "assets/ui/trivia-gold-boost-v1.svg",
+    "literalReferences": [
+      "native-boost-shop-test-v1.css"
+    ],
+    "category": "B",
+    "disposition": "Power-Up Shop icon dependency G09; promote only with its production-safe inventory/wallet integration",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "assets/ui/trivia-tablet-a-relief-v3.svg",
+    "literalReferences": [
+      "trivia-excavated-tablets-v3.css"
+    ],
+    "category": "D",
+    "disposition": "Earlier experimental V2/V3 stone surfaces superseded by current V4/V7 photo styling; do not reintroduce",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "assets/ui/trivia-tablet-b-relief-v3.svg",
+    "literalReferences": [
+      "trivia-excavated-tablets-v3.css"
+    ],
+    "category": "D",
+    "disposition": "Earlier experimental V2/V3 stone surfaces superseded by current V4/V7 photo styling; do not reintroduce",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "assets/ui/trivia-tablet-c-relief-v3.svg",
+    "literalReferences": [
+      "trivia-excavated-tablets-v3.css"
+    ],
+    "category": "D",
+    "disposition": "Earlier experimental V2/V3 stone surfaces superseded by current V4/V7 photo styling; do not reintroduce",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "assets/ui/trivia-tablet-d-relief-v3.svg",
+    "literalReferences": [
+      "trivia-excavated-tablets-v3.css"
+    ],
+    "category": "D",
+    "disposition": "Earlier experimental V2/V3 stone surfaces superseded by current V4/V7 photo styling; do not reintroduce",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "assets/ui/trivia-unearthed-patina-v2.svg",
+    "literalReferences": [
+      "trivia-excavated-tablets-v2.css"
+    ],
+    "category": "D",
+    "disposition": "Earlier experimental V2/V3 stone surfaces superseded by current V4/V7 photo styling; do not reintroduce",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "family-worship-menu-art/v1/topic-08-cain-and-abel.webp",
+    "literalReferences": [],
+    "category": "E",
+    "disposition": "Older/extra version: regular gallery map uses existing v4/v5/v6 exact paths shared with LIVE; basename matches are not exact references",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "family-worship-menu-art/v1/topic-10-the-tower-of-babel.webp",
+    "literalReferences": [],
+    "category": "E",
+    "disposition": "Older/extra version: regular gallery map uses existing v4/v5/v6 exact paths shared with LIVE; basename matches are not exact references",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "family-worship-menu-art/v1/topic-19-elisha.webp",
+    "literalReferences": [],
+    "category": "E",
+    "disposition": "Older/extra version: regular gallery map uses existing v4/v5/v6 exact paths shared with LIVE; basename matches are not exact references",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "family-worship-menu-art/v1/topic-25-peter-early-disciples.webp",
+    "literalReferences": [
+      "family-worship-picker-gallery-v3.js"
+    ],
+    "category": "E",
+    "disposition": "Older/extra version: regular gallery map uses existing v4/v5/v6 exact paths shared with LIVE; basename matches are not exact references",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "family-worship-menu-art/v1/topic-27-samuel.webp",
+    "literalReferences": [],
+    "category": "E",
+    "disposition": "Older/extra version: regular gallery map uses existing v4/v5/v6 exact paths shared with LIVE; basename matches are not exact references",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "family-worship-menu-art/v4/topic-38-jesus-ministry.webp",
+    "literalReferences": [
+      "daily-discovery-insights-content-test-v1.js",
+      "family-worship-gallery-crop-v4.css",
+      "family-worship-picker-gallery-v3.js"
+    ],
+    "category": "E",
+    "disposition": "Older/extra version: regular gallery map uses existing v4/v5/v6 exact paths shared with LIVE; basename matches are not exact references",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "file_000000004f1881f8a3b942f7de427c41.png",
+    "literalReferences": [],
+    "category": "C",
+    "disposition": "Unreferenced/raw or alternative artwork retained in TEST; no identified missing regular-game feature",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "file_00000000f48481f58cb4e7328ff5704b.png",
+    "literalReferences": [],
+    "category": "C",
+    "disposition": "Unreferenced/raw or alternative artwork retained in TEST; no identified missing regular-game feature",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "hero.jpg",
+    "literalReferences": [
+      "bible-word-challenges-visual.js",
+      "word-builder-players-visual.js"
+    ],
+    "category": "F",
+    "disposition": "Production-approved hero/olive mask and explicit paths differ; preserve LIVE until scoped visual review; never wholesale overwrite",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "panel.jpg",
+    "literalReferences": [
+      "word-builder-players-visual.js"
+    ],
+    "category": "E",
+    "disposition": "R100 exact-image rename of existing LIVE word-builder-players-* image; no new artwork",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "scrolls.jpg",
+    "literalReferences": [
+      "word-builder-players-visual.js"
+    ],
+    "category": "E",
+    "disposition": "R100 exact-image rename of existing LIVE word-builder-players-* image; no new artwork",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "story-adventure-art/genesis10/esau-jacob-brothers.webp",
+    "literalReferences": [],
+    "category": "C",
+    "disposition": "No literal runtime reference found in TEST or decoded core; not evidence of a finished artwork integration. Existing active art maps are equal",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "tiles.jpg",
+    "literalReferences": [
+      "word-builder-players-visual.js"
+    ],
+    "category": "E",
+    "disposition": "R100 exact-image rename of existing LIVE word-builder-players-* image; no new artwork",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "topic-10-tower-of-babel.jpg",
+    "literalReferences": [
+      "family-worship-picker-gallery-v3.js"
+    ],
+    "category": "E",
+    "disposition": "Older/extra version: regular gallery map uses existing v4/v5/v6 exact paths shared with LIVE; basename matches are not exact references",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "topic-19-elisha.jpg",
+    "literalReferences": [
+      "family-worship-picker-gallery-v3.js"
+    ],
+    "category": "E",
+    "disposition": "Older/extra version: regular gallery map uses existing v4/v5/v6 exact paths shared with LIVE; basename matches are not exact references",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "topic-27-samuel.jpg",
+    "literalReferences": [
+      "family-worship-picker-gallery-v3.js"
+    ],
+    "category": "E",
+    "disposition": "Older/extra version: regular gallery map uses existing v4/v5/v6 exact paths shared with LIVE; basename matches are not exact references",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "wb-hero-olive-corners.svg",
+    "literalReferences": [],
+    "category": "C",
+    "disposition": "Unreferenced/raw or alternative artwork retained in TEST; no identified missing regular-game feature",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "word-builder-bottom-clean.png",
+    "literalReferences": [],
+    "category": "C",
+    "disposition": "Unreferenced/raw or alternative artwork retained in TEST; no identified missing regular-game feature",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "word-builder-olive-overlay.png",
+    "literalReferences": [
+      "mixed-trivia-noninteractive-visual-v1.css",
+      "word-builder-flat-hero-v2.css"
+    ],
+    "category": "F",
+    "disposition": "Production-approved hero/olive mask and explicit paths differ; preserve LIVE until scoped visual review; never wholesale overwrite",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "word-builder-players-hero.jpg",
+    "literalReferences": [],
+    "category": "F",
+    "disposition": "Production-approved hero/olive mask and explicit paths differ; preserve LIVE until scoped visual review; never wholesale overwrite",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "word-builder-scroll-bottom.webp",
+    "literalReferences": [],
+    "category": "C",
+    "disposition": "Unreferenced/raw or alternative artwork retained in TEST; no identified missing regular-game feature",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "word-builder-scroll-top.webp",
+    "literalReferences": [],
+    "category": "C",
+    "disposition": "Unreferenced/raw or alternative artwork retained in TEST; no identified missing regular-game feature",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  },
+  {
+    "path": "word-builder-top-clean.png",
+    "literalReferences": [],
+    "category": "C",
+    "disposition": "Unreferenced/raw or alternative artwork retained in TEST; no identified missing regular-game feature",
+    "literalReferenceWarning": "Heuristic includes basename matches. Use exact active map before deciding reachability."
+  }
+]

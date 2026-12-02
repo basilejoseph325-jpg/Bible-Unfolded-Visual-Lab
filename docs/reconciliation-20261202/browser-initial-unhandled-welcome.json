@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-02",
+  "scope": "Pinned local sources; disposable browser contexts only. Render/navigation/content checks, not complete gameplay certification or physical devices.",
+  "cases": [
+    {
+      "engine": "chromium",
+      "width": 320,
+      "tag": "test",
+      "checks": [
+        "60 unique Daily discoveries; 33 runtime Crossword packs; 87 modern wheel answers; 11 modern chapters registered",
+        "All 117 modern discoveries rendered, no unavailable puzzle"
+      ],
+      "errors": [],
+      "render": {
+        "modern": 117,
+        "errors": [],
+        "overflow": []
+      },
+      "status": "FAIL",
+      "failure": "locator.tap: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#bu3857-hint')\u001b[22m\n\u001b[2m    - locator resolved to <button title=\"Hint\" type=\"button\" id=\"bu3857-hint\" aria-label=\"Hint\" class=\"bu3863-toolbtn\">…</button>\u001b[22m\n\u001b[2m  - attempting tap action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"day-bubble  \">…</div> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying tap action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"day-bubble  \">…</div> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying tap action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    58 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div class=\"day-bubble  \">…</div> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying tap action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at /tmp/bu-reconcile/browser-audit.cjs:20:34"
+    },
+    {
+      "engine": "chromium",
+      "width": 320,
+      "tag": "live",
+      "checks": [
+        "60 unique Daily discoveries; 33 runtime Crossword packs; 87 modern wheel answers; 11 modern chapters registered",
+        "All 117 modern discoveries rendered, no unavailable puzzle"
+      ],
+      "errors": [],
+      "render": {
+        "modern": 117,
+        "errors": [],
+        "overflow": []
+      },
+      "status": "FAIL",
+      "failure": "locator.tap: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#bu3857-hint')\u001b[22m\n\u001b[2m    - locator resolved to <button title=\"Hint\" type=\"button\" id=\"bu3857-hint\" aria-label=\"Hint\" class=\"bu3863-toolbtn\">…</button>\u001b[22m\n\u001b[2m  - attempting tap action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"day-bubble  \">…</div> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying tap action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"day-bubble  \">…</div> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying tap action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    57 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div class=\"day-bubble  \">…</div> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying tap action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at /tmp/bu-reconcile/browser-audit.cjs:20:34"
+    },
+    {
+      "engine": "chromium",
+      "width": 430,
+      "tag": "test",
+      "checks": [
+        "60 unique Daily discoveries; 33 runtime Crossword packs; 87 modern wheel answers; 11 modern chapters registered",
+        "All 117 modern discoveries rendered, no unavailable puzzle"
+      ],
+      "errors": [],
+      "render": {
+        "modern": 117,
+        "errors": [],
+        "overflow": []
+      },
+      "status": "FAIL",
+      "failure": "locator.tap: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#bu3857-hint')\u001b[22m\n\u001b[2m    - locator resolved to <button title=\"Hint\" type=\"button\" id=\"bu3857-hint\" aria-label=\"Hint\" class=\"bu3863-toolbtn\">…</button>\u001b[22m\n\u001b[2m  - attempting tap action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <h2 id=\"daily-title\">Your Daily Reward</h2> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying tap action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <h2 id=\"daily-title\">Your Daily Reward</h2> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying tap action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    56 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <h2 id=\"daily-title\">Your Daily Reward</h2> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying tap action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\n    at /tmp/bu-reconcile/browser-audit.cjs:20:34"
+    },
+    {
+      "engine": "chromium",
+      "width": 430,
+      "tag": "live",
+      "checks": [
+        "60 unique Daily discoveries; 33 runtime Crossword packs; 87 modern wheel answers; 11 modern chapters registered",
+        "All 117 modern discoveries rendered, no unavailable puzzle"
+      ],
+      "errors": [],
+      "render": {
+        "modern": 117,
+        "errors": [],
+        "overflow": []
+      },
+      "status": "FAIL",
+      "failure": "locator.tap: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#bu3857-hint')\u001b[22m\n\u001b[2m    - locator resolved to <button title=\"Hint\" type=\"button\" id=\"bu3857-hint\" aria-label=\"Hint\" class=\"bu3863-toolbtn\">…</button>\u001b[22m\n\u001b[2m  - attempting tap action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <h2 id=\"daily-title\">Your Daily Reward</h2> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying tap action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <h2 id=\"daily-title\">Your Daily Reward</h2> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying tap action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    56 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <h2 id=\"daily-title\">Your Daily Reward</h2> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying tap action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at /tmp/bu-reconcile/browser-audit.cjs:20:34"
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "tag": "test",
+      "checks": [
+        "60 unique Daily discoveries; 33 runtime Crossword packs; 87 modern wheel answers; 11 modern chapters registered",
+        "All 117 modern discoveries rendered, no unavailable puzzle"
+      ],
+      "errors": [],
+      "render": {
+        "modern": 117,
+        "errors": [],
+        "overflow": []
+      },
+      "status": "FAIL",
+      "failure": "locator.tap: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#bu3857-hint')\u001b[22m\n\u001b[2m    - locator resolved to <button title=\"Hint\" type=\"button\" id=\"bu3857-hint\" aria-label=\"Hint\" class=\"bu3863-toolbtn\">…</button>\u001b[22m\n\u001b[2m  - attempting tap action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"day-bubble  \">…</div> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying tap action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"day-bubble  \">…</div> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying tap action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    54 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div class=\"day-bubble  \">…</div> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying tap action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at /tmp/bu-reconcile/browser-audit.cjs:20:34"
+    },
+    {
+      "engine": "webkit",
+      "width": 320,
+      "tag": "live",
+      "checks": [
+        "60 unique Daily discoveries; 33 runtime Crossword packs; 87 modern wheel answers; 11 modern chapters registered",
+        "All 117 modern discoveries rendered, no unavailable puzzle"
+      ],
+      "errors": [],
+      "render": {
+        "modern": 117,
+        "errors": [],
+        "overflow": []
+      },
+      "status": "FAIL",
+      "failure": "locator.tap: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#bu3857-hint')\u001b[22m\n\u001b[2m    - locator resolved to <button title=\"Hint\" type=\"button\" id=\"bu3857-hint\" aria-label=\"Hint\" class=\"bu3863-toolbtn\">…</button>\u001b[22m\n\u001b[2m  - attempting tap action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"day-bubble  \">…</div> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying tap action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div class=\"day-bubble  \">…</div> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying tap action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    54 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <div class=\"day-bubble  \">…</div> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying tap action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at /tmp/bu-reconcile/browser-audit.cjs:20:34"
+    },
+    {
+      "engine": "webkit",
+      "width": 430,
+      "tag": "test",
+      "checks": [
+        "60 unique Daily discoveries; 33 runtime Crossword packs; 87 modern wheel answers; 11 modern chapters registered",
+        "All 117 modern discoveries rendered, no unavailable puzzle"
+      ],
+      "errors": [],
+      "render": {
+        "modern": 117,
+        "errors": [],
+        "overflow": []
+      },
+      "status": "FAIL",
+      "failure": "locator.tap: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#bu3857-hint')\u001b[22m\n\u001b[2m    - locator resolved to <button title=\"Hint\" type=\"button\" id=\"bu3857-hint\" aria-label=\"Hint\" class=\"bu3863-toolbtn\">…</button>\u001b[22m\n\u001b[2m  - attempting tap action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <h2 id=\"daily-title\">Your Daily Reward</h2> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying tap action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <h2 id=\"daily-title\">Your Daily Reward</h2> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying tap action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    53 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <h2 id=\"daily-title\">Your Daily Reward</h2> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying tap action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at /tmp/bu-reconcile/browser-audit.cjs:20:34"
+    },
+    {
+      "engine": "webkit",
+      "width": 430,
+      "tag": "live",
+      "checks": [
+        "60 unique Daily discoveries; 33 runtime Crossword packs; 87 modern wheel answers; 11 modern chapters registered",
+        "All 117 modern discoveries rendered, no unavailable puzzle"
+      ],
+      "errors": [],
+      "render": {
+        "modern": 117,
+        "errors": [],
+        "overflow": []
+      },
+      "status": "FAIL",
+      "failure": "locator.tap: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#bu3857-hint')\u001b[22m\n\u001b[2m    - locator resolved to <button title=\"Hint\" type=\"button\" id=\"bu3857-hint\" aria-label=\"Hint\" class=\"bu3863-toolbtn\">…</button>\u001b[22m\n\u001b[2m  - attempting tap action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <h2 id=\"daily-title\">Your Daily Reward</h2> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying tap action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is visible, enabled and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <h2 id=\"daily-title\">Your Daily Reward</h2> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m    - retrying tap action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    53 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is visible, enabled and stable\u001b[22m\n\u001b[2m       - scrolling into view if needed\u001b[22m\n\u001b[2m       - done scrolling\u001b[22m\n\u001b[2m       - <h2 id=\"daily-title\">Your Daily Reward</h2> from <div role=\"dialog\" id=\"daily-modal\" aria-modal=\"true\" class=\"daily-mask\" aria-labelledby=\"daily-title\">…</div> subtree intercepts pointer events\u001b[22m\n\u001b[2m     - retrying tap action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n    at /tmp/bu-reconcile/browser-audit.cjs:20:34"
+    }
+  ]
+}

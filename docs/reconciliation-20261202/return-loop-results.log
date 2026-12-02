@@ -1,0 +1,4 @@
+INIT_390 {"state":{"balance":600,"lives":5,"refillAt":0,"pot":0,"chain":0,"best":0,"totalCorrect":0,"insurance":0,"owned":[],"achievements":[],"mastery":{"active":false,"progress":0,"awarded":[]},"answerCount":0},"products":8,"layout":{"x":0,"right":0,"width":0}}
+PASS_JAMES_390 {"books":true,"cards":true,"streak":true,"bank":true,"lives":true,"insured":true,"mastery":true,"persistent":true}
+INIT_832 {"state":{"balance":600,"lives":5,"refillAt":0,"pot":0,"chain":0,"best":0,"totalCorrect":0,"insurance":0,"owned":[],"achievements":[],"mastery":{"active":false,"progress":0,"awarded":[]},"answerCount":0},"products":8,"layout":{"x":0,"right":0,"width":0}}
+PASS_JAMES_832 {"books":true,"cards":true,"streak":true,"bank":true,"lives":true,"insured":true,"mastery":true,"persistent":true}

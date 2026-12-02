@@ -1,0 +1,9 @@
+PASS test chromium 320
+PASS live chromium 320
+PASS test chromium 430
+PASS live chromium 430
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+PASS test webkit 320
+PASS live webkit 320
+PASS test webkit 430
+PASS live webkit 430

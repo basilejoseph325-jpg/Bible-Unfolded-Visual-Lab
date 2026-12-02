@@ -1,0 +1,986 @@
+[
+  {
+    "group": "G10",
+    "category": "E",
+    "live_path": "bible-book-guides/books-v3.css",
+    "test_path": "bible-book-guides/books-v3.css",
+    "liveLastChange": "77a8bc8f28cf53c7fa432343fbe46884c046082f 2026-11-14 fix(LIVE): Bible Books title spacing and shelf refresh returns home",
+    "testLastChange": "8942e19b1fee77a7e6fa443328ae594d7cae64fa 2026-11-14 fix(TEST): give two-line Bible Books title a full-height header"
+  },
+  {
+    "group": "G10",
+    "category": "F",
+    "live_path": "bible-book-guides/books-v3.js",
+    "test_path": "bible-book-guides/books-v3.js",
+    "liveLastChange": "c14eef424781024a7606eeb5183cdbc794d70787 2026-11-14 feat(LIVE): Numbers \u2014 all 36 chapters in Bible Books Made Simple",
+    "testLastChange": "f5c9eb4f0b2f75cc284c2c1a7c263fff43bb900c 2026-11-14 feat(TEST): fourth Numbers book reading guide, 36 parts and separate progress"
+  },
+  {
+    "group": "G10",
+    "category": "E",
+    "live_path": "bible-book-guides/exodus-draft.json",
+    "test_path": "bible-book-guides/exodus-draft.json",
+    "liveLastChange": "2bd104e543a757449e1b71949528af6b98bee45a 2026-11-14 feat(LIVE): Exodus reading guide \u2014 all 40 chapters in 30 parts",
+    "testLastChange": "b17f0cb0774f23a8172b3422a9e6897ec8b381e1 2026-11-14 feat(TEST): Exodus Bible Books Made Simple \u2014 30 parts covering chapters 1\u201340"
+  },
+  {
+    "group": "G10",
+    "category": "E",
+    "live_path": "bible-book-guides/genesis-draft.json",
+    "test_path": "bible-book-guides/genesis-draft.json",
+    "liveLastChange": "c08fa62a26a31614bd10a00d6c80ed476811934a 2026-11-14 feat(LIVE): Bible Books Made Simple separate reading mode and home card",
+    "testLastChange": "1bc3303dd0886f1de0e2716c9cc8120fec0fac6c 2026-11-14 feat(TEST): Genesis Bible Books 23-part reader and Story Adventure escape hatch"
+  },
+  {
+    "group": "G10",
+    "category": "F",
+    "live_path": "bible-book-guides/index.html",
+    "test_path": "bible-book-guides/index.html",
+    "liveLastChange": "c14eef424781024a7606eeb5183cdbc794d70787 2026-11-14 feat(LIVE): Numbers \u2014 all 36 chapters in Bible Books Made Simple",
+    "testLastChange": "db9d8e9cbd1f7af43c4efa24270a86cd6a712363 2026-11-17 Integrate approved Word Trails 51\u201355 with shared wallet, progression and strict V2 backup bounds"
+  },
+  {
+    "group": "G10",
+    "category": "E",
+    "live_path": "bible-book-guides/leviticus-draft.json",
+    "test_path": "bible-book-guides/leviticus-draft.json",
+    "liveLastChange": "07f7ea79f8134f0b3768bc676820d74b6e2fdb50 2026-11-14 feat(LIVE): Leviticus reading guide \u2014 27 chapters in 27 parts",
+    "testLastChange": "6846d988d1095b695490dc5485a57071f2ac6084 2026-11-14 feat(TEST): Leviticus Bible Books Made Simple \u2014 all 27 chapters"
+  },
+  {
+    "group": "G10",
+    "category": "F",
+    "live_path": "",
+    "test_path": "bible-book-guides/mode-navigation-v3.js",
+    "liveLastChange": null,
+    "testLastChange": "498bf60b7be39fbf16750265c23cfe246b58e5e8 2026-11-15 fix(TEST): enforce Books unlock before full-page navigation"
+  },
+  {
+    "group": "G10",
+    "category": "E",
+    "live_path": "bible-book-guides/numbers-draft.json",
+    "test_path": "bible-book-guides/numbers-draft.json",
+    "liveLastChange": "c14eef424781024a7606eeb5183cdbc794d70787 2026-11-14 feat(LIVE): Numbers \u2014 all 36 chapters in Bible Books Made Simple",
+    "testLastChange": "9c9849a724165a5262256d0a75f79d7517367989 2026-11-14 content(TEST): complete Numbers 36 chapter reading guide with JW.org references"
+  },
+  {
+    "group": "G17",
+    "category": "C",
+    "live_path": "",
+    "test_path": "bible-book-guides/preview.html",
+    "liveLastChange": null,
+    "testLastChange": "1e8c515f51bcd001a6db1f56389390e53f1dcfe8 2026-11-14 fix(bible books): old preview link now opens full-page reader"
+  },
+  {
+    "group": "G10",
+    "category": "F",
+    "live_path": "bible-book-guides/read.html",
+    "test_path": "bible-book-guides/read.html",
+    "liveLastChange": "c14eef424781024a7606eeb5183cdbc794d70787 2026-11-14 feat(LIVE): Numbers \u2014 all 36 chapters in Bible Books Made Simple",
+    "testLastChange": "db9d8e9cbd1f7af43c4efa24270a86cd6a712363 2026-11-17 Integrate approved Word Trails 51\u201355 with shared wallet, progression and strict V2 backup bounds"
+  },
+  {
+    "group": "G17",
+    "category": "C",
+    "live_path": "",
+    "test_path": "bible-book-guides/reader.css",
+    "liveLastChange": null,
+    "testLastChange": "1bc3303dd0886f1de0e2716c9cc8120fec0fac6c 2026-11-14 feat(TEST): Genesis Bible Books 23-part reader and Story Adventure escape hatch"
+  },
+  {
+    "group": "G17",
+    "category": "C",
+    "live_path": "",
+    "test_path": "bible-book-guides/reader.js",
+    "liveLastChange": null,
+    "testLastChange": "1bc3303dd0886f1de0e2716c9cc8120fec0fac6c 2026-11-14 feat(TEST): Genesis Bible Books 23-part reader and Story Adventure escape hatch"
+  },
+  {
+    "group": "G25",
+    "category": "E",
+    "live_path": "bible-scholar-bank.js",
+    "test_path": "",
+    "liveLastChange": "178a11047ade057f5bb47733b4e026586ecf4d0a 2026-10-21 Rename bible-scholar-bank.txt to bible-scholar-bank.js",
+    "testLastChange": null
+  },
+  {
+    "group": "G02",
+    "category": "F",
+    "live_path": "bible_unfolded_core_part1.js",
+    "test_path": "bible_unfolded_core_part1.js",
+    "liveLastChange": "66c649980e25167adf747c5373859afe4c34b862 2026-10-29 Add files via upload",
+    "testLastChange": "b9897de397cbc52faf84f36c02df51e493432ee4 2026-11-15 Review remaining 108 Story discoveries and individualize scene narration"
+  },
+  {
+    "group": "G02",
+    "category": "F",
+    "live_path": "bible_unfolded_core_part2.js",
+    "test_path": "bible_unfolded_core_part2.js",
+    "liveLastChange": "66c649980e25167adf747c5373859afe4c34b862 2026-10-29 Add files via upload",
+    "testLastChange": "b9897de397cbc52faf84f36c02df51e493432ee4 2026-11-15 Review remaining 108 Story discoveries and individualize scene narration"
+  },
+  {
+    "group": "G02",
+    "category": "F",
+    "live_path": "bible_unfolded_core_part3.js",
+    "test_path": "bible_unfolded_core_part3.js",
+    "liveLastChange": "80441ebeff6c958fccf3c94e16421ac7935088a1 2026-11-14 LIVE: Genesis Episode 11 \u2014 Jacob's Years in Haran",
+    "testLastChange": "c3b16fc41c0e8ab684085ebae7e3407fc7dc2d41 2026-11-15 Polish story conversations and verify reviewed scenes across phone viewports"
+  },
+  {
+    "group": "G02",
+    "category": "F",
+    "live_path": "bible_unfolded_core_part5.js",
+    "test_path": "bible_unfolded_core_part5.js",
+    "liveLastChange": "80441ebeff6c958fccf3c94e16421ac7935088a1 2026-11-14 LIVE: Genesis Episode 11 \u2014 Jacob's Years in Haran",
+    "testLastChange": "b9897de397cbc52faf84f36c02df51e493432ee4 2026-11-15 Review remaining 108 Story discoveries and individualize scene narration"
+  },
+  {
+    "group": "G14",
+    "category": "F",
+    "live_path": "bu-platform-rewards-v1.js",
+    "test_path": "bu-platform-rewards-v1.js",
+    "liveLastChange": "d829ed9df3d0da569edf33f20201be2fa0d8b8a0 2026-11-21 LIVE: shared Insight Tokens for Word Trails with retained progress",
+    "testLastChange": "54b3432093faa3fd7834e598fe1f142a8448cd0a 2026-11-09 Shared core Phase 2: create one canonical rewards/wheel service for main TEST engine and Word Trails"
+  },
+  {
+    "group": "G14",
+    "category": "F",
+    "live_path": "bu-platform-saves-v2.js",
+    "test_path": "bu-platform-saves-v2.js",
+    "liveLastChange": "f914a311a1913704ce4a6c0cb5e3149b3704939f 2026-11-21 LIVE: extend Word Trails to 55 levels and fix swipe-to-tap input",
+    "testLastChange": "e3135eff507d2d196d2cbbb5da0ec7f35d4f1beb 2026-11-13 TEST v35 native Settings Import button intercepts old handler and opens readonly review instead"
+  },
+  {
+    "group": "G24",
+    "category": "E",
+    "live_path": "crossword-scripture-packs-live-v1.js",
+    "test_path": "crossword-scripture-packs-22-to-30-test-v1.js",
+    "liveLastChange": "2a9d63611e6c098e2e4ff18a40fb8a6e0bd270db 2026-11-14 LIVE: Daily Discovery 60 + Scripture Crosswords 33 (no editorial dropdown)",
+    "testLastChange": "5180ae683f98188cc39a00e28beb93715981d549 2026-11-14 fix: keep all 24 real legacy Crossword packs and append nine new boards to reach 33"
+  },
+  {
+    "group": "G11",
+    "category": "E",
+    "live_path": "daily-discovery-insights-content-v1.js",
+    "test_path": "daily-discovery-insights-content-test-v1.js",
+    "liveLastChange": "2a9d63611e6c098e2e4ff18a40fb8a6e0bd270db 2026-11-14 LIVE: Daily Discovery 60 + Scripture Crosswords 33 (no editorial dropdown)",
+    "testLastChange": "46d918145f7dd84b134b7e06d02280f2d41ac78a 2026-11-14 edit(TEST): make Stephen's mercy discussion question conversational and unambiguous"
+  },
+  {
+    "group": "G11",
+    "category": "E",
+    "live_path": "daily-discovery-illustrated-v1.css",
+    "test_path": "daily-discovery-meaningful-test-v1.css",
+    "liveLastChange": "2a9d63611e6c098e2e4ff18a40fb8a6e0bd270db 2026-11-14 LIVE: Daily Discovery 60 + Scripture Crosswords 33 (no editorial dropdown)",
+    "testLastChange": "f68fb83d6bd70b7a35d8310f908b63cf8f8bbea9 2026-11-13 TEST Daily: show full 16:9 art; no star or lettering over photos; clean parchment chapter title"
+  },
+  {
+    "group": "G11",
+    "category": "E",
+    "live_path": "daily-discovery-illustrated-v1.js",
+    "test_path": "daily-discovery-meaningful-test-v1.js",
+    "liveLastChange": "2a9d63611e6c098e2e4ff18a40fb8a6e0bd270db 2026-11-14 LIVE: Daily Discovery 60 + Scripture Crosswords 33 (no editorial dropdown)",
+    "testLastChange": "b9c7d244deeacb36a49d1acc6a7fe8ea66f0d0e8 2026-11-14 fix(test): restore Daily Discovery 60-chapter dropdown by default; keep LIVE daily-only"
+  },
+  {
+    "group": "G11",
+    "category": "E",
+    "live_path": "daily-discovery-question-premium.css",
+    "test_path": "daily-discovery-question-premium.css",
+    "liveLastChange": "a4956724347a89b6f75d878549ed42783076f8a1 2026-11-04 LIVE: restore carved stone material and clear red feedback on each wrong Daily Discovery answer",
+    "testLastChange": "29fac00b6882c669a3e74f0575ef59914828548f 2026-11-04 Visual Lab: deepen all Daily Discovery stone tablets and restore repeatable red/green feedback"
+  },
+  {
+    "group": "G16",
+    "category": "D",
+    "live_path": "",
+    "test_path": "daily-engagement-hall-test-v1.css",
+    "liveLastChange": null,
+    "testLastChange": "df3610bcaf02239f39ceef8938fbe36bea2e75b9 2026-11-09 TEST only: add Daily Discovery Hall premium visual system"
+  },
+  {
+    "group": "G16",
+    "category": "D",
+    "live_path": "",
+    "test_path": "daily-engagement-hall-test-v1.js",
+    "liveLastChange": null,
+    "testLastChange": "815bc9c937389b3cfc0b2f88a353b0c03ef94a84 2026-11-09 TEST Hall: add reliable direct preview entry alongside visible home card"
+  },
+  {
+    "group": "G16",
+    "category": "D",
+    "live_path": "",
+    "test_path": "daily-treasure-quest-test-v2.css",
+    "liveLastChange": null,
+    "testLastChange": "e3b5342433589a2800b86c435522386b27045493 2026-11-09 TEST V2.1: fix plain bonus buttons, add real treasure chest art and fit CTA landscape"
+  },
+  {
+    "group": "G16",
+    "category": "D",
+    "live_path": "",
+    "test_path": "daily-treasure-quest-test-v2.js",
+    "liveLastChange": null,
+    "testLastChange": "4c98f65306ab88dc7a40fdf89b17979b4e323f1c 2026-11-09 TEST V2.1: replace abstract mystery squares with illustrated gold treasure chests"
+  },
+  {
+    "group": "G17",
+    "category": "C",
+    "live_path": "",
+    "test_path": "experiments/bible-books-spark-v1.css",
+    "liveLastChange": null,
+    "testLastChange": "e5a4155d7d13589b7b1cb031ce26d8b667531f43 2026-11-07 Visual Lab Genesis Scripture Sparks: fix crossword tiles collapsing into lines on mobile"
+  },
+  {
+    "group": "G17",
+    "category": "C",
+    "live_path": "",
+    "test_path": "experiments/bible-books-spark-v1.html",
+    "liveLastChange": null,
+    "testLastChange": "63343bc9927626841c6db7eb7e324c02f33d27ce 2026-11-07 Visual Lab: isolate Genesis single-wheel Scripture Sparks crossword test page"
+  },
+  {
+    "group": "G17",
+    "category": "C",
+    "live_path": "",
+    "test_path": "experiments/bible-books-spark-v1.js",
+    "liveLastChange": null,
+    "testLastChange": "373923c1b35b788d26f5891ba37907f07ffa0af2 2026-11-07 Visual Lab Genesis Scripture Sparks: avoid transient startup toast obscuring puzzle screenshot"
+  },
+  {
+    "group": "G17",
+    "category": "C",
+    "live_path": "",
+    "test_path": "experiments/bible-books-spark-v2.css",
+    "liveLastChange": null,
+    "testLastChange": "fbbdb525d79d2a0ceb3008ffe904ea368e3d50d9 2026-11-07 Visual Lab: keep Scripture Spark corner button clear of enlarged 4x4 tiles"
+  },
+  {
+    "group": "G17",
+    "category": "C",
+    "live_path": "",
+    "test_path": "experiments/bible-books-spark-v2.html",
+    "liveLastChange": null,
+    "testLastChange": "6c221d6af782f4a797812dfdf1073486ec4f13af 2026-11-07 Visual Lab V2: cache-bust Wordscapes-size board and correct accessible 4x4 puzzle description"
+  },
+  {
+    "group": "G17",
+    "category": "C",
+    "live_path": "",
+    "test_path": "experiments/bible-books-spark-v2.js",
+    "liveLastChange": null,
+    "testLastChange": "d461e178a7ab6b2b72ea7b23ba6b577ef36962a1 2026-11-07 Visual Lab V2: switch to true four-by-four intersecting crossword, freeing height for larger Wordscapes tiles"
+  },
+  {
+    "group": "G17",
+    "category": "C",
+    "live_path": "",
+    "test_path": "experiments/bible-books-spark-v3.css",
+    "liveLastChange": null,
+    "testLastChange": "f574e06a9fdda81bc8af98d8fedeee923fd1c3bb 2026-11-07 Visual Lab XL V3: balance header and protect large clean board blocks from overlay"
+  },
+  {
+    "group": "G17",
+    "category": "C",
+    "live_path": "",
+    "test_path": "experiments/bible-books-spark-v3.html",
+    "liveLastChange": null,
+    "testLastChange": "fff2767d986cfd258bc96b0e28819eb3fe22412a 2026-11-07 Visual Lab XL V3: move unique Scripture Spark button into left header group, avoid tile overlay"
+  },
+  {
+    "group": "G17",
+    "category": "C",
+    "live_path": "",
+    "test_path": "experiments/bible-books-spark-v3.js",
+    "liveLastChange": null,
+    "testLastChange": "46a9bef1b923be97a887ba4ad54e4ac953d03f78 2026-11-07 Visual Lab V3: four genuinely crossing ACTION-wheel words and optional CAIN bonus"
+  },
+  {
+    "group": "G17",
+    "category": "C",
+    "live_path": "",
+    "test_path": "experiments/bible-books-spark-v4.css",
+    "liveLastChange": null,
+    "testLastChange": "2a4f97ee754cd09cedf0cfc5da8d3388fb60e2ed 2026-11-07 Visual Lab V4: 5x5 chunky Wordscapes-proportion crossword, preserve large wheel"
+  },
+  {
+    "group": "G17",
+    "category": "C",
+    "live_path": "",
+    "test_path": "experiments/bible-books-spark-v4.html",
+    "liveLastChange": null,
+    "testLastChange": "7dc4cd3acb8598ed0f3b2363e78a85eef538e73e 2026-11-07 Visual Lab V4: 5x5 chunky Wordscapes-proportion crossword, preserve large wheel"
+  },
+  {
+    "group": "G17",
+    "category": "C",
+    "live_path": "",
+    "test_path": "experiments/bible-books-spark-v4.js",
+    "liveLastChange": null,
+    "testLastChange": "8963d6038660dd775ec9283b6a8bae9e429c34f7 2026-11-07 Visual Lab V4: 5x5 chunky Wordscapes-proportion crossword, preserve large wheel"
+  },
+  {
+    "group": "G15",
+    "category": "E",
+    "live_path": "",
+    "test_path": "experiments/bu-test-insight-native-bridge-v2.js",
+    "liveLastChange": null,
+    "testLastChange": "ac233275d334458d86631786d2321739971a7f52 2026-11-16 Finish native startup after the TEST writer lock is owned"
+  },
+  {
+    "group": "G15",
+    "category": "E",
+    "live_path": "",
+    "test_path": "experiments/bu-test-insight-wallet-qa.html",
+    "liveLastChange": null,
+    "testLastChange": "bc5c527a7cae04498c7de1cff3164d6aa588b66c 2026-11-16 QA: add isolated wallet fixture outside actual game"
+  },
+  {
+    "group": "G15",
+    "category": "E",
+    "live_path": "",
+    "test_path": "experiments/bu-test-insight-wallet-v1.js",
+    "liveLastChange": null,
+    "testLastChange": "8a331bdf985ab4391a9a11b455d61ae89d0adb98 2026-11-16 Safety: fence TEST wallet to Visual Lab path and accept structured-clone records"
+  },
+  {
+    "group": "G15",
+    "category": "E",
+    "live_path": "",
+    "test_path": "experiments/bu-test-insight-word-trails-bridge-v1.js",
+    "liveLastChange": null,
+    "testLastChange": "ced1867fef782942d23cf8be3ec7278d4956aefa 2026-11-16 TEST candidate: parent-authorized Word Trails Insight Token bridge with fixed reward rules"
+  },
+  {
+    "group": "G15",
+    "category": "E",
+    "live_path": "",
+    "test_path": "experiments/bu-test-native-storage-fence-v1.js",
+    "liveLastChange": null,
+    "testLastChange": "f5a5d932d998e0450467104e9e80467b474bc3ca 2026-11-17 Use explicit Books path suffixes for wallet bootstrap reload marker"
+  },
+  {
+    "group": "G15",
+    "category": "E",
+    "live_path": "",
+    "test_path": "experiments/bu-test-shared-backup-v2.js",
+    "liveLastChange": null,
+    "testLastChange": "db9d8e9cbd1f7af43c4efa24270a86cd6a712363 2026-11-17 Integrate approved Word Trails 51\u201355 with shared wallet, progression and strict V2 backup bounds"
+  },
+  {
+    "group": "G15",
+    "category": "E",
+    "live_path": "",
+    "test_path": "experiments/bu-test-word-trails-economy-v1.js",
+    "liveLastChange": null,
+    "testLastChange": "dcf38ed03501f8a84455bb61a240c3cd16653ade 2026-11-16 TEST economy: permit future Levels 51\u201355 without changing initial 50-level budget"
+  },
+  {
+    "group": "G12",
+    "category": "E",
+    "live_path": "experiments/family-clue-relay-v1.html",
+    "test_path": "experiments/family-clue-relay-v1.html",
+    "liveLastChange": "cd86bb4d3d853798e48b23af658da8e2c4ece4a5 2026-11-17 Force fresh corrected Clue Relay scripts when LIVE candidate is published",
+    "testLastChange": "f85bd62c3a0f30e302add64c0b8093e4562948cf 2026-11-16 Relay review: preload existing parchment and wax images before answer reveal"
+  },
+  {
+    "group": "G12",
+    "category": "E",
+    "live_path": "experiments/family-clue-relay-v1.js",
+    "test_path": "experiments/family-clue-relay-v1.js",
+    "liveLastChange": "610a665c80d4f04e26c3448584d2767a31f1abea 2026-11-17 Bring tested zero-cost family answer handling to selective LIVE candidate",
+    "testLastChange": "33b3c5727fe6472694bec53723ab7bd347b5b3ba 2026-11-17 Add two-tap family Count It option for spoken and misspelled answers"
+  },
+  {
+    "group": "G17",
+    "category": "C",
+    "live_path": "",
+    "test_path": "experiments/story-crossword-concept-v1.html",
+    "liveLastChange": null,
+    "testLastChange": "a88814dc9dfa7f124c17b30bc42f6c50a65dec57 2026-11-07 Visual Lab concept polish: unclutter Genesis header and reuse approved gold hint icon"
+  },
+  {
+    "group": "G15",
+    "category": "E",
+    "live_path": "",
+    "test_path": "experiments/word-trails-checkpoint-rehearsal-v2.html",
+    "liveLastChange": null,
+    "testLastChange": "2d4b91d0222813e70d3b573e37d43b2ac9d1a438 2026-11-13 TEST-only Word Trails recovery checkpoint download, explicit transfer and safe recovery rehearsal screen"
+  },
+  {
+    "group": "G15",
+    "category": "E",
+    "live_path": "",
+    "test_path": "experiments/word-trails-checkpoint-rehearsal-v2.js",
+    "liveLastChange": null,
+    "testLastChange": "d982b2fc5e1a568e2f29b33c4fd06d1cc2a60f20 2026-11-13 TEST practice Word Trails checkpoint download/upload, explicit opt-in and guarded rollback UI with fake memory"
+  },
+  {
+    "group": "G07",
+    "category": "F",
+    "live_path": "experiments/word-trails-daily-v1.html",
+    "test_path": "experiments/word-trails-daily-v1.html",
+    "liveLastChange": "67a9020455f98318c518e5e989a285ac80e167b6 2026-11-15 LIVE: 50-level Word Trails, seamless Daily, continuous music, retained safe backups",
+    "testLastChange": "db9d8e9cbd1f7af43c4efa24270a86cd6a712363 2026-11-17 Integrate approved Word Trails 51\u201355 with shared wallet, progression and strict V2 backup bounds"
+  },
+  {
+    "group": "G07",
+    "category": "F",
+    "live_path": "experiments/word-trails-daily-v1.js",
+    "test_path": "experiments/word-trails-daily-v1.js",
+    "liveLastChange": "67a9020455f98318c518e5e989a285ac80e167b6 2026-11-15 LIVE: 50-level Word Trails, seamless Daily, continuous music, retained safe backups",
+    "testLastChange": "c21f7bd7b916ac4fd629d84f838fb73af46e0a06 2026-11-15 TEST: Bible-rich Daily Trail, Journal and refresh-to-home"
+  },
+  {
+    "group": "G15",
+    "category": "E",
+    "live_path": "",
+    "test_path": "experiments/word-trails-exclusive-consent-boundary-v2.js",
+    "liveLastChange": null,
+    "testLastChange": "9dd5990c09db1ac84a12572766778e450377beb7 2026-11-13 TEST only: non-automatic exclusive Web Lock boundary for consent-based crossword progress transfers"
+  },
+  {
+    "group": "G07",
+    "category": "F",
+    "live_path": "experiments/word-trails-feel-v2.js",
+    "test_path": "experiments/word-trails-feel-v2.js",
+    "liveLastChange": "67a9020455f98318c518e5e989a285ac80e167b6 2026-11-15 LIVE: 50-level Word Trails, seamless Daily, continuous music, retained safe backups",
+    "testLastChange": "32ded8bc02e2a3d85f409641a5ee701e0fd46de3 2026-11-13 TEST Word Trails: route optional sound controls to native Settings, refuse duplicate shared audio writes"
+  },
+  {
+    "group": "G15",
+    "category": "E",
+    "live_path": "",
+    "test_path": "experiments/word-trails-full-backup-journal-guard-v6.js",
+    "liveLastChange": null,
+    "testLastChange": "3a4911f8040e0dfa10a3e810385009d80e9b868d 2026-11-13 TEST only: unlinked conflict-aware full backup journal recovery candidate v6"
+  },
+  {
+    "group": "G07",
+    "category": "F",
+    "live_path": "",
+    "test_path": "experiments/word-trails-legacy-autoimport-retirement-shim-v4.js",
+    "liveLastChange": null,
+    "testLastChange": "8fe58584db2bc4bfab169c0efc11a6a73bcf23aa 2026-11-13 TEST future-release safe no-op for old Word Trails LIVE migration URL, protecting cached HTML after approved retirement"
+  },
+  {
+    "group": "G15",
+    "category": "E",
+    "live_path": "",
+    "test_path": "experiments/word-trails-live-consent-migration-candidate-v1.js",
+    "liveLastChange": null,
+    "testLastChange": "ec265a81891f0894046b73b770fc3f46c87d4f83 2026-11-13 Preserve sandbox-backed consent migration tests after storage injection refactor"
+  },
+  {
+    "group": "G15",
+    "category": "E",
+    "live_path": "",
+    "test_path": "experiments/word-trails-live-migration-consent-gate-v4.js",
+    "liveLastChange": null,
+    "testLastChange": "a0fecba3fe8c38cb6b2755454bc0b3c76ad561a4 2026-11-13 TEST-only inert LIVE migration script-slot v4 candidate: never auto-import, require visible consent and backup"
+  },
+  {
+    "group": "G15",
+    "category": "E",
+    "live_path": "experiments/word-trails-live-migration-v1.js",
+    "test_path": "",
+    "liveLastChange": "67a9020455f98318c518e5e989a285ac80e167b6 2026-11-15 LIVE: 50-level Word Trails, seamless Daily, continuous music, retained safe backups",
+    "testLastChange": null
+  },
+  {
+    "group": "G07",
+    "category": "F",
+    "live_path": "experiments/word-trails-main-settings-v1.js",
+    "test_path": "experiments/word-trails-main-settings-v1.js",
+    "liveLastChange": "1a2ac2fa17f33a662b73200de99c776ad10cc129 2026-11-09 STAGING Word Trails NEXT 30 for LIVE: shared native shell, approved visuals, isolated balances, safe progress migration, original modes preserved",
+    "testLastChange": "3b573d2cee3d36e7b9de95a0ae8c65e773f50489 2026-11-13 TEST Word Trails: retire duplicate global audio key writer in standalone Settings"
+  },
+  {
+    "group": "G15",
+    "category": "E",
+    "live_path": "",
+    "test_path": "experiments/word-trails-native-backup-bridge-candidate-v8.js",
+    "liveLastChange": null,
+    "testLastChange": "3e52fb96a4e25397d546185d27db67023ee3a445 2026-11-13 TEST only: validate native v2 backup file and v7 locked transaction through inert synthetic v8 bridge"
+  },
+  {
+    "group": "G15",
+    "category": "E",
+    "live_path": "",
+    "test_path": "experiments/word-trails-native-full-backup-transaction-v7.js",
+    "liveLastChange": null,
+    "testLastChange": "4e85ae8d23ece4b39d39a3b8efe4257071320c88 2026-11-13 TEST-only unlinked v7 complete-backup transaction engine: explicit consent, journal, conflict checks and crash recovery"
+  },
+  {
+    "group": "G07",
+    "category": "F",
+    "live_path": "experiments/word-trails-next-v1.css",
+    "test_path": "experiments/word-trails-next-v1.css",
+    "liveLastChange": "67a9020455f98318c518e5e989a285ac80e167b6 2026-11-15 LIVE: 50-level Word Trails, seamless Daily, continuous music, retained safe backups",
+    "testLastChange": "8d772e50b2b1f76cba2aee2237e3baf650b48cc6 2026-11-16 TEST Word Trails: make coin balance explicit with COINS/TOKENS caption and refresh assets"
+  },
+  {
+    "group": "G07",
+    "category": "F",
+    "live_path": "experiments/word-trails-next-v1.html",
+    "test_path": "experiments/word-trails-next-v1.html",
+    "liveLastChange": "f914a311a1913704ce4a6c0cb5e3149b3704939f 2026-11-21 LIVE: extend Word Trails to 55 levels and fix swipe-to-tap input",
+    "testLastChange": "db9d8e9cbd1f7af43c4efa24270a86cd6a712363 2026-11-17 Integrate approved Word Trails 51\u201355 with shared wallet, progression and strict V2 backup bounds"
+  },
+  {
+    "group": "G07",
+    "category": "F",
+    "live_path": "experiments/word-trails-next-v1.js",
+    "test_path": "experiments/word-trails-next-v1.js",
+    "liveLastChange": "f914a311a1913704ce4a6c0cb5e3149b3704939f 2026-11-21 LIVE: extend Word Trails to 55 levels and fix swipe-to-tap input",
+    "testLastChange": "a009e58cbc6c898206d5588a7df4f6f801062c2e 2026-11-18 Defer native reset confirmation beyond input dispatch and rebuild reset map locks"
+  },
+  {
+    "group": "G18",
+    "category": "E",
+    "live_path": "",
+    "test_path": "experiments/word-trails-original-voice-clips-v1.js",
+    "liveLastChange": null,
+    "testLastChange": "cb259e45e2be6d88ac53ffc82325f3893e7c4db7 2026-11-09 Share identical 20 native Bible Unfolded announcer demo clips with Word Trails TEST (no voice substitutions)"
+  },
+  {
+    "group": "G15",
+    "category": "E",
+    "live_path": "",
+    "test_path": "experiments/word-trails-progress-transfer-demo-v1.html",
+    "liveLastChange": null,
+    "testLastChange": "4471a2f2ee14ab0392e5471ba7418e92fcc0062e 2026-11-13 TEST-only Word Trails consent rehearsal screen with explicit safe-data messaging"
+  },
+  {
+    "group": "G15",
+    "category": "E",
+    "live_path": "",
+    "test_path": "experiments/word-trails-progress-transfer-demo-v1.js",
+    "liveLastChange": null,
+    "testLastChange": "8970efc6effc02e66d702153d7846e2fffc4266c 2026-11-13 Keep Word Trails consent UI static safety checker focused on actual storage access"
+  },
+  {
+    "group": "G15",
+    "category": "E",
+    "live_path": "",
+    "test_path": "experiments/word-trails-recovery-checkpoint-candidate-v3.js",
+    "liveLastChange": null,
+    "testLastChange": "4b0315451fdc50687d80b0d903f72c89c487f69e 2026-11-13 TEST only: consented Word Trails checkpoint export and guarded recovery prototype v3, never auto-loaded"
+  },
+  {
+    "group": "G15",
+    "category": "E",
+    "live_path": "",
+    "test_path": "experiments/word-trails-shared-core-boundary-v1.js",
+    "liveLastChange": null,
+    "testLastChange": "e7c6860381f3265a1356455ffb075284ccc18045 2026-11-09 Shared-core audit: preserve numeric Word Trails completed-level IDs in read-only preview"
+  },
+  {
+    "group": "G07",
+    "category": "F",
+    "live_path": "experiments/word-trails-unified-menu-v1.js",
+    "test_path": "experiments/word-trails-unified-menu-v1.js",
+    "liveLastChange": "d829ed9df3d0da569edf33f20201be2fa0d8b8a0 2026-11-21 LIVE: shared Insight Tokens for Word Trails with retained progress",
+    "testLastChange": "165569549cdb05b7d1c4705e0e65d79946b22f5f 2026-11-09 Word Trails TEST: in-game Back arrow closes native parent shell instead of nesting homepage iframe"
+  },
+  {
+    "group": "G12",
+    "category": "E",
+    "live_path": "family-worship-gathering-v1.js",
+    "test_path": "family-worship-gathering-v1.js",
+    "liveLastChange": "7f32b763f126703ccf8273da4510532dc584f827 2026-12-02 feat(family): prepare selective approved expansion on production engine",
+    "testLastChange": "20e8cdd1129d755993c5535689acf6289899beeb 2026-12-01 fix(family): move Continue into setup and verify explicit save replacement"
+  },
+  {
+    "group": "G13",
+    "category": "E",
+    "live_path": "",
+    "test_path": "genesis-episode14-preview.html",
+    "liveLastChange": null,
+    "testLastChange": "2cca83e9548b093e3efc59c3fd512ab00190e71a 2026-11-15 Build Genesis Episode 14 native review candidate with twelve discoveries"
+  },
+  {
+    "group": "G22",
+    "category": "F",
+    "live_path": "index-1.html",
+    "test_path": "",
+    "liveLastChange": "969ab5d1688d9c37c74eb85b685b2b361da263e3 2026-10-24 V3.8.71",
+    "testLastChange": null
+  },
+  {
+    "group": "G22",
+    "category": "F",
+    "live_path": "index.html",
+    "test_path": "index.html",
+    "liveLastChange": "7f32b763f126703ccf8273da4510532dc584f827 2026-12-02 feat(family): prepare selective approved expansion on production engine",
+    "testLastChange": "12ec007018e1998af6cea3792f358623a7d2b3c4 2026-11-24 refine(family): personal stories, spiritual encouragement and personality predictions"
+  },
+  {
+    "group": "G08",
+    "category": "B",
+    "live_path": "",
+    "test_path": "james-return-loop-test-v1.css",
+    "liveLastChange": null,
+    "testLastChange": "64b121fc447d9d3d5ef11a42ff630ed5ff8858bc 2026-11-10 TEST: make zero-lives refill button visible on compact Trivia bar"
+  },
+  {
+    "group": "G08",
+    "category": "B",
+    "live_path": "",
+    "test_path": "james-return-loop-test-v1.js",
+    "liveLastChange": null,
+    "testLastChange": "5f4b7c1565a3f0b79c0dfcb7d14290194e214190 2026-11-16 Make the proven native Insight Token wallet standard in regular TEST"
+  },
+  {
+    "group": "G10",
+    "category": "F",
+    "live_path": "journey-cinematic.css",
+    "test_path": "journey-cinematic.css",
+    "liveLastChange": "2214144726b447a8bf19358582e9c96f788898b3 2026-11-04 Restore Bible Books artwork stylesheet import in live game",
+    "testLastChange": "3f45c932835213761916815e7dd70682a7c92be7 2026-11-04 Visual Lab: use standalone v2 Story Adventure artwork only"
+  },
+  {
+    "group": "G22",
+    "category": "F",
+    "live_path": "journey-progress-caption.js",
+    "test_path": "journey-progress-caption.js",
+    "liveLastChange": "7f32b763f126703ccf8273da4510532dc584f827 2026-12-02 feat(family): prepare selective approved expansion on production engine",
+    "testLastChange": "20e8cdd1129d755993c5535689acf6289899beeb 2026-12-01 fix(family): move Continue into setup and verify explicit save replacement"
+  },
+  {
+    "group": "G14",
+    "category": "F",
+    "live_path": "live-shared-wallet-v1.js",
+    "test_path": "",
+    "liveLastChange": "d829ed9df3d0da569edf33f20201be2fa0d8b8a0 2026-11-21 LIVE: shared Insight Tokens for Word Trails with retained progress",
+    "testLastChange": null
+  },
+  {
+    "group": "G14",
+    "category": "F",
+    "live_path": "live-word-trails-economy-v1.js",
+    "test_path": "",
+    "liveLastChange": "f914a311a1913704ce4a6c0cb5e3149b3704939f 2026-11-21 LIVE: extend Word Trails to 55 levels and fix swipe-to-tap input",
+    "testLastChange": null
+  },
+  {
+    "group": "G06",
+    "category": "F",
+    "live_path": "mixed-trivia-approved-olive-overlay.png",
+    "test_path": "",
+    "liveLastChange": "b5df04e961189080d9bc4cf6d4ae16bb79ddc330 2026-11-05 LIVE preparation: import isolated approved Mixed Trivia foliage",
+    "testLastChange": null
+  },
+  {
+    "group": "G06",
+    "category": "F",
+    "live_path": "mixed-trivia-noninteractive-visual-v1.css",
+    "test_path": "mixed-trivia-noninteractive-visual-v1.css",
+    "liveLastChange": "7a1cba9f4c3bda442fb3ea277db241d2580c23bb 2026-11-05 LIVE: promote owner-approved Mixed Trivia foliage, editorial compass, and nonbutton themes",
+    "testLastChange": "168d6495490c40763946a804a64469023ed8aad7 2026-11-05 Visual Lab: remove Mixed Trivia fake-button affordances using olive hero trim and editorial topic labels"
+  },
+  {
+    "group": "G09",
+    "category": "B",
+    "live_path": "",
+    "test_path": "native-boost-shop-test-v1.css",
+    "liveLastChange": null,
+    "testLastChange": "fcaad7124f8c630ae4cd567fc3f837e1024522c4 2026-11-10 TEST: restore visible gold Boost icon; keep Bible Trivia toolbar in one row on mobile"
+  },
+  {
+    "group": "G09",
+    "category": "B",
+    "live_path": "",
+    "test_path": "native-boost-shop-test-v1.js",
+    "liveLastChange": null,
+    "testLastChange": "5f4b7c1565a3f0b79c0dfcb7d14290194e214190 2026-11-16 Make the proven native Insight Token wallet standard in regular TEST"
+  },
+  {
+    "group": "G06",
+    "category": "B",
+    "live_path": "",
+    "test_path": "scholar-native.css",
+    "liveLastChange": null,
+    "testLastChange": "5fced2a18eb4b72ba42f1c02c1882962af88dd08 2026-10-31 Visual Lab: make Scholar cards full-bleed illustrated tiles"
+  },
+  {
+    "group": "G17",
+    "category": "C",
+    "live_path": "",
+    "test_path": "scholar-research-test.html",
+    "liveLastChange": null,
+    "testLastChange": "b60501e3ee4d0ace3cc067b8c14d922905651fed 2026-10-31 Visual Lab: standalone Scholar Research illustrated preview (12 assets, test only)"
+  },
+  {
+    "group": "G17",
+    "category": "C",
+    "live_path": "",
+    "test_path": "sound-lab.html",
+    "liveLastChange": null,
+    "testLastChange": "4da787e9b92b07fea47bcd1e089428bc8a1cc9c3 2026-11-04 Add standalone TEST-only SFX comparison lab; no game code changes"
+  },
+  {
+    "group": "G02",
+    "category": "B",
+    "live_path": "",
+    "test_path": "story-adventure-assistance.css",
+    "liveLastChange": null,
+    "testLastChange": "56253952b0e476b74874fd46eea0ae2dccd9b0dd 2026-11-14 fix(story): complete hint delivery, navigation, recovery and chapter finales"
+  },
+  {
+    "group": "G01",
+    "category": "B",
+    "live_path": "",
+    "test_path": "story-adventure-content/genesis-episode-10-test.json",
+    "liveLastChange": null,
+    "testLastChange": "b9897de397cbc52faf84f36c02df51e493432ee4 2026-11-15 Review remaining 108 Story discoveries and individualize scene narration"
+  },
+  {
+    "group": "G01",
+    "category": "B",
+    "live_path": "",
+    "test_path": "story-adventure-content/genesis-episode10-wordwheel-test-v1.json",
+    "liveLastChange": null,
+    "testLastChange": "b9897de397cbc52faf84f36c02df51e493432ee4 2026-11-15 Review remaining 108 Story discoveries and individualize scene narration"
+  },
+  {
+    "group": "G01",
+    "category": "B",
+    "live_path": "",
+    "test_path": "story-adventure-content/genesis-episode11-haran-v1.json",
+    "liveLastChange": null,
+    "testLastChange": "b9897de397cbc52faf84f36c02df51e493432ee4 2026-11-15 Review remaining 108 Story discoveries and individualize scene narration"
+  },
+  {
+    "group": "G13",
+    "category": "E",
+    "live_path": "",
+    "test_path": "story-adventure-content/genesis-episode14-native-preview.js",
+    "liveLastChange": null,
+    "testLastChange": "04c5354c1c746cc5ea1a38fa7bf9eb7ce4695ffe 2026-11-15 Episode 14: correct locked card to require Episode 13 completion"
+  },
+  {
+    "group": "G13",
+    "category": "F",
+    "live_path": "story-adventure-episode12-integration-test.js",
+    "test_path": "story-adventure-episode12-integration-test.js",
+    "liveLastChange": "169294536e6bdf3047cd556e8ee0d84a50d9f1ff 2026-11-15 LIVE: Genesis Episode 12 \u2014 Jacob and Esau: The Road Home",
+    "testLastChange": "bf5a15014b99ea0f4792277863488ac715c218a5 2026-11-15 TEST: playable illustrated Genesis Episode 12 \u2014 13 new Story discoveries"
+  },
+  {
+    "group": "G13",
+    "category": "F",
+    "live_path": "story-adventure-episode13-release.js",
+    "test_path": "story-adventure-episode13-integration-test.js",
+    "liveLastChange": "6f65d62b03293581b3ce9169ac8c48c047fe92ee 2026-11-24 LIVE: release reviewed Genesis Episodes 13\u201314 on native 55-level engine",
+    "testLastChange": "ae203b3531bac768844edaa67132dd4269f212db 2026-11-15 TEST Genesis 13: trigger current-main integration regression after 50-level Word Trails merge"
+  },
+  {
+    "group": "G13",
+    "category": "F",
+    "live_path": "story-adventure-episode14-release.js",
+    "test_path": "story-adventure-episode14-integration-test.js",
+    "liveLastChange": "6f65d62b03293581b3ce9169ac8c48c047fe92ee 2026-11-24 LIVE: release reviewed Genesis Episodes 13\u201314 on native 55-level engine",
+    "testLastChange": "39529cacea3c21c11d9fa7a20278301e3f96eeb2 2026-11-15 TEST candidate: use approved native Episode 14 engine for regular Genesis menu"
+  },
+  {
+    "group": "G13",
+    "category": "F",
+    "live_path": "story-adventure-release-compat.js",
+    "test_path": "",
+    "liveLastChange": "6f65d62b03293581b3ce9169ac8c48c047fe92ee 2026-11-24 LIVE: release reviewed Genesis Episodes 13\u201314 on native 55-level engine",
+    "testLastChange": null
+  },
+  {
+    "group": "G02",
+    "category": "B",
+    "live_path": "story-chapter-complete-v2-test.js",
+    "test_path": "story-chapter-complete-v2-test.js",
+    "liveLastChange": "6f65d62b03293581b3ce9169ac8c48c047fe92ee 2026-11-24 LIVE: release reviewed Genesis Episodes 13\u201314 on native 55-level engine",
+    "testLastChange": "b3710e8d544de23ccc8e72cf357e37690ebca24d 2026-11-15 Prepare normal TEST registration and Episode 12 unlock for Genesis 13"
+  },
+  {
+    "group": "G18",
+    "category": "D",
+    "live_path": "",
+    "test_path": "story-gesture-audio-guard.js",
+    "liveLastChange": null,
+    "testLastChange": "561773393b754af3f24b9cd0eec66fbe27664f1d 2026-11-04 Visual Lab only: isolate Genesis wheel legacy knock and overlapping swishes"
+  },
+  {
+    "group": "G06",
+    "category": "B",
+    "live_path": "",
+    "test_path": "trivia-excavated-tablets-v2.css",
+    "liveLastChange": null,
+    "testLastChange": "bd60914885b9b7ed779e187b09f07e43450d26d1 2026-11-05 Visual Lab: uniformly excavated ancient Trivia tablets V2; remove single-tablet stripe"
+  },
+  {
+    "group": "G06",
+    "category": "B",
+    "live_path": "",
+    "test_path": "trivia-excavated-tablets-v3.css",
+    "liveLastChange": null,
+    "testLastChange": "960db82695c1e9b5516640111bb2453024a0ce70 2026-11-05 Visual Lab: remove 8 cartoon blotches from Trivia relics, retain individual cracks and relief"
+  },
+  {
+    "group": "G03",
+    "category": "A",
+    "live_path": "",
+    "test_path": "trivia-genesis-food-clarity-test-v1.js",
+    "liveLastChange": null,
+    "testLastChange": "4f1e5b2259b8d134d97ea95a63be495b8396b366 2026-11-10 TEST Bible Trivia: clarify Genesis 1:29,30 with source-checked options, explanation, hint, stable scoring identity"
+  },
+  {
+    "group": "G06",
+    "category": "B",
+    "live_path": "",
+    "test_path": "trivia-landing-test-v2.html",
+    "liveLastChange": null,
+    "testLastChange": "660052590f773e3bf1865ca6b7794bd35edd0a90 2026-10-30 Add files via upload"
+  },
+  {
+    "group": "G06",
+    "category": "B",
+    "live_path": "",
+    "test_path": "trivia-landing-test.html",
+    "liveLastChange": null,
+    "testLastChange": "1138cccfa76d9979d69bd370a2afc5f4a23c4cd6 2026-10-30 Add files via upload"
+  },
+  {
+    "group": "G06",
+    "category": "F",
+    "live_path": "trivia-lives-live-v1.css",
+    "test_path": "",
+    "liveLastChange": "c05a3f22e19f4a3e1b9f688ae72a053c89202ddf 2026-11-11 LIVE approved Nov 11: stable Trivia stone/press, Word Builder score, safe native Trivia lives",
+    "testLastChange": null
+  },
+  {
+    "group": "G06",
+    "category": "F",
+    "live_path": "trivia-lives-live-v1.js",
+    "test_path": "",
+    "liveLastChange": "c05a3f22e19f4a3e1b9f688ae72a053c89202ddf 2026-11-11 LIVE approved Nov 11: stable Trivia stone/press, Word Builder score, safe native Trivia lives",
+    "testLastChange": null
+  },
+  {
+    "group": "G06",
+    "category": "B",
+    "live_path": "",
+    "test_path": "trivia-native-v2.css",
+    "liveLastChange": null,
+    "testLastChange": "4c6e77996cef7426e75700c1ac77abb51a184806 2026-10-30 Integrate approved Trivia V2 as the native Visual Lab landing controller"
+  },
+  {
+    "group": "G06",
+    "category": "B",
+    "live_path": "trivia-photo-stone-tablets-v4.css",
+    "test_path": "trivia-photo-stone-tablets-v4.css",
+    "liveLastChange": "fcc78235ede23ea4a2d8b51b2d3084c09557164b 2026-11-05 LIVE: promote approved Bible Trivia stone questions, answer parchment, and scholar round results",
+    "testLastChange": "cf717162884af52b9af02d81c1e60d5e201db377 2026-11-10 TEST: stabilize all Bible Trivia stone answer tile colors"
+  },
+  {
+    "group": "G06",
+    "category": "B",
+    "live_path": "trivia-stone-press-live-v1.css",
+    "test_path": "trivia-stone-press-v1.css",
+    "liveLastChange": "c05a3f22e19f4a3e1b9f688ae72a053c89202ddf 2026-11-11 LIVE approved Nov 11: stable Trivia stone/press, Word Builder score, safe native Trivia lives",
+    "testLastChange": "add1076d32bb670cfe61b817616952c741832407 2026-11-06 Visual Lab: tactile Trivia answer stone press survives immediate wrong/correct feedback"
+  },
+  {
+    "group": "G06",
+    "category": "B",
+    "live_path": "trivia-stone-press-live-v1.js",
+    "test_path": "trivia-stone-press-v1.js",
+    "liveLastChange": "c05a3f22e19f4a3e1b9f688ae72a053c89202ddf 2026-11-11 LIVE approved Nov 11: stable Trivia stone/press, Word Builder score, safe native Trivia lives",
+    "testLastChange": "add1076d32bb670cfe61b817616952c741832407 2026-11-06 Visual Lab: tactile Trivia answer stone press survives immediate wrong/correct feedback"
+  },
+  {
+    "group": "G06",
+    "category": "B",
+    "live_path": "trivia-stone-uniform-live-v1.css",
+    "test_path": "trivia-stone-uniform-v7.css",
+    "liveLastChange": "c05a3f22e19f4a3e1b9f688ae72a053c89202ddf 2026-11-11 LIVE approved Nov 11: stable Trivia stone/press, Word Builder score, safe native Trivia lives",
+    "testLastChange": "2bd5ff53216a98a790c9af73934d7644558fa0e7 2026-11-10 TEST: publish new direct-loaded Trivia tile texture fix"
+  },
+  {
+    "group": "G06",
+    "category": "B",
+    "live_path": "trivia-together-premium.css",
+    "test_path": "trivia-together-premium.css",
+    "liveLastChange": "df69304dde2ef4193192a7a59104b2b8203fd432 2026-11-03 Live: sync tested Play Together gold icon mask correction",
+    "testLastChange": "e2b0405f2a5496aa39f4d983117d6d2af35c2097 2026-11-03 Visual Lab: refresh Quick Play icon contrast CSS"
+  },
+  {
+    "group": "G06",
+    "category": "B",
+    "live_path": "trivia-wrong-tone-repair-v1.js",
+    "test_path": "trivia-wrong-tone-repair-v1.js",
+    "liveLastChange": "91a02a49c5f6edd090dd750715001628f95d86e6 2026-11-06 LIVE: promote approved Visual Lab V5 louder Trivia feedback, preserve correct chime and controls",
+    "testLastChange": "a2b9b38c71d0e949ec38cf35911c9aa461e04f14 2026-11-06 Visual Lab V5: replace faint wrong tones with louder two-note harmonic cue and limiter"
+  },
+  {
+    "group": "G05",
+    "category": "B",
+    "live_path": "",
+    "test_path": "word-builder-landing-banner.js",
+    "liveLastChange": null,
+    "testLastChange": "ba5f8ce0b99def4373f3ef9e5c91f938d02f360a 2026-11-03 Remove legacy Word Builder banner fade and retain full-bleed hero (Visual Lab)"
+  },
+  {
+    "group": "G05",
+    "category": "B",
+    "live_path": "word-builder-players-visual.js",
+    "test_path": "word-builder-players-visual.js",
+    "liveLastChange": "71995028753361a25740150b5b1eb865ac532ffd 2026-11-03 Promote approved Word Builder Players redesign",
+    "testLastChange": "ed7e861199693d0710154aefe576ee285ae81e9b 2026-11-03 Word Builder hero full-bleed with no color-obscuring gradient (Visual Lab)"
+  },
+  {
+    "group": "G05",
+    "category": "B",
+    "live_path": "word-builder-score-layout-live-v1.css",
+    "test_path": "word-builder-score-layout-test-v1.css",
+    "liveLastChange": "c05a3f22e19f4a3e1b9f688ae72a053c89202ddf 2026-11-11 LIVE approved Nov 11: stable Trivia stone/press, Word Builder score, safe native Trivia lives",
+    "testLastChange": "acc2733cea4c414f40a0a7de2787d75601e9ca6a 2026-11-10 TEST: fix Word Builder player score cards and played-word caption"
+  },
+  {
+    "group": "G05",
+    "category": "B",
+    "live_path": "",
+    "test_path": "word-builder-scroll-test.css",
+    "liveLastChange": null,
+    "testLastChange": "4043cd7ba4b19d21522bf5ea43f060b7673c7ed3 2026-11-02 Add isolated Word Builder scroll visual test stylesheet"
+  },
+  {
+    "group": "G15",
+    "category": "E",
+    "live_path": "",
+    "test_path": "word-trails-checkpoint-native-settings-practice-v1.js",
+    "liveLastChange": null,
+    "testLastChange": "7d823dd98fcd13a05443b18c7118c220c7de99ef 2026-11-13 TEST only: add non-invasive safe checkpoint rehearsal hyperlink to original native Settings save area"
+  },
+  {
+    "group": "G07",
+    "category": "F",
+    "live_path": "word-trails-live-bootstrap-v1.js",
+    "test_path": "",
+    "liveLastChange": "f914a311a1913704ce4a6c0cb5e3149b3704939f 2026-11-21 LIVE: extend Word Trails to 55 levels and fix swipe-to-tap input",
+    "testLastChange": null
+  },
+  {
+    "group": "G07",
+    "category": "F",
+    "live_path": "word-trails-native-shell-v1.js",
+    "test_path": "word-trails-native-shell-v1.js",
+    "liveLastChange": "f914a311a1913704ce4a6c0cb5e3149b3704939f 2026-11-21 LIVE: extend Word Trails to 55 levels and fix swipe-to-tap input",
+    "testLastChange": "db9d8e9cbd1f7af43c4efa24270a86cd6a712363 2026-11-17 Integrate approved Word Trails 51\u201355 with shared wallet, progression and strict V2 backup bounds"
+  },
+  {
+    "group": "G07",
+    "category": "F",
+    "live_path": "word-trails-next-launcher.js",
+    "test_path": "word-trails-next-launcher.js",
+    "liveLastChange": "f914a311a1913704ce4a6c0cb5e3149b3704939f 2026-11-21 LIVE: extend Word Trails to 55 levels and fix swipe-to-tap input",
+    "testLastChange": "db9d8e9cbd1f7af43c4efa24270a86cd6a712363 2026-11-17 Integrate approved Word Trails 51\u201355 with shared wallet, progression and strict V2 backup bounds"
+  }
+]

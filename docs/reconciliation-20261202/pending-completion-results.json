@@ -1,0 +1,38 @@
+[
+  {
+    "engine": "chromium",
+    "environment": "test",
+    "result": {
+      "completionVisible": true,
+      "solved": "4 / 4"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "engine": "chromium",
+    "environment": "live",
+    "result": {
+      "completionVisible": false,
+      "solved": "4 / 4"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "engine": "webkit",
+    "environment": "test",
+    "result": {
+      "completionVisible": true,
+      "solved": "4 / 4"
+    },
+    "status": "OBSERVED"
+  },
+  {
+    "engine": "webkit",
+    "environment": "live",
+    "result": {
+      "completionVisible": false,
+      "solved": "4 / 4"
+    },
+    "status": "OBSERVED"
+  }
+]
