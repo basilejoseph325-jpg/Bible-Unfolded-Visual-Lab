@@ -174,13 +174,13 @@ index 0d1a910..169865c 100644
 +</style><link rel="stylesheet" href="word-builder-flat-hero-v2.css?v=2">
 +<link rel="stylesheet" href="journey-progress-caption.css?v=1">
 +<style id="bu-scholar-illustrated-native-style">
- 
+
  /* Native Scholar Research track selection only; no global trivia changes. */
  #bu34-trivia:has(.bu3835-tracks.buScholarVisual) .bu34-body{padding:10px 12px 24px!important;display:block!important;overflow-y:auto!important;}
 @@ -2222,16 +2268,10 @@ html.reduce-motion #home .bu3924-glint{display:none!important}
  @media(min-width:620px){#bu34-body .buScholarHero{min-height:280px}#bu34-body .buScholarCards{grid-template-columns:1fr 1fr}#bu34-body .bu3835-track.buScholarCard{min-height:170px;height:clamp(170px,26vw,225px)}#bu34-body .buScholarCopy strong{font-size:clamp(19px,2.8vw,24px)}}
  @media(prefers-reduced-motion:reduce){#bu34-body .bu3835-track.buScholarCard{transition:none}}
- 
+
 -</style><link rel="stylesheet" href="trivia-together-premium.css?v=play-together-live-mask-fix-v2">
 -  <link rel="stylesheet" href="journey-cinematic.css">
 -<link rel="stylesheet" href="word-builder-flat-hero-v2.css?v=approved-20261103">
@@ -211,8 +211,8 @@ index 0d1a910..169865c 100644
  <script src="bible_unfolded_core_part4.js"></script>
 -<script src="bible_unfolded_core_part5.js?v=live-genesis11-haran-20261114-v1"></script>
 +<script src="bible_unfolded_core_part5.js?v=story-adventure-candidate-1"></script>
- 
- 
+
+
  <script id="bu3823-glitter-engine">
 @@ -3439,6 +3479,39 @@ wb36HubUI=function(b){
   const extra=document.createElement('div');extra.className='bu3844-card';

@@ -58,7 +58,7 @@ for line in git('diff','--name-status','--find-renames',LIVE,TEST).decode().spli
 assert len(rows)==742
 for name,data in [('path-differences',rows),('all-paths',[dict(path=p,live_blob=a.get(p,''),test_blob=b.get(p,''),same=a.get(p)==b.get(p),presence='both' if p in a and p in b else 'LIVE only' if p in a else 'TEST only')for p in sorted(a.keys()|b.keys())])]:
  with open(OUT/(name+'.csv'),'w')as f:
-  w=csv.DictWriter(f,fieldnames=data[0]);w.writeheader();w.writerows(data)
+  w=csv.DictWriter(f,fieldnames=data[0],lineterminator="\n");w.writeheader();w.writerows(data)
  if name=='path-differences':json.dump(data,open(OUT/(name+'.json'),'w'),indent=2)
 summary=dict(live=LIVE,test=TEST,liveFiles=len(a),testFiles=len(b),unionPaths=len(a.keys()|b.keys()),identicalPaths=sum(a.get(p)==b.get(p)for p in a.keys()|b.keys()),renameAwareDifferences=len(rows),byCategory=dict(collections.Counter(r['category']for r in rows)),byGroup=dict(collections.Counter(r['group']for r in rows)),unclassified=[r for r in rows if r['group']=='UNCLASSIFIED'])
 json.dump(summary,open(OUT/'inventory-summary.json','w'),indent=2);print(json.dumps(summary,indent=2));assert not summary['unclassified']
