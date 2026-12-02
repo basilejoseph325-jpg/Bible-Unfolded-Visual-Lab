@@ -32,12 +32,12 @@ const evidence=[];fs.mkdirSync('work/fresh-release',{recursive:true});
  for(let n=0;n<2;n++){
  await p.locator('#social-ready').tap();await p.locator('[data-social-choice="1"]').tap();assert.equal(await p.locator('[data-social-choice]').count(),0);
  if(n===0&&!replay){
- await p.locator('#fresh-leave').tap();await p.locator('#bu35-resume').tap();assert.equal(await p.locator('[data-social-choice]').count(),0);
+ await p.locator('#fresh-leave').tap();await p.locator('#bu35-new').tap();await p.locator('#bu35-resume').tap();assert.equal(await p.locator('[data-social-choice]').count(),0);
  await p.locator('#bu35-back').tap();await p.locator('#wb36-family-resume').tap();assert.equal(await p.locator('[data-social-choice]').count(),0);
  const family=await p.evaluate(()=>localStorage.getItem('bible-unfolded-family-v35')),backup=await p.evaluate(()=>BUPreviewStorageFence.makePreviewBackup());
  await p.evaluate(async data=>{await BUSharedTestBackup.validate(data);const k='bible-unfolded-family-v35',f=JSON.parse(localStorage.getItem(k));f.setup.minutes=60;localStorage.setItem(k,JSON.stringify(f));const s=BUPreviewStorageFence.sharedBackup,r=await s.inspect(data),out=await s.restore(data,r.currentHash);if(!out.ok)throw Error(out.error)},backup);
  await p.reload({waitUntil:'domcontentloaded'});await ready();assert.equal(await p.evaluate(()=>localStorage.getItem('bible-unfolded-family-v35')),family);assert.deepEqual((await snapshot()).wallet,before.wallet);
- await p.locator('#home-family').tap();await p.locator('#bu35-resume').tap();assert.equal(await p.locator('[data-social-choice]').count(),0);
+ await p.locator('#home-family').tap();await p.locator('#bu35-new').tap();await p.locator('#bu35-resume').tap();assert.equal(await p.locator('[data-social-choice]').count(),0);
  }
  await p.locator('#social-ready').tap();await p.locator('[data-social-choice="1"]').tap();await p.locator('#social-next').tap();
  }

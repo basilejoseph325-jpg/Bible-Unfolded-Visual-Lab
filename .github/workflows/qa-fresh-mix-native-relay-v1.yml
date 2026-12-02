@@ -1,7 +1,7 @@
 name: Native Fresh Mix Clue Relay
 on:
   pull_request:
-    paths: ['index.html', 'family-fresh-mix-native*', 'scripts/qa_fresh_mix_native_relay_v1.cjs', '.github/workflows/qa-fresh-mix-native-relay-v1.yml']
+    paths: ['family-worship-gathering-v1.js', 'family-worship-gathering-v1.css', 'journey-progress-caption.js', 'index.html', 'family-fresh-mix-native*', 'scripts/qa_fresh_mix_native_relay_v1.cjs', '.github/workflows/qa-fresh-mix-native-relay-v1.yml']
   workflow_dispatch:
 permissions: {contents: read}
 jobs:

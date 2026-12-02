@@ -280,3 +280,12 @@
 #bu35-family.bu-fw-gathering .bu-fw-experience-mark{position:absolute;right:10px;top:11px;color:#ffdc92;font-size:19px}
 #bu35-family.bu-fw-gathering .bu-fw-experience:focus-visible{outline:3px solid #ffdf96;outline-offset:3px}
 @media(min-width:380px){#bu35-family.bu-fw-gathering .bu-fw-experiences{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* A single compact resume row on setup; no separate Play Together card. */
+#bu35-family #bu-fw-saved-session{margin:0 0 10px;padding:10px 12px;border:1px solid #bba16e99;border-radius:12px;background:linear-gradient(145deg,#173e45,#092b38);color:#f9e9c5}
+#bu35-family #bu-fw-saved-session strong{display:block;font:700 16px/1.25 Georgia,serif;color:#ffe3a0}
+#bu35-family #bu-fw-saved-session p{margin:5px 0 7px;font:400 12px/1.4 system-ui,sans-serif;overflow-wrap:anywhere}
+#bu35-family .bu-fw-saved-actions{display:flex;align-items:center;gap:8px}
+#bu35-family .bu-fw-saved-actions button{margin:0;min-height:44px;padding:8px 12px;font-size:14px;touch-action:manipulation}
+#bu35-family .bu-fw-saved-actions #bu35-resume{flex:1}
+#bu35-family .bu-fw-saved-actions #bu35-discard{width:auto;flex:0 0 auto}
