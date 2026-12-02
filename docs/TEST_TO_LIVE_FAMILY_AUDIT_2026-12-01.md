@@ -41,6 +41,10 @@ Rechecked baseline `b7247b4` against deployed TEST `b0a24e8`:
 - Story scroll workflow requires `family-worship-picker-gallery-v3.js?v=20261106-cain-abel-v7`; PR #71 intentionally updated that gallery cache token. Story scroll JS/CSS themselves are byte-identical.
 - These remain actual red historical checks, not passing tests. No assertions weakened and no unrelated production behavior changed to satisfy stale markers.
 
+## Native engine compatibility checked
+
+Decoded both packed engines read-only and compared `bu35Begin`, `bu35Save`, `bu35RenderHub`, `bu35RenderSetup`, `bu3825Playlist`, `bu3829MixInDiscussions` and `bu35AfterTurn`: all seven function sections are byte-identical at the inspected baselines. The single save key and native overwrite confirmation already match. This supports an additive Family transfer without replacing packed core files; combined LIVE-candidate browser/backup testing remains required.
+
 ## Promotion gates
 
 1. Independent review of this TEST candidate; TEST publication only after approval.
