@@ -1,8 +1,8 @@
 # Staged TEST-to-LIVE reconciliation — implementation checkpoint
 
-Last updated December 3, 2026. Owner approved the reconciliation findings and staged candidate preparation. **No LIVE merge or deployment is authorized.** Current verified LIVE main is teaching release `567ef128456bf073df7ac4be0cfc939e1c3964a7`; TEST main remains `62407b9be1be2fdd501e0a6f0aa80d080472ae96`.
+Last updated December 3, 2026. Owner approved controlled sequential promotion of PRs31–33 subject to review/dependency/regression/preservation gates. **Stages3–5 are not authorized for LIVE deployment.** Current verified LIVE main is teaching release `567ef128456bf073df7ac4be0cfc939e1c3964a7`; TEST main remains `62407b9be1be2fdd501e0a6f0aa80d080472ae96`.
 
-Fresh remote code recovery: Story-Trails `checkpoint/live-before-staged-reconciliation-20261202` at `86411fb`. Earlier LIVE/TEST reconciliation checkpoints remain. No actual player profile or backup was imported/reset. Read the [complete inventory](TEST_TO_LIVE_RECONCILIATION_2026-12-02.md) before resuming; its full path/field classification remains valid because neither main changed.
+Fresh remote code recovery: Story-Trails `checkpoint/live-before-staged-reconciliation-20261202` at `86411fb`. Earlier LIVE/TEST reconciliation checkpoints remain. No actual player profile or backup was imported/reset. Read the [complete inventory](TEST_TO_LIVE_RECONCILIATION_2026-12-02.md) before resuming; its full path/field classification is the original pinned audit; the deployment sections update only the groups actually promoted.
 
 ## Historical controlled-promotion preflight — December 3
 
