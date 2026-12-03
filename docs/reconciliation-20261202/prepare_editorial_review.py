@@ -54,6 +54,8 @@ if args.current_live:
    chapter=item['chapter'];ident=item['id'];before=next(d for d in data['BU3857_DATA'][chapter]['discoveries']if d['id']==ident)
    item['before']={'discovery':normalized(before),'wordWheel':normalized(data['BU_HQ_WORDS'].get(ident))}
   item['changedFields']=[r for r in item['changedFields']if r['category']=='B']
+ packet['releasedTeachingOnlyContextsExcluded']=[item['id']for item in items if not item['changedFields']]
+ items[:]=[item for item in items if item['changedFields']]
  packet.update(live=current['live'],reviewScope='400 pending B field rows only; teaching A rows are already released and excluded from changedFields',currentSnapshotSha256=hashlib.sha256(args.current_live.read_bytes()).hexdigest(),pendingFieldCount=sum(r['category']=='B'for r in fields))
  output=OUT/'story-editorial-current-review-packet.json'
 json.dump(packet,open(output,'w'),indent=2,ensure_ascii=False)

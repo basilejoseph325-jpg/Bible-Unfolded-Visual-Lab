@@ -2049,5 +2049,8 @@
       "category": "B"
     }
   ],
-  "note": "Current packet generation independently asserts releasedA equalsTEST and allpendingB remain original before-values; structural evidence is not biblical/editorial signoff."
+  "note": "Current packet generation independently asserts releasedA equalsTEST and allpendingB remain original before-values; structural evidence is not biblical/editorial signoff.",
+  "pendingDiscoveryContexts": 161,
+  "teachingOnlyContextExcluded": "g10-d06",
+  "pendingChapters": 17
 }
