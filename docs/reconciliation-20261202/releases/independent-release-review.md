@@ -105,3 +105,21 @@ Independent verification on exact0aa:
 - Earlier fresh independent cumulative reading4/4 and recovery4/4,35/14/14/33 models remain applicable by exact unchanged runtime/test bytes. No new browser rerun required beyond the directly corrected preservation suite.
 
 Owner has already granted conditional PR31–33 merge/deployment authorization. No additional owner approval is required once exact0aaCI and remaining hosted verification gates pass. Approval here is independent technical review; hosted32 certification and exactnewheadCI remain gates before33promotion, followed by published mergedSHA/bytes/cache/runtime verification. Accepted physical-device/audio/knownFamilyoverlap deferrals persist as open, not passed. Stages3–5 and DidYouKnow implementation remain outside authorization.
+
+## Current Family WebKit CI failure investigation — pending classification
+
+0aaCI reports real correct-answer tap intercepted by bu35-inline-score for Isaiah65:21–23 question (BU34_BANK.promise[12], correctD “People will enjoy what they build and grow rather than see others take the benefits.”). This is a current failed gate, not retrospectively passed. No forced input, runtime layout edit or assertion removal authorized/performed by reviewer.
+
+Independent comparative setup verifies reviewed4d baseline tree equals actualda038 merge tree and Family/native-core runtime bytes equal0aa candidate. However byte equality alone is insufficient to certify the exact failing rendered state as the accepted preexisting overlap deferral.
+
+Independent probes in disposable WebKit profiles:
+- Simplified native question fixture: baseline32 and candidate33 at320/430 all realD taps succeed.
+- Faithful full mixed reading/beyond/Relay/prediction/native backup restore+reload path and two-replay reward fixture: baseline32 at320/430 succeeds, including exactIsaiah question on both replay1 turns, real taps, original completion/replay rewards/ownership/settings/oldtrail checks. A short real native Genesis question was pinned on replay0 to reach replay1 deterministically; no engine/handler replacement.
+- At320 exactIsaiah D rect y431.6875,height61; at430 y464.5625,height46, with center hit actual answer button. Does not reproduce reported CI interception locally.
+
+Evidence: /tmp/independent-family-overlap-evidence.json, /tmp/independent-family-replay-route.cjs, /tmp/independent-family-replay-baseline.log. Same full-route candidate comparison running. Existing approval is technical exact-code approval subject to remainingCI/hosted gates; this specific gate is not yet satisfied or independently classified as accepted deferral. Recommend preserve failure evidence and obtain comparable baseline/candidate state on same CI environment if local renders continue passing. Deterministic reward fixture is reasonable for reward logic only if separately retain exact long-answer regression evidence; it cannot by itself prove this failure preexisting or turn input coverage into a pass.
+Independent same faithful full-route candidate33 comparison finished PASS WebKit320/430 with identical exactIsaiah D geometry/hit and original rewards/replay/settings/ownership/oldTrail assertions. Evidence /tmp/independent-family-replay-candidate.log. No new runtime regression reproduced; specific CI interception remains unclassified independently, not declared passed or accepted merely because local cases pass.
+
+### Diagnostic unchanged CI rerun assessment
+
+No objection to one unchanged failed-job rerun on exact0aa. This preserves actual real taps, random native content and all original assertions; it does not bypass input or pin away the failed case. Retain original failed job/artifact (parent reports /tmp/ci0aa-family-rewards/fresh-release/webkit-320-finish.png proves first replay finished), local comparative evidence and explicit unclassified intermittent interception risk. Repeated failure or new material regression evidence means hold33. If unchanged rerun and every remaining gate pass, reviewer will assess release eligibility on complete evidence without calling specific original failure proven accepted baseline overlap. No release assessment issued yet; current0aa code approval remains subject to gates.

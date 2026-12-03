@@ -1,0 +1,14 @@
+{
+  "head": "0aa67274ca57dc8a0d5d9ce2c0f7a60f0db39141",
+  "failedJob": 144638475492,
+  "run": 47213983457,
+  "assertion": "real tap on correctanswer3 intercepted by bu35-inline-score",
+  "answer": "People will enjoy what they build and grow rather than see others take the benefits.",
+  "artifact": 15780190389,
+  "artifactMeaning": "first320px replay finished; no failing-screen capture was produced by original test",
+  "classification": "unresolved intermittent CI input interception; NOT proved to be accepted Trivia overlap",
+  "comparativeProof": "independent full mixed/restore/replay exactquestion realtaps PASS baseline32 and candidate33 WebKit320/430, runtimeFamily/core byteidentity; no local repro",
+  "next": "one unchanged failed-job diagnostic rerun once containing workflow completes; no assertion/input bypass; if repeat failure hold33",
+  "current": "25success2running1failure; two remaining jobs dependency installation",
+  "ownerDataAccessed": false
+}
