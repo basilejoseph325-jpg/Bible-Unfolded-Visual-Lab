@@ -1,0 +1,2 @@
+PASS_NATIVE_TOUCH_CAPTURE 320 12 real swipe→tap pairs, instant/held taps, immediate/20/250ms gaps, no ghost/duplicate, keyboard, balance unchanged
+PASS_NATIVE_TOUCH_CAPTURE 430 12 real swipe→tap pairs, instant/held taps, immediate/20/250ms gaps, no ghost/duplicate, keyboard, balance unchanged
