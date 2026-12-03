@@ -1,10 +1,10 @@
 # Staged TEST-to-LIVE reconciliation — implementation checkpoint
 
-Last updated December 3, 2026. Owner approved the reconciliation findings and staged candidate preparation. **No LIVE merge or deployment is authorized.** LIVE main remains `86411fb76d1856b2c481847ebac1d1a08de051d7`; TEST main remains `62407b9be1be2fdd501e0a6f0aa80d080472ae96`.
+Last updated December 3, 2026. Owner approved the reconciliation findings and staged candidate preparation. **No LIVE merge or deployment is authorized.** Current verified LIVE main is teaching release `567ef128456bf073df7ac4be0cfc939e1c3964a7`; TEST main remains `62407b9be1be2fdd501e0a6f0aa80d080472ae96`.
 
 Fresh remote code recovery: Story-Trails `checkpoint/live-before-staged-reconciliation-20261202` at `86411fb`. Earlier LIVE/TEST reconciliation checkpoints remain. No actual player profile or backup was imported/reset. Read the [complete inventory](TEST_TO_LIVE_RECONCILIATION_2026-12-02.md) before resuming; its full path/field classification remains valid because neither main changed.
 
-## Controlled promotion preflight — December 3
+## Historical controlled-promotion preflight — December 3
 
 The owner has now authorized controlled sequential promotion of #31/#32/#33 **only after their review, dependency, cumulative regression and preservation gates pass**. This does not authorize deployment of Stages 3–5.
 
@@ -14,12 +14,20 @@ The owner has now authorized controlled sequential promotion of #31/#32/#33 **on
 - GitHub review submissions and comment timelines for all three candidates are empty at preflight. The same assistant authored them; do not invent an independent approval or treat green tests as one. Reviewer assignment is pending: separate review agent if explicitly authorized, otherwise the requested ChatGPT review.
 - No merge/deployment occurred. After independent review, recheck main immediately before #31; verify its hosted deployment before reconciling #32 and #33. Keep #31 before #33. Rebase/reconcile strict cumulative scope gates against the actual promoted baseline and rerun combined regression; the old individual green checks alone do not certify the reconciled heads.
 
+## Verified deployment 1 — teaching, December 3
+
+Separate independent reviewer `/root/independent_release_review` approved exact head `6569924` after actual source inspection and independent Chromium/WebKit 320/430 tests. The owner’s conditional promotion authorization was applied only after preflight scope/wallet/restore and17/17 CI were reconfirmed. Verified remote recovery `checkpoint/live-before-teaching-20261203` preserves `86411fb`.
+
+PR #31 merged as **`567ef128456bf073df7ac4be0cfc939e1c3964a7`**. GitHub Pages run **47206309884** successfully deployed that exact merge. **63/63 selected published files** match; hosted teaching4/4 and wallet4/4 browser cases plus daily reward, level50 seal, hint rollback/paid recovery and single-writer checks pass in both engines. All profiles disposable. Teaching group A corrections are now LIVE; remaining B Story fields are not silently promoted.
+
+[Deployment evidence](reconciliation-20261202/releases/teaching-deployment.json) and [independent review findings](reconciliation-20261202/releases/independent-release-review.md) are permanent. The independent reviewer rejected original PR32 `1e4b6e3` because normal wallet journal events froze Books. It was never deployed. Corrected head `4d91a486` is independently approved after four actual browser cases and21 additional guard edge cases; its new cumulative CI must pass before promotion. PR33’s original isolated head is approved, but reconciliation and independent cumulative review are still required after #32.
+
 ## Reviewable candidates
 
 | Candidate | Branch / latest implementation checkpoint | Status |
 | --- | --- | --- |
-| [LIVE PR #31 — teaching](https://github.com/basilejoseph325-jpg/Story-Trails/pull/31) | `feature/live-teaching-corrections-20261202` · `6569924bd0dd59119847ddc45818746d8ed245b7` | DRAFT. Rehoboth meaning/explanation/third hint and Genesis food-provision precision. Exact reviewed TEST copy; one additive bank adapter, stable rewards identity. **17/17 hosted checks PASS**. |
-| [LIVE PR #32 — separate reading backups](https://github.com/basilejoseph325-jpg/Story-Trails/pull/32) | `feature/live-reading-backup-coverage-20261202` · `1e4b6e3ede83dfc033bcc395b397f30c33bc5a5c` | DRAFT. Existing LIVE v2 coordinator extended with nine exact reading keys, bounded validation, transactional rollback/recovery and stale-Books guard. Old files preserve current collections. **20/20 hosted checks PASS**. |
+| [LIVE PR #31 — teaching](https://github.com/basilejoseph325-jpg/Story-Trails/pull/31) | `feature/live-teaching-corrections-20261202` · `6569924bd0dd59119847ddc45818746d8ed245b7` | **DEPLOYED as567ef128**, independently reviewed and hosted-verified. Rehoboth meaning/explanation/third hint and Genesis food-provision precision. Exact reviewed TEST copy; one additive bank adapter, stable rewards identity. **17/17 hosted checks PASS**. |
+| [LIVE PR #32 — separate reading backups](https://github.com/basilejoseph325-jpg/Story-Trails/pull/32) | `feature/live-reading-backup-coverage-20261202` · `4d91a48653b2664aa1cb3505e2ff8d66ada8990e` | DRAFT, reconciled onto567ef128; independent blocker fixed and re-approved; cumulative CI running. Original rejected head1e4b6e3 was never deployed. Existing LIVE v2 coordinator extended with nine exact reading keys, bounded validation, transactional rollback/recovery and stale-Books guard. Old files preserve current collections. Original head had20/20 checks; those did not catch the independently discovered freeze. Corrected-head CI is tracked separately. |
 | [LIVE PR #33 — recovery/resume](https://github.com/basilejoseph325-jpg/Story-Trails/pull/33) | `feature/live-recovery-resume-20261202` · `c3ddda6f8f3920a200197e4c4a3dbc1431949b78` | DRAFT, based on PR #31. Interrupted Word Trails completion, native reset/focus and failed reset rollback; Behind the Name resume/replay. **28/28 final-head hosted checks PASS**; earlier failed cache/card assertions and their corrected reruns remain in the PR history. |
 
 PR #33 targets main so existing production workflows run. Its stage-2-only [comparison](https://github.com/basilejoseph325-jpg/Story-Trails/compare/6569924bd0dd59119847ddc45818746d8ed245b7...c3ddda6f8f3920a200197e4c4a3dbc1431949b78) excludes PR #31. Handle teaching first if later approved. Do not merge #33 merely because it contains the teaching commit.
