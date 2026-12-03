@@ -4,6 +4,16 @@ Last updated December 3, 2026. Owner approved the reconciliation findings and st
 
 Fresh remote code recovery: Story-Trails `checkpoint/live-before-staged-reconciliation-20261202` at `86411fb`. Earlier LIVE/TEST reconciliation checkpoints remain. No actual player profile or backup was imported/reset. Read the [complete inventory](TEST_TO_LIVE_RECONCILIATION_2026-12-02.md) before resuming; its full path/field classification remains valid because neither main changed.
 
+## Controlled promotion preflight — December 3
+
+The owner has now authorized controlled sequential promotion of #31/#32/#33 **only after their review, dependency, cumulative regression and preservation gates pass**. This does not authorize deployment of Stages 3–5.
+
+- Current PR heads and green hosted checks reconfirmed: #31 `6569924` 17/17, #32 `1e4b6e3` 20/20, #33 `c3ddda6` 28/28. All remain DRAFT; both main heads unchanged.
+- Fresh verified remote code recovery `checkpoint/live-before-teaching-20261203` points to LIVE `86411fb76d1856b2c481847ebac1d1a08de051d7`.
+- Teaching's 521-file preservation gate and existing wallet/55-level/restore models rerun successfully. These author-side rechecks are not independent review.
+- GitHub review submissions and comment timelines for all three candidates are empty at preflight. The same assistant authored them; do not invent an independent approval or treat green tests as one. Reviewer assignment is pending: separate review agent if explicitly authorized, otherwise the requested ChatGPT review.
+- No merge/deployment occurred. After independent review, recheck main immediately before #31; verify its hosted deployment before reconciling #32 and #33. Keep #31 before #33. Rebase/reconcile strict cumulative scope gates against the actual promoted baseline and rerun combined regression; the old individual green checks alone do not certify the reconciled heads.
+
 ## Reviewable candidates
 
 | Candidate | Branch / latest implementation checkpoint | Status |
