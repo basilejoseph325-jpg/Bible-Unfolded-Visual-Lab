@@ -1,5 +1,7 @@
 # Complete TEST-to-LIVE promotion inventory — December 2, 2026
 
+> Implementation checkpoint (December 3): the owner approved staged candidate preparation. See [current candidate progress and future initiatives](LIVE_STAGED_RECONCILIATION_PROGRESS.md). The pinned findings below remain historical; neither main has changed.
+
 **Investigation and promotion plan only. No application code, player data, merge or deployment changed.** This supersedes the *outstanding inventory* in the earlier selective Family audit; the old audit remains historical evidence.
 
 ## Executive finding
@@ -140,7 +142,7 @@ After each reviewed release, re-run this pinned-tree/field inventory against the
 - [x] Classify experimental, paused, environment-only and reverse-protection differences.
 - [x] Run isolated browser/model/parity/export probes and retain failures as well as reruns.
 - [x] Prepare dependency-based staged promotion plan and update the existing inventory.
-- [ ] Independent review of these findings and authorization of implementation scope.
+- [x] Independent review of these findings and authorization of staged candidate preparation (owner instruction; no deployment authorization).
 - [ ] Prepare selective production candidates and run their full changed-system regressions.
 - [ ] Explicit authorization before any LIVE merge/deploy; update tracker after each reviewed stage.
 - [ ] Final comprehensive cross-device QA, including accepted iPhone/Safari and Trivia deferrals.

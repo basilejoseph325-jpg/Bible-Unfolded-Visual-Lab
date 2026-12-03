@@ -1,0 +1,61 @@
+# Staged TEST-to-LIVE reconciliation — implementation checkpoint
+
+Last updated December 3, 2026. Owner approved the reconciliation findings and staged candidate preparation. **No LIVE merge or deployment is authorized.** LIVE main remains `86411fb76d1856b2c481847ebac1d1a08de051d7`; TEST main remains `62407b9be1be2fdd501e0a6f0aa80d080472ae96`.
+
+Fresh remote code recovery: Story-Trails `checkpoint/live-before-staged-reconciliation-20261202` at `86411fb`. Earlier LIVE/TEST reconciliation checkpoints remain. No actual player profile or backup was imported/reset. Read the [complete inventory](TEST_TO_LIVE_RECONCILIATION_2026-12-02.md) before resuming; its full path/field classification remains valid because neither main changed.
+
+## Reviewable candidates
+
+| Candidate | Branch / latest implementation checkpoint | Status |
+| --- | --- | --- |
+| [LIVE PR #31 — teaching](https://github.com/basilejoseph325-jpg/Story-Trails/pull/31) | `feature/live-teaching-corrections-20261202` · `6569924bd0dd59119847ddc45818746d8ed245b7` | DRAFT. Rehoboth meaning/explanation/third hint and Genesis food-provision precision. Exact reviewed TEST copy; one additive bank adapter, stable rewards identity. **17/17 hosted checks PASS**. |
+| [LIVE PR #32 — separate reading backups](https://github.com/basilejoseph325-jpg/Story-Trails/pull/32) | `feature/live-reading-backup-coverage-20261202` · `1e4b6e3ede83dfc033bcc395b397f30c33bc5a5c` | DRAFT. Existing LIVE v2 coordinator extended with nine exact reading keys, bounded validation, transactional rollback/recovery and stale-Books guard. Old files preserve current collections. **20/20 hosted checks PASS**. |
+| [LIVE PR #33 — recovery/resume](https://github.com/basilejoseph325-jpg/Story-Trails/pull/33) | `feature/live-recovery-resume-20261202` · `c3ddda6f8f3920a200197e4c4a3dbc1431949b78` | DRAFT, based on PR #31. Interrupted Word Trails completion, native reset/focus and failed reset rollback; Behind the Name resume/replay. **28/28 final-head hosted checks PASS**; earlier failed cache/card assertions and their corrected reruns remain in the PR history. |
+
+PR #33 targets main so existing production workflows run. Its stage-2-only [comparison](https://github.com/basilejoseph325-jpg/Story-Trails/compare/6569924bd0dd59119847ddc45818746d8ed245b7...c3ddda6f8f3920a200197e4c4a3dbc1431949b78) excludes PR #31. Handle teaching first if later approved. Do not merge #33 merely because it contains the teaching commit.
+
+PR #32 is deliberately independent of those two candidates. Before any combined promotion, retarget against the then-current reviewed main, reconcile the additive QA scope delegations/allowlists and index cache entries, and run combined regressions. Individual passing candidates do not imply a combined tree has passed. Preserve all original behavioral assertions; regenerate strict code baselines only for reviewed changes. No blanket TEST merge.
+
+## Actual verification and investigated failures
+
+- Teaching: Chromium/WebKit × 320/430; real hint purchase at 15/25, refresh/resume without a repeat charge, rendered source explanation, incorrect-answer retry, correct answer and replay identity. 521-file unchanged scope. Existing 14-case wallet, 14-case level-save, 33-case restore models pass.
+- Reading backup: 35 new model cases include v1/v2 absence preservation, explicit empty slots, 12 invalid reading sections, nine write rollback and nine interrupted-journal recovery points, damaged-current repair and TEST namespace canaries. Four real Settings export/file-restore/reload and stale-second-Books-tab cases pass. Existing four-browser restore tests (v1/v2, damaged files, quarantine, interrupted recovery) and complete native mode/audio/settings/save compatibility pass. The final scope protects 517 other production files.
+- Recovery: four real browser cases check completion credits exactly four tokens once, 230 historical coins preserved, canceled/accepted/failed-write reset and Names positions/hints/mastery/replay. Original Chromium CDP test passes **24 real swipe→tap pairs**, cancel and keyboard controls. Existing native 51–55 suite passes **20 level playthroughs** over two browsers/two sizes, hints/discoveries/bonus words, old50 unlocks51, completed55 restore compatibility and replay protection. Teaching passes against the combined stage-1/2 candidate. Wallet/restore models pass. Final scope protects 513 other production files, exact two engine patches and cache-only loader changes.
+- Current candidate failures were investigated, not relabeled as historical passes. Backup compatibility initially compared `2.2.0-live-reading` with the old API string; the new test asserts the exact new reading contract before comparing unchanged modes/audio/settings. Recovery's old source/Trivia checks now require its exact new cache chain. The Family Relay card check sampled before an existing animation-frame mount; it now waits for that render while retaining exact one-card/no-home-duplicate assertions. A local WebKit case reproduced count 0 followed by the card 22 ms later; all four mixed reward/private-restore cases pass. No Family runtime was changed.
+- Earlier fixture mistakes were corrected to exercise native retry/round rewards and dialog completion; no input, scoring or protection checks were disabled. Initial and final evidence is described in each candidate's permanent notes and PR history.
+- **Five historical TEST marker checks remain red**, separately from these current candidate fixes. They are not claimed passed.
+
+These are disposable automated contexts and model fixtures. Physical iPhone/Safari acceptance, the known Trivia overlap and previously accepted physical audio review remain deferred to final comprehensive QA; none is marked passed or used as a blanket blocker for unrelated candidates.
+
+## Next gate: Story editorial/engine stage
+
+The original findings approval did not certify every outstanding Story sentence. The full Headquarters rulebook, [§2A steps 9–11](BIBLE_UNFOLDED_HEADQUARTERS_RULEBOOK_WITH_JAMES_ADDENDUM.md), requires a **“separate editorial signoff”** and says **“Do not claim independent review when none occurred.”** The owner explicitly retained independent editorial review requirements for this reconciliation.
+
+A [complete reviewer packet](reconciliation-20261202/story-editorial-review-packet.json) now supplies the full effective before/candidate question, answer, interaction/word wheel, narration, hints, explanation and references for all 162 affected older discoveries, plus eight endings and the added contextual-hint maps. It verifies captured bank hashes against the pinned inventory and includes the historical item-level source/readability evidence. It is **review-only**, not loaded by either game. Rebuild with `prepare_editorial_review.py` beside it.
+
+Review the 400 B field rows using that full context and the official linked passages; retain already verified A teaching fields rather than redoing them. Record item-level independent factual/readability decisions and any required corrections. Do not treat a syntax/hash pass, previous author notes or a new bulk rewrite as independent editorial acceptance.
+
+After that signoff, prepare the coupled Story engine/editorial candidate selectively: hint receipts/debit, reveals/Points, checkpoint recovery, context renderer, modal cleanup, restart, Scripture links and endings must remain compatible with LIVE's current wallet and G12–14 release wrappers. Run all 201 discoveries, both engines, reward/replay, hints, old/new backups, storage faults and navigation. This stage is **not implemented or declared complete** by PRs #31–33.
+
+## Later stages — preserve order and approval boundaries
+
+- **Stage 4, production-compatible economy extensions:** queued after Story helper compatibility and review. Reuse existing Return Challenge and Power-Up Shop behavior with bounded native inventory/receipt validation, rollback, restore and duplicate-prevention tests. Keep LIVE Books access; TEST's 180-token Books gate must not newly lock or resell an existing LIVE entitlement. No TEST credit/inventory conversion, new competing wallet or automatic grant. Surface any remaining stakes/payout/ownership decision explicitly before activation.
+- **Stage 5, remaining approved presentation/usability:** queued; promote only genuinely missing, already-approved improvements. Preserve LIVE's short-height Word Builder safety budget, accepted masks/hero paths, touch authority and audio ownership. The rulebook's unapproved November 3 banner experiment, paused Treasure Quest/Discovery Hall, old SVG prototypes and developer tools are not newly approved by this reconciliation.
+- Do not lose older open drafts. Their dispositions remain in the inventory; never merge obsolete Genesis #22/#23/#28 or old LIVE #12 to replace released content.
+
+## Future initiative — not part of this reconciliation
+
+**Story Adventure “Did You Know?”** is a planned educational enhancement. Record it for a later, separately specified development initiative after reconciliation. No prompts, UI, narration, rewards, assets or engine hooks for it have been implemented in these candidates. Preserve its future status; do not quietly bundle it into Story editorial changes.
+
+## Resume checklist
+
+- [x] Preserve fresh remote LIVE code checkpoint and current main heads.
+- [x] Prepare/test draft teaching candidate; final-head hosted CI passed.
+- [x] Prepare/test separate draft reading-backup candidate; investigate version check and final-head hosted CI passed.
+- [x] Prepare/test draft recovery/resume candidate; investigate cache/async-card failures, retain strict gameplay checks.
+- [x] Confirm and record all final-head PR #33 hosted results: 28/28 PASS; investigated failures corrected without changing Family runtime or relaxing input/reward checks.
+- [x] Produce pinned full-context Story editorial review packet; no runtime content integration.
+- [ ] Independent editorial signoff before Story engine/editorial reconciliation.
+- [ ] Stage 4 production schema/entitlement integration and Stage 5 approved-only catch-up.
+- [ ] Independent candidate reviews, fresh combined checkpoint/retarget/regressions, explicit merge/deployment authorization.
+- [ ] Final comprehensive cross-device QA, including the accepted physical deferrals and Trivia overlap.

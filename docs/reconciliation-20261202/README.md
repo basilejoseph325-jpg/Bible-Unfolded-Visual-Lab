@@ -18,6 +18,10 @@ Read the [promotion inventory](../TEST_TO_LIVE_RECONCILIATION_2026-12-02.md) fir
 - `*-model.log`, `*-safety.log`, `*-scope.log`, `*-results.log`: exact local verification output. The first safety invocation's missing workflow environment is separately retained; the corrected invocation uses the existing cumulative scope gate.
 - Four PNGs: actual TEST/LIVE Story 320px WebKit and Books 430px Chromium screenshot pairs. No generated replacement art.
 
+## Staged implementation review evidence
+
+`story-editorial-review-packet.json` and `prepare_editorial_review.py` provide full before/candidate contexts for the next independent editorial gate. They are review-only, not runtime assets; the captured banks are checked against the original fingerprints. See [staged progress](../LIVE_STAGED_RECONCILIATION_PROGRESS.md) for candidate commits and current final-head checks.
+
 ## Reproduction boundaries
 
 All versions are pinned in `build_inventory.py`. Use a clean audit checkout with both Git histories available. Do not run write/fault/reset tests in an owner's browser. Tests here use new browser contexts or in-memory fixtures; do not adapt them to an actual player profile. Both local roots must serve **exact pinned trees**, not whichever `origin/main` exists in a linked worktree.
