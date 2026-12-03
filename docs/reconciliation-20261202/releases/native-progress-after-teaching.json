@@ -1,0 +1,1642 @@
+{
+  "live": "567ef128456bf073df7ac4be0cfc939e1c3964a7",
+  "test": "62407b9be1be2fdd501e0a6f0aa80d080472ae96",
+  "effectiveBanks": 135,
+  "equalBanks": 121,
+  "canonicalRemainingFields": 408,
+  "remainingPaths": [
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/0/reference"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/0/hint"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/0/narration"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/0/clue"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/1/reference"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/1/narration"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/2/reference"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/2/narration"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/3/hint"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/3/narration"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/4/reference"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/4/narration"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/4/clue"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/5/narration"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/5/clue"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/6/reference"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/6/narration"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/7/reference"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/7/hint"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/7/narration"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/7/fact"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/8/narration"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/8/clue"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/9/hint"
+    },
+    {
+      "bank": "ABRAHAM_BEATS",
+      "path": "/9/narration"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/0/narration"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/0/fact"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/1/hint"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/1/narration"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/2/narration"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/2/clue"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/3/reference"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/3/hint"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/3/narration"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/3/fact"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/3/clue"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/4/narration"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/5/narration"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/5/clue"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/6/narration"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/6/clue"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/7/reference"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/7/narration"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/7/fact"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/7/clue"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/8/narration"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/8/clue"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/9/reference"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/9/hint"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/9/narration"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/9/fact"
+    },
+    {
+      "bank": "BABEL_BEATS",
+      "path": "/9/clue"
+    },
+    {
+      "bank": "BU28_STORY_HINTS",
+      "path": "/cain"
+    },
+    {
+      "bank": "BU28_STORY_HINTS",
+      "path": "/noah"
+    },
+    {
+      "bank": "BU28_STORY_HINTS",
+      "path": "/babel"
+    },
+    {
+      "bank": "BU28_STORY_HINTS",
+      "path": "/moses_midian"
+    },
+    {
+      "bank": "BU28_STORY_HINTS",
+      "path": "/abraham"
+    },
+    {
+      "bank": "BU28_STORY_HINTS",
+      "path": "/moses"
+    },
+    {
+      "bank": "BU28_STORY_HINTS",
+      "path": "/eden"
+    },
+    {
+      "bank": "BU28_STORY_HINTS",
+      "path": "/genesis"
+    },
+    {
+      "bank": "BU28_STORY_HINTS",
+      "path": "/moses_bush"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-11/discoveries/0/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-11/discoveries/1/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-11/discoveries/1/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-11/discoveries/2/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-11/discoveries/3/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-11/discoveries/4/interaction/prompt"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-11/discoveries/4/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-11/discoveries/5/interaction/prompt"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-11/discoveries/5/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-11/discoveries/6/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-11/discoveries/7/progressiveHints/1/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-11/discoveries/7/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-11/discoveries/8/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-11/discoveries/9/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-11/discoveries/9/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-11/completionMessage"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep10/discoveries/0/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep10/discoveries/0/scripture/0/reference"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep10/discoveries/1/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep10/discoveries/2/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep10/discoveries/3/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep10/discoveries/4/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep10/discoveries/4/scripture/1"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep10/discoveries/6/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep10/discoveries/7/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep10/discoveries/7/scripture/0/reference"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep10/discoveries/8/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep10/discoveries/9/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep10/completionMessage"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep11/discoveries/0/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep11/discoveries/2/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep11/discoveries/3/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep11/discoveries/3/scripture/0/reference"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep11/discoveries/4/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep11/discoveries/5/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep11/discoveries/6/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep11/discoveries/7/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep11/discoveries/7/interaction/prompt"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep11/discoveries/8/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep11/discoveries/9/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep11/completionMessage"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep13/releaseGates/0"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep13/releaseGates/1"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep13/releaseGates/2"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep13/contentStatus"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-10/discoveries/0/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-10/discoveries/1/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-10/discoveries/2/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-10/discoveries/3/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-10/discoveries/4/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-10/discoveries/5/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-10/discoveries/5/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-10/discoveries/6/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-10/discoveries/7/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-10/discoveries/8/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-10/discoveries/9/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-10/completionMessage"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep09/discoveries/0/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep09/discoveries/0/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep09/discoveries/1/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep09/discoveries/2/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep09/discoveries/2/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep09/discoveries/2/scripture/0/reference"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep09/discoveries/3/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep09/discoveries/3/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep09/discoveries/4/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep09/discoveries/4/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep09/discoveries/4/scripture/0/reference"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep09/discoveries/5/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep09/discoveries/5/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep09/discoveries/6/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep09/discoveries/6/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep09/discoveries/6/scripture/0/reference"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep09/discoveries/7/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep09/discoveries/7/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep09/discoveries/8/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep09/completionMessage"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep14/releaseGates/0"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep14/releaseGates/1"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep14/releaseGates/2"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep14/contentStatus"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep07/discoveries/0/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep07/discoveries/1/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep07/discoveries/1/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep07/discoveries/2/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep07/discoveries/3/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep07/discoveries/3/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep07/discoveries/4/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep07/discoveries/4/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep07/discoveries/5/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep07/discoveries/6/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep07/discoveries/6/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep07/discoveries/7/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep07/discoveries/7/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep07/discoveries/8/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep07/discoveries/9/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep07/discoveries/9/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep07/completionMessage"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-12/discoveries/0/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-12/discoveries/1/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-12/discoveries/1/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-12/discoveries/2/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-12/discoveries/3/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-12/discoveries/4/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-12/discoveries/4/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-12/discoveries/5/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-12/discoveries/6/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-12/discoveries/7/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-12/discoveries/8/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-12/discoveries/8/interaction/prompt"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-12/discoveries/8/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-12/discoveries/9/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-12/discoveries/9/progressiveHints/2/text"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/exodus-12/completionMessage"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep08/discoveries/0/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep08/discoveries/0/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep08/discoveries/1/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep08/discoveries/1/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep08/discoveries/2/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep08/discoveries/2/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep08/discoveries/3/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep08/discoveries/4/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep08/discoveries/4/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep08/discoveries/5/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep08/discoveries/6/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep08/discoveries/7/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep08/discoveries/7/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep08/discoveries/8/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep08/discoveries/9/narration"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep08/discoveries/9/explanation"
+    },
+    {
+      "bank": "BU3857_DATA",
+      "path": "/genesis_ep08/completionMessage"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g11-d01/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g07-d06/clue"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g07-d06/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g07-d06/hint2"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g07-d04/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g08-d07/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g08-d05/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g10-d04/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g10-d07/hint3"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g10-d07/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g11-d03/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g08-d09/hint1"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g08-d09/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g08-d09/hint2"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g10-d05/clue"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g10-d05/hint1"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g10-d05/hint3"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g10-d05/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g10-d05/hint2"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g07-d02/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g10-d08/clue"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g10-d08/hint3"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g10-d08/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g11-d06/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g09-d08/clue"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g09-d08/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g09-d01/clue"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g09-d01/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g10-d09/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g08-d08/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g11-d10/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g08-d06/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g07-d05/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g07-d05/hint2"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g07-d07/hint1"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g07-d07/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g07-d07/hint2"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g11-d09/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g08-d01/clue"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g08-d01/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g10-d01/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g08-d02/clue"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g08-d02/hint1"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g08-d02/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g08-d02/hint2"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g11-d08/clue"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g11-d08/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g11-d08/hint2"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g09-d04/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g07-d10/clue"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g07-d10/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g07-d03/clue"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g07-d03/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g09-d03/hint1"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g09-d03/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g09-d03/hint2"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g07-d08/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g09-d07/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g10-d03/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g11-d04/hint1"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g11-d04/hint3"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g11-d04/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g11-d04/hint2"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g10-d10/hint3"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g10-d10/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g09-d06/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g08-d10/explanation"
+    },
+    {
+      "bank": "BU_HQ_WORDS",
+      "path": "/g09-d05/explanation"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/0/hint"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/0/narration"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/1/reference"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/1/narration"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/1/clue"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/2/reference"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/2/narration"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/3/reference"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/3/narration"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/3/clue"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/4/reference"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/4/hint"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/4/narration"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/5/reference"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/5/narration"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/5/clue"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/6/narration"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/7/reference"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/7/narration"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/7/fact"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/7/clue"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/8/narration"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/8/fact"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/8/clue"
+    },
+    {
+      "bank": "CAIN_BEATS",
+      "path": "/9/narration"
+    },
+    {
+      "bank": "EDEN_BEATS",
+      "path": "/0/reference"
+    },
+    {
+      "bank": "EDEN_BEATS",
+      "path": "/0/narration"
+    },
+    {
+      "bank": "EDEN_BEATS",
+      "path": "/1/narration"
+    },
+    {
+      "bank": "EDEN_BEATS",
+      "path": "/1/clue"
+    },
+    {
+      "bank": "EDEN_BEATS",
+      "path": "/2/narration"
+    },
+    {
+      "bank": "EDEN_BEATS",
+      "path": "/2/clue"
+    },
+    {
+      "bank": "EDEN_BEATS",
+      "path": "/3/narration"
+    },
+    {
+      "bank": "EDEN_BEATS",
+      "path": "/3/clue"
+    },
+    {
+      "bank": "EDEN_BEATS",
+      "path": "/4/hint"
+    },
+    {
+      "bank": "EDEN_BEATS",
+      "path": "/4/narration"
+    },
+    {
+      "bank": "EDEN_BEATS",
+      "path": "/4/clue"
+    },
+    {
+      "bank": "EDEN_BEATS",
+      "path": "/5/reference"
+    },
+    {
+      "bank": "EDEN_BEATS",
+      "path": "/5/narration"
+    },
+    {
+      "bank": "EDEN_BEATS",
+      "path": "/5/clue"
+    },
+    {
+      "bank": "EDEN_BEATS",
+      "path": "/6/narration"
+    },
+    {
+      "bank": "EDEN_BEATS",
+      "path": "/6/clue"
+    },
+    {
+      "bank": "GENESIS_BEATS",
+      "path": "/0/hint"
+    },
+    {
+      "bank": "GENESIS_BEATS",
+      "path": "/0/narration"
+    },
+    {
+      "bank": "GENESIS_BEATS",
+      "path": "/1/hint"
+    },
+    {
+      "bank": "GENESIS_BEATS",
+      "path": "/1/narration"
+    },
+    {
+      "bank": "GENESIS_BEATS",
+      "path": "/2/hint"
+    },
+    {
+      "bank": "GENESIS_BEATS",
+      "path": "/2/narration"
+    },
+    {
+      "bank": "GENESIS_BEATS",
+      "path": "/3/hint"
+    },
+    {
+      "bank": "GENESIS_BEATS",
+      "path": "/3/narration"
+    },
+    {
+      "bank": "GENESIS_BEATS",
+      "path": "/4/hint"
+    },
+    {
+      "bank": "GENESIS_BEATS",
+      "path": "/4/narration"
+    },
+    {
+      "bank": "GENESIS_BEATS",
+      "path": "/5/hint"
+    },
+    {
+      "bank": "GENESIS_BEATS",
+      "path": "/5/narration"
+    },
+    {
+      "bank": "GENESIS_BEATS",
+      "path": "/6/hint"
+    },
+    {
+      "bank": "GENESIS_BEATS",
+      "path": "/6/narration"
+    },
+    {
+      "bank": "GENESIS_BEATS",
+      "path": "/7/hint"
+    },
+    {
+      "bank": "GENESIS_BEATS",
+      "path": "/7/narration"
+    },
+    {
+      "bank": "GENESIS_BEATS",
+      "path": "/8/hint"
+    },
+    {
+      "bank": "GENESIS_BEATS",
+      "path": "/8/narration"
+    },
+    {
+      "bank": "GENESIS_BEATS",
+      "path": "/9/hint"
+    },
+    {
+      "bank": "GENESIS_BEATS",
+      "path": "/9/narration"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/0/narration"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/0/fact"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/1/reference"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/1/narration"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/1/fact"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/2/reference"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/2/narration"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/2/fact"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/3/reference"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/3/narration"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/3/fact"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/4/reference"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/4/hint"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/4/narration"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/4/fact"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/5/reference"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/5/narration"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/5/fact"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/6/reference"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/6/narration"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/6/fact"
+    },
+    {
+      "bank": "MOSES_BEATS",
+      "path": "/6/clue"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/0/reference"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/0/narration"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/0/fact"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/1/hint"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/1/narration"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/2/reference"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/2/narration"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/2/fact"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/3/reference"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/3/narration"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/3/fact"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/4/narration"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/4/fact"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/5/reference"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/5/narration"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/5/fact"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/6/narration"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/6/fact"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/7/narration"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/7/fact"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/8/narration"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/8/fact"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/9/narration"
+    },
+    {
+      "bank": "MOSES_BUSH_BEATS",
+      "path": "/9/fact"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/0/narration"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/0/fact"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/1/reference"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/1/narration"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/1/fact"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/2/narration"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/2/fact"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/3/reference"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/3/narration"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/3/fact"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/4/reference"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/4/narration"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/4/fact"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/5/reference"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/5/narration"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/5/fact"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/6/hint"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/6/narration"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/7/hint"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/7/narration"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/8/hint"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/8/narration"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/9/narration"
+    },
+    {
+      "bank": "MOSES_MIDIAN_BEATS",
+      "path": "/9/fact"
+    },
+    {
+      "bank": "NOAH_BEATS",
+      "path": "/0/narration"
+    },
+    {
+      "bank": "NOAH_BEATS",
+      "path": "/0/clue"
+    },
+    {
+      "bank": "NOAH_BEATS",
+      "path": "/1/reference"
+    },
+    {
+      "bank": "NOAH_BEATS",
+      "path": "/1/narration"
+    },
+    {
+      "bank": "NOAH_BEATS",
+      "path": "/2/reference"
+    },
+    {
+      "bank": "NOAH_BEATS",
+      "path": "/2/narration"
+    },
+    {
+      "bank": "NOAH_BEATS",
+      "path": "/2/fact"
+    },
+    {
+      "bank": "NOAH_BEATS",
+      "path": "/3/narration"
+    },
+    {
+      "bank": "NOAH_BEATS",
+      "path": "/4/narration"
+    },
+    {
+      "bank": "NOAH_BEATS",
+      "path": "/4/clue"
+    },
+    {
+      "bank": "NOAH_BEATS",
+      "path": "/5/narration"
+    },
+    {
+      "bank": "NOAH_BEATS",
+      "path": "/6/hint"
+    },
+    {
+      "bank": "NOAH_BEATS",
+      "path": "/6/narration"
+    },
+    {
+      "bank": "NOAH_BEATS",
+      "path": "/7/reference"
+    },
+    {
+      "bank": "NOAH_BEATS",
+      "path": "/7/narration"
+    },
+    {
+      "bank": "NOAH_BEATS",
+      "path": "/8/narration"
+    },
+    {
+      "bank": "NOAH_BEATS",
+      "path": "/9/narration"
+    }
+  ],
+  "note": "400 B Story rows plus8 stale metadata rows; no A teaching row remains; random wheel order normalized; mirrors excluded"
+}

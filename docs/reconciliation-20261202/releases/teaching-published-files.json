@@ -442,5 +442,17 @@
       "published": "3ece20ee3c41c7575ecea58a067a02bcf2dd19187235a74dc6ea718b7f3f4eeb",
       "matches": true
     }
+  ],
+  "plainEntryPoints": [
+    {
+      "path": "/",
+      "matches": true,
+      "published": "e9b05028990c54857b5b3d8998477132f2560972e967bf49eda9e7d4e73687f4"
+    },
+    {
+      "path": "index.html",
+      "matches": true,
+      "published": "e9b05028990c54857b5b3d8998477132f2560972e967bf49eda9e7d4e73687f4"
+    }
   ]
 }
