@@ -79,3 +79,9 @@ New baseline visual limitation: WebKit320 Genesis7 wheel crop is byte-identical 
 - [x] Complete Stage3 implementation, independent source/content approval and26/26 final CI.
 - [ ] Independent technical candidate review and separate explicit Stage3 deployment authorization; then separately authorized Stage4/Stage5 work.
 - [ ] Final comprehensive cross-device QA: accepted Trivia overlap, physical iPhone/Safari/audio and any newly identified regression.
+
+## Stage3 independent technical promotion gate — December4
+
+Separate fresh technical reviewer APPROVES exacte8d98273, after actual code/assertion inspection and fresh201-discovery/20-ending Chromium playthroughs,201-hint/fault/backup WebKit tests, models and cumulative LIVE preservation. [Independent report and evidence](reconciliation-20261202/stage3-independent-technical/README.md). WebKit320 clipping is independently cosmetic/non-blocking: identical LIVE geometry, all8 letter centers reachable, real touch solves. Retain in Stage5 presentation backlog; physical Safari/audio/Trivia remain unpassed.
+
+All26 reviewed-head CI checks remain green; current LIVE main stillcd8. Fresh verified code checkpoint `checkpoint/live-before-stage3-promotion-20261204` ->cd8c83ded288afed121ef9d3e68dda745858bdf2. User conditional authorization permits Stage3 merge/deployment now that independent gate is satisfied. Publication and hosted verification are pending; no Stage4 implementation/deployment has occurred.
