@@ -1,0 +1,51 @@
+STEP chromium 320 completed
+STEP home
+STEP shop
+STEP buy
+STEP bought
+STEP purchased
+STEP exported
+STEP resumed
+STEP modes
+PASS_LIVE_SHARED_BROWSER {"engine":"chromium","width":320,"legacyLevel42Preserved":true,"unlocked46":true,"noLegacyCoinsConverted":true,"earnedAndSpentOnce":true,"hintsAndPurchase":true,"nativePointsUnchanged":true,"backupV2Restored":true,"modesLoaded":true,"TESTUnchanged":true,"pageErrors":0}
+STEP chromium 430 completed
+STEP home
+STEP shop
+STEP buy
+STEP bought
+STEP purchased
+STEP exported
+STEP resumed
+STEP modes
+PASS_LIVE_SHARED_BROWSER {"engine":"chromium","width":430,"legacyLevel42Preserved":true,"unlocked46":true,"noLegacyCoinsConverted":true,"earnedAndSpentOnce":true,"hintsAndPurchase":true,"nativePointsUnchanged":true,"backupV2Restored":true,"modesLoaded":true,"TESTUnchanged":true,"pageErrors":0}
+PASS_LIVE_SHARED_FRESH_DAILY chromium
+PASS_LIVE_SHARED_LEVEL50_SEAL chromium
+PASS_LIVE_SHARED_HINT_ROLLBACK chromium
+PASS_LIVE_SHARED_PAID_HINT_RESUME chromium
+PASS_LIVE_SHARED_SINGLE_WRITER chromium
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+STEP webkit 320 completed
+STEP home
+STEP shop
+STEP buy
+STEP bought
+STEP purchased
+STEP exported
+STEP resumed
+STEP modes
+PASS_LIVE_SHARED_BROWSER {"engine":"webkit","width":320,"legacyLevel42Preserved":true,"unlocked46":true,"noLegacyCoinsConverted":true,"earnedAndSpentOnce":true,"hintsAndPurchase":true,"nativePointsUnchanged":true,"backupV2Restored":true,"modesLoaded":true,"TESTUnchanged":true,"pageErrors":0}
+STEP webkit 430 completed
+STEP home
+STEP shop
+STEP buy
+STEP bought
+STEP purchased
+STEP exported
+STEP resumed
+STEP modes
+PASS_LIVE_SHARED_BROWSER {"engine":"webkit","width":430,"legacyLevel42Preserved":true,"unlocked46":true,"noLegacyCoinsConverted":true,"earnedAndSpentOnce":true,"hintsAndPurchase":true,"nativePointsUnchanged":true,"backupV2Restored":true,"modesLoaded":true,"TESTUnchanged":true,"pageErrors":0}
+PASS_LIVE_SHARED_FRESH_DAILY webkit
+PASS_LIVE_SHARED_LEVEL50_SEAL webkit
+PASS_LIVE_SHARED_HINT_ROLLBACK webkit
+PASS_LIVE_SHARED_PAID_HINT_RESUME webkit
+PASS_LIVE_SHARED_SINGLE_WRITER webkit

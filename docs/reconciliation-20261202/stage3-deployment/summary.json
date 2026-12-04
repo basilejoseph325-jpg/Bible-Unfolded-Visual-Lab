@@ -1,0 +1,31 @@
+{
+  "pr": 34,
+  "reviewedHead": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+  "merge": "6be93a02e6baf4e60ad10dfaf4378b68f562288b",
+  "recovery": "checkpoint/live-before-stage3-promotion-20261204",
+  "recoveryCommit": "cd8c83ded288afed121ef9d3e68dda745858bdf2",
+  "pagesRun": 47403743713,
+  "pagesResult": "success",
+  "publishedTargetsMatched": 79,
+  "plainEntriesMatched": 2,
+  "candidateChecksPassed": 26,
+  "existingPostMergeWorkflowsPassed": 5,
+  "all201HostedProfiles": [
+    "chromium320",
+    "chromium430",
+    "webkit320",
+    "webkit430"
+  ],
+  "all201HelpFaultProfiles": [
+    "chromium320",
+    "chromium430",
+    "webkit320",
+    "webkit430"
+  ],
+  "hostedWalletReadingRecovery": "4 profiles each PASS; preservation PASS",
+  "independentTechnicalVerdict": "APPROVE exacte8; cosmetic/nonblocking clipping",
+  "independentHosted": "10 public files match and real WebKit320 solve/stay/Next PASS",
+  "actualPlayerDataAccessed": false,
+  "physicalIphoneOrAudioPassed": false,
+  "stage4Deployed": false
+}

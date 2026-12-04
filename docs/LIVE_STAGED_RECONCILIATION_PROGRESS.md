@@ -77,7 +77,8 @@ New baseline visual limitation: WebKit320 Genesis7 wheel crop is byte-identical 
 - [x] Independent biblical/editorial signoff on400 pending B rows plus34 independently re-reviewed corrections.
 - [x] Separate Stage3 draft candidate PR34 and verified recovery checkpoint.
 - [x] Complete Stage3 implementation, independent source/content approval and26/26 final CI.
-- [ ] Independent technical candidate review and separate explicit Stage3 deployment authorization; then separately authorized Stage4/Stage5 work.
+- [x] Independent technical approval; conditional owner authorization satisfied; Stage3 merged/deployed and hosted verified.
+- [ ] Stage4 production-compatible economy candidate preparation/verification; separate approval required before deployment.
 - [ ] Final comprehensive cross-device QA: accepted Trivia overlap, physical iPhone/Safari/audio and any newly identified regression.
 
 ## Stage3 independent technical promotion gate — December4
@@ -85,3 +86,13 @@ New baseline visual limitation: WebKit320 Genesis7 wheel crop is byte-identical 
 Separate fresh technical reviewer APPROVES exacte8d98273, after actual code/assertion inspection and fresh201-discovery/20-ending Chromium playthroughs,201-hint/fault/backup WebKit tests, models and cumulative LIVE preservation. [Independent report and evidence](reconciliation-20261202/stage3-independent-technical/README.md). WebKit320 clipping is independently cosmetic/non-blocking: identical LIVE geometry, all8 letter centers reachable, real touch solves. Retain in Stage5 presentation backlog; physical Safari/audio/Trivia remain unpassed.
 
 All26 reviewed-head CI checks remain green; current LIVE main stillcd8. Fresh verified code checkpoint `checkpoint/live-before-stage3-promotion-20261204` ->cd8c83ded288afed121ef9d3e68dda745858bdf2. User conditional authorization permits Stage3 merge/deployment now that independent gate is satisfied. Publication and hosted verification are pending; no Stage4 implementation/deployment has occurred.
+
+## Stage3 LIVE publication verified — December4
+
+**DEPLOYED** reviewedPR34/e8d98273 as merge **6be93a02e6baf4e60ad10dfaf4378b68f562288b**. Exact merge tree equals independently approved candidate. Pages run47403743713 SUCCESS at that exact merge; all5 existing production verification workflows SUCCESS.79 published file/cache targets plus unversioned root/index match merge bytes. Full hosted201-discovery/20-ending/reward/replay traversal passed Chromium/WebKit320/430; all201 help/fault/reveal/backup scenarios passed each profile. Hosted wallet4 plus daily/seal/hint rollback/owned paid-hint/single-writer checks, reading-backup4 (real synthetic file import/reload/stale-reader guard), recovery4 and cumulative mode/audio/settings/checkpoint preservation PASS. Independent hosted10-file hash and actual WebKit320 clipped-letter solve/stay/freshNext probe PASS. [Deployment evidence](reconciliation-20261202/stage3-deployment/).
+
+Fresh verified pre-promotion recovery checkpoint `checkpoint/live-before-stage3-promotion-20261204` ->cd8c83de. No actual player data accessed/manipulated. No new material regression found. WebKit wheel clipping is cosmetic, independently proven identical to priorLIVE and playable; retain forStage5. Physical iPhone/Safari/audio and known Trivia overlap stay deferred/not passed.
+
+G01/G02 older Story reconciliation is now promoted. **Reverse protection:** the34 reviewed wording corrections and production touch/reward safeguards are newer than TEST62407b9; later promotions must retain them, not recopy older TEST core. DidYouKnow remains future work.
+
+Stage4 preparation has begun on isolated `feature/live-economy-extensions-stage4-20261204` from6be93a0, with verified code checkpoint `checkpoint/live-before-stage4-economy-20261204` ->6be93a0. Stage4 is NOT authorized for LIVE merge/deployment. No Stage5 feature implementation.
