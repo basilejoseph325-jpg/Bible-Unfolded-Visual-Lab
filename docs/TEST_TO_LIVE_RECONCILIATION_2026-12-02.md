@@ -1,6 +1,6 @@
 # Complete TEST-to-LIVE promotion inventory — December 2, 2026
 
-> Implementation checkpoint (December 3): authorized PRs31–33 have now been independently reviewed and deployed through LIVEcd8c83de; Stages3–5 remain unpromoted. See [current candidate progress and future initiatives](LIVE_STAGED_RECONCILIATION_PROGRESS.md). The pinned findings below remain historical; the progress document records each authorized deployment and remaining group status.
+> Implementation checkpoint (December 4): authorized PRs31–33 have now been independently reviewed and deployed through LIVEcd8c83de; Stages3–5 remain unpromoted. Stage3 now has independent biblical/editorial approval and draft Story-Trails PR34; a new WebKit touch failure is under investigation and runtime verification is not complete. See [current candidate progress and future initiatives](LIVE_STAGED_RECONCILIATION_PROGRESS.md). The pinned findings below remain historical; the progress document records each authorized deployment and remaining group status.
 
 **Historical investigation snapshot at LIVE86411fb (December2). No application code, player data, merge or deployment changed during that original investigation.** This supersedes the *outstanding inventory* in the earlier selective Family audit; the old audit remains historical evidence.
 

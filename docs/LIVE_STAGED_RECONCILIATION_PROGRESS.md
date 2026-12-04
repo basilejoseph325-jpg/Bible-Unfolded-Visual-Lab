@@ -46,15 +46,17 @@ Evidence: [independent findings and approvals](reconciliation-20261202/releases/
 - Five historical TEST marker failures remain in the original audit, not relabeled as passed. They are distinct from corrected current-candidate scope/version/timing checks.
 - Physical iPhone/Safari acceptance and physical audio review remain explicitly accepted/deferred to comprehensive final cross-device QA. No new physical-device acceptance was performed. Earlier owner's Samsung Family acceptance remains historical, not exhaustive acceptance of this release.
 
-## Stage3 preparation resumed — independent editorial signoff next
+## Stage3 review checkpoint — independent editorial approved; candidate testing underway
 
 The [current full-context reviewer packet](reconciliation-20261202/story-editorial-current-review-packet.json) is refreshed from **actual publishedcd8c83de**,135 effective static banks. It asserts all12 released A teaching fields match TEST and all400 pending B rows retain their original LIVE before-values.121/135 banks match; remaining408 canonical fields are **400 pending Story B plus8 intentional release-metadata E**. Those8 should not be blindly promoted. [Current parity/disposition evidence](reconciliation-20261202/releases/native-progress-after-recovery.json).
 
 Review scope:383 discovery fields,8 chapter endings and9 contextual-hint maps, across161 remaining discovery contexts/17 older chapters (the previously counted162 included now-released Rehoboth g10-d06, which is explicitly excluded rather than reviewed again). Packet includes full before/candidate narration/questions/answers/hints/explanations/references/word-wheel context and historical official-source notes. Those notes are not new independent source verification. Do not redo released12 A corrections or released Genesis12–14.
 
-Required next gate: independent factual/readability signoff with item-level decisions against NWT2013 and official JW.org. Structural hashes and201-discovery browser play are not that signoff. Reproduce packet with prepare_editorial_review.py --current-live <captured-native-snapshot.json>; source snapshot fingerprint is embedded. Original pinned packet and findings remain historical.
+Independent editorial gate is now **APPROVED**, tied to artifact SHA256 `aa900933d3210a673d0cd6f1be4268114a754dc18c04c4ff30c0bccc6dfdf505`. A separate reviewer retrieved57 official NWT/JW.org/Insight sources, reviewed all400 pending fields/161 full contexts/8 endings/9 maps, initially required corrections, and independently re-reviewed34 corrected fields. Full individual/source decisions are preserved in [Story-Trails draft PR34](https://github.com/basilejoseph325-jpg/Story-Trails/pull/34), `docs/stage3/editorial/`. Source approval is separate from runtime readiness. Independent actual-browser parity subsequently passed434/434 field values,161/161 contexts and42/42 protected comparisons including released Genesis12–14 and Rehoboth.
 
-After signoff, selectively prepare the coupled Story engine/editorial candidate: hint receipts/debits, reveals/Points, checkpoint recovery, context renderer, modal cleanup, restart, Scripture links and endings. Preserve current authoritative wallet, reading v2.2 backups, LIVE Genesis12–14 wrappers/art and newly released Word Trails/reset/Names/cache fixes. Run all201 discoveries, both browsers, reward/replay/hints, old/new backups/storage faults/navigation. No Stage3 runtime candidate or deployment is claimed complete here.
+Candidate `17c22f55c1058bf704e50c342ed6c28223f44bda` selectively integrates reviewed content and native Story helpers on actual LIVEcd8, with verified remote checkpoint `checkpoint/live-before-story-stage3-20261204`.407 exact source spans;525 other production files remain unchanged. Production shared wallet/reading backups, Word Trails/reset/Names, Family/Noah, released Genesis/art and audio remain protected. A newly detected native reward-helper return-value mismatch is handled at Story callers by requiring authoritative saved receipts; the shared wallet is unchanged.
+
+Verification in progress: wallet14,55-level model14,reading-backup35 PASS. WebKit full201-discovery/20-ending traversal at320/430 PASS; expanded per-discovery and completion reward assertions are being rerun. Chromium all201 help purchases at320/430 plus failed writes, reveal-once, bonus retry, corrupted-JSON recovery, real touchscreen taps and backup roundtrip PASS. A WebKit wrong-answer→Clear→correct touch test currently fails and is being traced; it is **not** waived as historical. CI and cumulative production gates remain pending. PR34 stays DRAFT; no Stage3 merge or deployment authorization.
 
 ## Remaining promotion inventory and boundaries
 
@@ -68,6 +70,7 @@ After signoff, selectively prepare the coupled Story engine/editorial candidate:
 - [x] Preserve verified recovery refs; reconcile sequentially against actual LIVE; deploy only authorized31–33.
 - [x] Verify exact Pages merges, published bytes/cache/plain entries and hosted behavior; retain known failures transparently.
 - [x] Refresh permanent inventory/tracker and Stage3 full-context packet against deployedcd8c83de.
-- [ ] Independent biblical/editorial signoff on400 pending B rows before coupled Story candidate.
-- [ ] Separate Stage3 candidate/review; then Stage4 economy/ownership and Stage5 approved-only candidates.
+- [x] Independent biblical/editorial signoff on400 pending B rows plus34 independently re-reviewed corrections.
+- [x] Separate Stage3 draft candidate PR34 and verified recovery checkpoint.
+- [ ] Complete Stage3 runtime/regression verification and review; then Stage4 economy/ownership and Stage5 approved-only candidates.
 - [ ] Final comprehensive cross-device QA: accepted Trivia overlap, physical iPhone/Safari/audio and any newly identified regression.
