@@ -1,0 +1,127 @@
+{
+  "cases": [
+    {
+      "case": "RUN 0 320",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 1 430",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 2 320",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 3 430",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 4 320",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 5 430",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 6 320",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 7 430",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 8 320",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 9 430",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 10 320",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 11 430",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 12 320",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 13 430",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 14 320",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 15 430",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 16 320",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 17 430",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 18 320",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 19 430",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 20 320",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 21 430",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 22 320",
+      "step": 2,
+      "trustedPointerRelease": true
+    },
+    {
+      "case": "RUN 23 430",
+      "step": 2,
+      "trustedPointerRelease": true
+    }
+  ],
+  "passed": 24,
+  "beforeFix": "Actual trusted pointerdown/up without compatibility click failed even after1500ms",
+  "afterFix": "Same real CDP swipe then fresh Playwright touch advances from trusted touch release"
+}
