@@ -148,3 +148,7 @@ After each reviewed release, re-run this pinned-tree/field inventory against the
 - [ ] Final comprehensive cross-device QA, including accepted iPhone/Safari and Trivia deferrals.
 
 No eligible difference is silently declared deployed. There are two small ready teaching corrections, several concrete completed catch-up groups, two economy extensions with production dependencies, and explicitly separated unfinished/deferred/environment work. Verification is substantial but does **not** certify a not-yet-built combined production candidate.
+
+## December4 Stage4 candidate update
+
+G08/G09 economy catch-up is split for review: native Power-Up Shop/complete consumable backups are prepared in Story-Trails draftPR35/7ab9ad5; Return Challenge remains pending an explicit replay-reward policy decision. [Current evidence and review boundaries](reconciliation-20261202/stage4-candidate/README.md). This is preparation only, not promotion or full TEST/LIVE alignment. Stage3/newer LIVE protections remain authoritative; no TEST core or wallet blanket copy occurred. Final CI evidence must accompany independent review before any separate Stage4 deployment authorization.
