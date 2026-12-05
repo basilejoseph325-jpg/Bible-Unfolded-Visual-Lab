@@ -1,6 +1,6 @@
 # Staged TEST-to-LIVE reconciliation — current release checkpoint
 
-Current verified LIVE is **d7dd8b51e79c2b04dc1884b821ac0d84e417f00b**. PRs31–35 have completed their authorized independent-review, deployment and hosted-preservation gates (accepted/historical failures remain distinguished below). TEST main remains62407b9be1be2fdd501e0a6f0aa80d080472ae96. Stage3 and Stage4 Power-Ups are released. Return Challenge is now an integrated draftPR36 candidate (868c24d); owner-approved daily practice Mastery is implemented. Runtime review approved579f462 and fixture follow-up56b76a5; final868c24d independently APPROVED under the accepted existing Trivia-overlap deferral. Final cumulative CI is27PASS/1FAIL (independently reproduced existing Trivia overlap), not all green. It has no deployment authorization. Stage5/DidYouKnow remain outside implementation. No blanket TEST merge or actual owner-data operations occurred.
+Current published LIVE is **ef13281d536d7e96fe380035100a80a08701c13f** (owner-authorized PR36 merge, exact reviewed868c24d tree). Pages succeeded;91critical files, plain home/index and39active dependency/cache URLs match. Hosted Return native4profiles, Power-Ups4profiles and both-engine Story201 primary suites pass; remaining cumulative/recovery checks are in progress. Prior baseline/checkpointsd7dd8b51 remain available. TEST remains62407b9be1be2fdd501e0a6f0aa80d080472ae96. No actual player data operations. Stage5/DidYouKnow remain outside implementation. [Promotion evidence](reconciliation-20261202/return-deployment/README.md).
 
 The [complete original path/field inventory](TEST_TO_LIVE_RECONCILIATION_2026-12-02.md) and its1134-path/742-rename-aware comparison remain pinned historical evidence. This document records subsequent dispositions; do not rerun released work or assume the historical outstanding list is current.
 
@@ -188,3 +188,18 @@ reproduced accepted existing Trivia-overlap gate remains FAILED. No independent
 blocking finding remains. Next decision is separate explicit PR36 LIVE deployment
 authorization. Preserve checkpoints and all accepted QA limitations; do not
 interpret this review as authorization or an all-green CI result.
+
+
+## Stage4B owner-authorized LIVE promotion — hosted verification in progress
+
+PR36/868c24d was explicitly authorized after independent approval. Reverified
+remotehead868c24d, productiond7dd8b51 and recovery refs; created/read back fresh
+checkpoint/live-before-return-promotion-20261205 atd7dd8b51. Merged with expected
+head protection toef13281d536d7e96fe380035100a80a08701c13f. Git tree exactly
+matches reviewed868c24d. Pages47485229389 and ordinary Books47485229929 SUCCESS.
+Published91critical files, plain root/index and39exact active cache-query URLs
+match. Hosted Return/Mastery4profiles and Power-Ups4profiles pass; all201Story
+discoveries/20chapter endings pass in Chromium andWebKit primary suites.
+Remaining hosted cumulative/recovery checks still running; no final all-pass claim.
+Full original27PASS/1FAILED review gate and accepted QA limitations retained.
+No actual player data accessed/manipulated; no unrelated code modifications.

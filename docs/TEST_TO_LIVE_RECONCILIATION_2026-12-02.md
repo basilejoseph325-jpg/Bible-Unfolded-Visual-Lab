@@ -1,6 +1,6 @@
 # Complete TEST-to-LIVE promotion inventory — December 2, 2026
 
-> Current implementation checkpoint: PRs31–35 are independently reviewed/deployed through **LIVE d7dd8b51**. Stage3 content/engine and Stage4 Power-Up Shop are released; preserve their newer production corrections against older TEST copies. Return Challenge is integrated in draftPR36 with owner-approved practice-eligible daily Mastery; independent runtime/first fixture review passed after correction; final868c24d CI is27PASS/1FAIL (independently reproduced existing Trivia overlap), and final exact868c24d independently APPROVED under that previously accepted deferral. No Return deployment is authorized. Stage5 remains unpromoted; DidYouKnow future-only. The dated investigation below remains historical evidence. See [current progress](LIVE_STAGED_RECONCILIATION_PROGRESS.md).
+> Current implementation checkpoint: owner-authorized PR36 is published at LIVE **ef13281d536d7e96fe380035100a80a08701c13f**, tree-identical to independently approved868c24d. Pages/hash and initial hosted native/Story/Power-Up checks pass; remaining cumulative/recovery hosted verification is in progress. PRs31–35 releases remain preserved. Stage5/DidYouKnow remain unimplemented. The dated investigation below remains historical; see [current progress](LIVE_STAGED_RECONCILIATION_PROGRESS.md).
 
 **Historical investigation snapshot at LIVE86411fb (December2). No application code, player data, merge or deployment changed during that original investigation.** This supersedes the *outstanding inventory* in the earlier selective Family audit; the old audit remains historical evidence.
 
@@ -168,3 +168,12 @@ Source/QA corrections and earlier actual failures are preserved in
 [permanent independent evidence](reconciliation-20261202/return-integrated-review/README.md).
 G08 is integrated for review, not yet LIVE. G09 remains released. Stage5,
 environmental/unfinished/rejected groups and DidYouKnow remain unpromoted.
+
+
+### G08 promotion checkpoint
+
+Owner explicitly authorized PR36; G08 Return/Mastery now published viaef13281d,
+with unchanged approved240/120policy, no duplicate-question rewards and complete
+production protections. Final hosted cumulative verification is in progress;
+[release evidence](reconciliation-20261202/return-deployment/README.md). Existing
+QA deferrals/first intermittent WordTrails observation remain, not resolved.
