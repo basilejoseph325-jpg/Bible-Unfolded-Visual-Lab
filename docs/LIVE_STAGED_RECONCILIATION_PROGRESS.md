@@ -1,6 +1,6 @@
 # Staged TEST-to-LIVE reconciliation — current release checkpoint
 
-Current verified LIVE is **ef13281d536d7e96fe380035100a80a08701c13f** (owner-authorized PR36 merge, exact reviewed868c24d tree). Pages succeeded;91critical files, plain root/index,39active dependency/cache URLs and6reused Return images match. All21current hosted suite/diagnostic executions pass. Two initial baseline/configuration failures remain recorded and independently explained, with correct current checks passing. Known Trivia overlap remains reproduced/deferred, not passed; intermittent WordTrails touch observation unresolved. Before/after remote checkpointsd7dd8b51/ef13281d verified. No actual player data operations. Stages1–4B are promoted; other classified inventory/Stage5/DidYouKnow remain unpromoted. [Final promotion evidence](reconciliation-20261202/return-deployment/README.md).
+Current verified LIVE is **a4c847574a5911473b6be81f47022e0ac409e320** (direct-owner-authorized PR37; exact reviewedaaa9a5c tree). Pages47556244364 and all5 ordinary production workflows succeeded.93release/cache files plus root/index and44active dependency URLs match; **all22current hosted executions PASS**. Two initial readiness/environment configuration failures are preserved and independently assessed, not erased. Stages1–5 and the separate reading-backup omission are promoted. [Final Stage5 release evidence](reconciliation-20261202/stage5-deployment/README.md), [approved reconciliation closure and explicit remaining decisions](reconciliation-20261202/stage5-deployment/CLOSURE.md). Physical Safari/audio, Trivia overlap, intermittent Word Trails touch, historical failures and Mastery clock/issuance limitations remain unresolved/deferred. Did You Know is future planning only.
 
 The [complete original path/field inventory](TEST_TO_LIVE_RECONCILIATION_2026-12-02.md) and its1134-path/742-rename-aware comparison remain pinned historical evidence. This document records subsequent dispositions; do not rerun released work or assume the historical outstanding list is current.
 
@@ -13,6 +13,8 @@ The [complete original path/field inventory](TEST_TO_LIVE_RECONCILIATION_2026-12
 | [33 recovery/resume](https://github.com/basilejoseph325-jpg/Story-Trails/pull/33) |0aa67274 → **cd8c83ded288afed121ef9d3e68dda745858bdf2**|**27 PASS,1 FAILED**|APPROVE promotion;27/27 nondeferred gates passed. Failed WebKit rewards check remains failed due independently reproduced, explicitly accepted existing Trivia overlap. Not an all-green claim.|
 | [34 Story reconciliation](https://github.com/basilejoseph325-jpg/Story-Trails/pull/34) |e8d98273 → **6be93a02e6baf4e60ad10dfaf4378b68f562288b**|26/26 PASS|Independent editorial and technical APPROVE; all201/20 hosted gates passed. Cosmetic preexisting wheel crop retained forStage5.|
 | [35 native Power-Ups](https://github.com/basilejoseph325-jpg/Story-Trails/pull/35) |correcteda9f006a → **d7dd8b51e79c2b04dc1884b821ac0d84e417f00b**|25/25 PASS|Original7ab rejected50/50 visual defect; correction independently re-reviewed APPROVE. Owner-approved old-backup policy;87 published hashes and hosted preservation passed.|
+| [36 Return/Mastery](https://github.com/basilejoseph325-jpg/Story-Trails/pull/36) |868c24d → **ef13281d536d7e96fe380035100a80a08701c13f**|27 PASS /1 FAILED|Independent APPROVE; failed known Trivia overlap retained.21then-current hosted executions passed.|
+| [37 presentation](https://github.com/basilejoseph325-jpg/Story-Trails/pull/37) |aaa9a5c → **a4c847574a5911473b6be81f47022e0ac409e320**|38/38 PASS|Independent technical APPROVE;22current hosted executions PASS,2initial configuration/readiness failures retained.|
 
 Before each merge, remote main/head and fresh checkpoint were verified. PR31 preceded33;32 reconciled onto actual567ef128 and33 onto actualda038dee. Merge trees match reviewed candidates; no admin/protection bypass. Recovery refs:
 
@@ -293,3 +295,24 @@ shared value after load, independently classified test readiness. Config-only
 load wait preserves all assertions; no application change. Physical/Trivia/touch/
 audio/history deferrals retained; final semantic closure awaits hosted results.
 Did You Know? not implemented; historical Trivia PR1 decision remains open.
+
+
+## Final Stage5 publication and reconciliation closure
+
+PR37 is deployed and verified at a4c8475, tree-identical to approvedaaa9a5c.
+Remote checkpoint/live-before-stage5-promotion-20261205 ->ef13281d and
+checkpoint/live-stage5-published-20261205 ->a4c8475 reconfirmed. All22 current hosted
+executions PASS; saved valid results reused after interruption. Initial static60
+before child load and hardcoded-browser TLS failures remain FAILED executions with
+independent configuration/readiness diagnoses. Assertions and application source
+unchanged; no actual player data operations.
+
+Closure ledger accounts for every742 original difference row,26groups including
+G01a,32assets; fresh1212-path comparison and78new LIVE-file provenance captured.
+Every eligible approved stage is promoted. Effective Word Builder parity and
+superseded TEST Trivia paint are recorded; environmental/paused/prototype/art
+exclusions intentionally remain. [Final closure](reconciliation-20261202/stage5-deployment/CLOSURE.md).
+Historical Trivia PR1 independent relevance/retarget review remains a future owner
+decision, not silently rejected. Physical iPhone/Safari/audio, known Trivia overlap,
+intermittent touch, historical red checks and Mastery issuance/local-clock limits
+remain explicit. Did You Know not implemented; requirements planning is separate.

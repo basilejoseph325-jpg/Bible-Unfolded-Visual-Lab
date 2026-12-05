@@ -1,0 +1,162 @@
+[
+  {
+    "name": "stage5-ready",
+    "exit_code": 0,
+    "seconds": 152.4,
+    "log": "/tmp/stage5-hosted-stage5-ready.log",
+    "published_sha": "a4c847574a5911473b6be81f47022e0ac409e320",
+    "synthetic_profiles_only": true
+  },
+  {
+    "name": "powerups",
+    "exit_code": 0,
+    "seconds": 121.9,
+    "log": "/tmp/stage5-hosted-powerups.log",
+    "published_sha": "a4c847574a5911473b6be81f47022e0ac409e320",
+    "synthetic_profiles_only": true
+  },
+  {
+    "name": "story-chromium",
+    "exit_code": 0,
+    "seconds": 151.6,
+    "log": "/tmp/stage5-hosted-story-chromium.log",
+    "published_sha": "a4c847574a5911473b6be81f47022e0ac409e320",
+    "synthetic_profiles_only": true
+  },
+  {
+    "name": "story-webkit",
+    "exit_code": 0,
+    "seconds": 225.7,
+    "log": "/tmp/stage5-hosted-story-webkit.log",
+    "published_sha": "a4c847574a5911473b6be81f47022e0ac409e320",
+    "synthetic_profiles_only": true
+  },
+  {
+    "name": "reading",
+    "exit_code": 0,
+    "seconds": 57.9,
+    "log": "/tmp/stage5-hosted-reading.log",
+    "published_sha": "a4c847574a5911473b6be81f47022e0ac409e320",
+    "synthetic_profiles_only": true
+  },
+  {
+    "name": "recovery",
+    "exit_code": 0,
+    "seconds": 97.9,
+    "log": "/tmp/stage5-hosted-recovery.log",
+    "published_sha": "a4c847574a5911473b6be81f47022e0ac409e320",
+    "synthetic_profiles_only": true
+  },
+  {
+    "name": "preservation",
+    "exit_code": 0,
+    "seconds": 38.0,
+    "log": "/tmp/stage5-hosted-preservation.log",
+    "published_sha": "a4c847574a5911473b6be81f47022e0ac409e320",
+    "synthetic_profiles_only": true
+  },
+  {
+    "name": "wallet",
+    "exit_code": 0,
+    "seconds": 332.0,
+    "log": "/tmp/stage5-hosted-wallet.log",
+    "published_sha": "a4c847574a5911473b6be81f47022e0ac409e320",
+    "synthetic_profiles_only": true
+  },
+  {
+    "name": "story-faults-chromium",
+    "exit_code": 0,
+    "seconds": 75.5,
+    "log": "/tmp/stage5-hosted-story-faults-chromium.log",
+    "published_sha": "a4c847574a5911473b6be81f47022e0ac409e320",
+    "synthetic_profiles_only": true
+  },
+  {
+    "name": "family-continuity",
+    "exit_code": 0,
+    "seconds": 131.0,
+    "log": "/tmp/stage5-hosted-family-continuity.log",
+    "published_sha": "a4c847574a5911473b6be81f47022e0ac409e320",
+    "synthetic_profiles_only": true
+  },
+  {
+    "name": "story-faults-webkit",
+    "exit_code": 0,
+    "seconds": 93.8,
+    "log": "/tmp/stage5-hosted-story-faults-webkit.log",
+    "published_sha": "a4c847574a5911473b6be81f47022e0ac409e320",
+    "synthetic_profiles_only": true
+  },
+  {
+    "name": "family-setup",
+    "exit_code": 0,
+    "seconds": 92.8,
+    "log": "/tmp/stage5-hosted-family-setup.log",
+    "published_sha": "a4c847574a5911473b6be81f47022e0ac409e320",
+    "synthetic_profiles_only": true
+  },
+  {
+    "name": "family-relay",
+    "exit_code": 0,
+    "seconds": 308.2,
+    "log": "/tmp/stage5-hosted-family-relay.log",
+    "published_sha": "a4c847574a5911473b6be81f47022e0ac409e320",
+    "synthetic_profiles_only": true
+  },
+  {
+    "name": "wordtrails55",
+    "exit_code": 0,
+    "seconds": 526.8,
+    "log": "/tmp/stage5-hosted-wordtrails55.log",
+    "published_sha": "a4c847574a5911473b6be81f47022e0ac409e320",
+    "synthetic_profiles_only": true
+  },
+  {
+    "name": "family-rewards",
+    "exit_code": 0,
+    "seconds": 119.9,
+    "log": "/tmp/stage5-hosted-family-rewards.log",
+    "published_sha": "a4c847574a5911473b6be81f47022e0ac409e320",
+    "synthetic_profiles_only": true
+  },
+  {
+    "name": "family-social",
+    "exit_code": 0,
+    "seconds": 182.7,
+    "log": "/tmp/stage5-hosted-family-social.log",
+    "published_sha": "a4c847574a5911473b6be81f47022e0ac409e320",
+    "synthetic_profiles_only": true
+  },
+  {
+    "name": "resilience",
+    "exit_code": 0,
+    "seconds": 86.5,
+    "log": "/tmp/stage5-hosted-resilience.log",
+    "published_sha": "a4c847574a5911473b6be81f47022e0ac409e320",
+    "synthetic_profiles_only": true
+  },
+  {
+    "name": "backup",
+    "exit_code": 0,
+    "seconds": 93.2,
+    "log": "/tmp/stage5-hosted-backup.log",
+    "published_sha": "a4c847574a5911473b6be81f47022e0ac409e320",
+    "synthetic_profiles_only": true
+  },
+  {
+    "name": "daily-crosswords",
+    "exit_code": 1,
+    "seconds": 3.0,
+    "log": "/tmp/stage5-hosted-daily-crosswords.log",
+    "published_sha": "a4c847574a5911473b6be81f47022e0ac409e320",
+    "synthetic_profiles_only": true
+  },
+  {
+    "name": "touch-diagnostic",
+    "exit_code": 0,
+    "seconds": 28.3,
+    "log": "/tmp/stage5-hosted-touch-diagnostic.log",
+    "published_sha": "a4c847574a5911473b6be81f47022e0ac409e320",
+    "synthetic_profiles_only": true
+  }
+]

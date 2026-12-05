@@ -1,0 +1,3 @@
+ef13281d536d7e96fe380035100a80a08701c13f	refs/heads/checkpoint/live-before-stage5-promotion-20261205
+a4c847574a5911473b6be81f47022e0ac409e320	refs/heads/checkpoint/live-stage5-published-20261205
+a4c847574a5911473b6be81f47022e0ac409e320	refs/heads/main

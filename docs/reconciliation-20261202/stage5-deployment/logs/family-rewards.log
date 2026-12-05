@@ -1,0 +1,10 @@
+RELAY_CARD_RENDER_SETTLED chromium 320 { beforeMount: 1, waitMs: 132 }
+PASS mixed native release chromium 320 phase transitions, reward once/replay, private full restore, existing progress/settings, refresh
+RELAY_CARD_RENDER_SETTLED chromium 430 { beforeMount: 1, waitMs: 47 }
+PASS mixed native release chromium 430 phase transitions, reward once/replay, private full restore, existing progress/settings, refresh
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+RELAY_CARD_RENDER_SETTLED webkit 320 { beforeMount: 1, waitMs: 19 }
+PASS mixed native release webkit 320 phase transitions, reward once/replay, private full restore, existing progress/settings, refresh
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+RELAY_CARD_RENDER_SETTLED webkit 430 { beforeMount: 1, waitMs: 25 }
+PASS mixed native release webkit 430 phase transitions, reward once/replay, private full restore, existing progress/settings, refresh

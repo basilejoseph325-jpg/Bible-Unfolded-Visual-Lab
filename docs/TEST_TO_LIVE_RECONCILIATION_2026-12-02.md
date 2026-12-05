@@ -1,6 +1,6 @@
 # Complete TEST-to-LIVE promotion inventory — December 2, 2026
 
-> Current implementation checkpoint: owner-authorized PR36 is fully published/verified at LIVE **ef13281d536d7e96fe380035100a80a08701c13f**, tree-identical to independently approved868c24d. Published hashes and21current hosted executions pass; two initial configuration failures are retained/explained with passing current checks. Known Trivia overlap remains failed/deferred, WordTrails intermittent touch remains unresolved. PRs31–35 preserved. Other classified inventory/Stage5/DidYouKnow remain unpromoted. The dated investigation below is historical; see [current progress](LIVE_STAGED_RECONCILIATION_PROGRESS.md).
+> Current closure checkpoint: direct-owner-authorized PR37 is published/verified at LIVE **a4c847574a5911473b6be81f47022e0ac409e320**, tree-identical to approvedaaa9a5c. Pages and5production workflows succeeded;93release targets/plain entries and44active URLs match;22current hosted executions PASS. Two initial readiness/environment failures are retained separately. All eligible approved stages1–5 and reading-backup completeness are promoted. [Final semantic closure, classifications and remaining decisions](reconciliation-20261202/stage5-deployment/CLOSURE.md). The dated investigation below is historical, not the current outstanding-work list. Physical/audio/Trivia/touch/history/economy limitations and historical Trivia PR1 remain explicit; Did You Know is future planning only.
 
 **Historical investigation snapshot at LIVE86411fb (December2). No application code, player data, merge or deployment changed during that original investigation.** This supersedes the *outstanding inventory* in the earlier selective Family audit; the old audit remains historical evidence.
 
@@ -237,3 +237,18 @@ shared value after load, independently classified test readiness. Config-only
 load wait preserves all assertions; no application change. Physical/Trivia/touch/
 audio/history deferrals retained; final semantic closure awaits hosted results.
 Did You Know? not implemented; historical Trivia PR1 decision remains open.
+
+
+## Approved selective reconciliation closed — final Stage5 verification
+
+All22 current hosted executions PASS againsta4c8475. **742** original
+rename-aware historical rows remain the exact fixed original ledger; no row dropped
+or counted as a copied whole file. All25main groups+G01a,32assets and78new reviewed
+LIVE-support paths are accounted for. Current complete comparison1212paths retains
+intentional source/environment/production differences; repository equality is not
+the goal. [Final status/row-by-row closure and future decisions](reconciliation-20261202/stage5-deployment/CLOSURE.md).
+Two initial failures remain retained and independently explained, not classified
+as passes. No actual player data touched, no production changes during resumed
+verification, and no further merge/redeploy. Historical Trivia PR1 relevance and
+retargeting, final physical/known QA and economy limitations remain separate.
+Did You Know implementation remains unstarted pending agreed requirements.

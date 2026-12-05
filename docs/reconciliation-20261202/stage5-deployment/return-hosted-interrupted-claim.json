@@ -1,0 +1,102 @@
+[
+  {
+    "engine": "chromium",
+    "width": 320,
+    "boundary": 0,
+    "coins": 352,
+    "coherentClaimAndPrize": true,
+    "noRepeatAfterTwoReloads": true,
+    "inventoryLivesPointsPreserved": true,
+    "errors": 0
+  },
+  {
+    "engine": "chromium",
+    "width": 320,
+    "boundary": 1,
+    "coins": 352,
+    "coherentClaimAndPrize": true,
+    "noRepeatAfterTwoReloads": true,
+    "inventoryLivesPointsPreserved": true,
+    "errors": 0
+  },
+  {
+    "engine": "chromium",
+    "width": 320,
+    "boundary": 2,
+    "coins": 352,
+    "coherentClaimAndPrize": true,
+    "noRepeatAfterTwoReloads": true,
+    "inventoryLivesPointsPreserved": true,
+    "errors": 0
+  },
+  {
+    "engine": "chromium",
+    "width": 320,
+    "boundary": 3,
+    "coins": 352,
+    "coherentClaimAndPrize": true,
+    "noRepeatAfterTwoReloads": true,
+    "inventoryLivesPointsPreserved": true,
+    "errors": 0
+  },
+  {
+    "engine": "chromium",
+    "width": 320,
+    "boundary": 4,
+    "coins": 472,
+    "coherentClaimAndPrize": true,
+    "noRepeatAfterTwoReloads": true,
+    "inventoryLivesPointsPreserved": true,
+    "errors": 0
+  },
+  {
+    "engine": "webkit",
+    "width": 320,
+    "boundary": 0,
+    "coins": 352,
+    "coherentClaimAndPrize": true,
+    "noRepeatAfterTwoReloads": true,
+    "inventoryLivesPointsPreserved": true,
+    "errors": 0
+  },
+  {
+    "engine": "webkit",
+    "width": 320,
+    "boundary": 1,
+    "coins": 352,
+    "coherentClaimAndPrize": true,
+    "noRepeatAfterTwoReloads": true,
+    "inventoryLivesPointsPreserved": true,
+    "errors": 0
+  },
+  {
+    "engine": "webkit",
+    "width": 320,
+    "boundary": 2,
+    "coins": 352,
+    "coherentClaimAndPrize": true,
+    "noRepeatAfterTwoReloads": true,
+    "inventoryLivesPointsPreserved": true,
+    "errors": 0
+  },
+  {
+    "engine": "webkit",
+    "width": 320,
+    "boundary": 3,
+    "coins": 352,
+    "coherentClaimAndPrize": true,
+    "noRepeatAfterTwoReloads": true,
+    "inventoryLivesPointsPreserved": true,
+    "errors": 0
+  },
+  {
+    "engine": "webkit",
+    "width": 320,
+    "boundary": 4,
+    "coins": 472,
+    "coherentClaimAndPrize": true,
+    "noRepeatAfterTwoReloads": true,
+    "inventoryLivesPointsPreserved": true,
+    "errors": 0
+  }
+]
