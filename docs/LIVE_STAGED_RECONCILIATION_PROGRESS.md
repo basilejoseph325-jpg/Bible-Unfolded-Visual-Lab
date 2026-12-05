@@ -1,6 +1,6 @@
 # Staged TEST-to-LIVE reconciliation — current release checkpoint
 
-Current verified LIVE is **d7dd8b51e79c2b04dc1884b821ac0d84e417f00b**. PRs31–35 have completed their authorized independent-review, deployment and hosted-preservation gates (accepted/historical failures remain distinguished below). TEST main remains62407b9be1be2fdd501e0a6f0aa80d080472ae96. Stage3 and Stage4 Power-Ups are released. Return Challenge is only unactivated draftPR36 pending Mastery policy and full integration/review; it has no deployment authorization. Stage5/DidYouKnow remain outside implementation. No blanket TEST merge or actual owner-data operations occurred.
+Current verified LIVE is **d7dd8b51e79c2b04dc1884b821ac0d84e417f00b**. PRs31–35 have completed their authorized independent-review, deployment and hosted-preservation gates (accepted/historical failures remain distinguished below). TEST main remains62407b9be1be2fdd501e0a6f0aa80d080472ae96. Stage3 and Stage4 Power-Ups are released. Return Challenge is now an integrated draftPR36 candidate (868c24d); owner-approved daily practice Mastery is implemented. Runtime review approved579f462 and fixture follow-up56b76a5; final868c24d independently APPROVED under the accepted existing Trivia-overlap deferral. Final cumulative CI is27PASS/1FAIL (independently reproduced existing Trivia overlap), not all green. It has no deployment authorization. Stage5/DidYouKnow remain outside implementation. No blanket TEST merge or actual owner-data operations occurred.
 
 The [complete original path/field inventory](TEST_TO_LIVE_RECONCILIATION_2026-12-02.md) and its1134-path/742-rename-aware comparison remain pinned historical evidence. This document records subsequent dispositions; do not rerun released work or assume the historical outstanding list is current.
 
@@ -119,3 +119,72 @@ Native Lens ownership is coordinated atomically with existing hint receipts, so 
 Question replay rule is resolved: native or Return previously rewarded questions never earn another question/pot payout; education/practice stays unlimited. **Owner decision before Mastery implementation:** whether its once-daily120 activity award may use five distinct practice questions, or only five never-rewarded questions. No Mastery purchase/payout/policy is silently implemented. Subsequent native integration, full independent review and separate LIVE authorization remain required.
 
 Stage4 is partly promoted, not fully complete. Stage5, DidYouKnow and excluded TEST developer systems remain outside implementation. Physical iPhone/Safari/audio and known Trivia overlap remain deferred/not passed; cosmetic wheel crop stays Stage5. Preserve newer LIVE Story/touch/reward and Power-Up/hint/restore protections against older TEST copies.
+
+
+## Stage4B integrated Return Challenge — current candidate checkpoint
+
+Owner resolved Mastery policy:240-token permanent access, five distinct canonical
+first-try successes including previously rewarded practice,120 tokens once per
+UTC daily period. No repeated question/pot/streak/surprise rewards. Unlimited
+practice, native lives and free66 Books remain. Current draftPR36:
+868c24d24f1f2aa0935ca531d644f72a7242735b; LIVE stilld7dd8b51.
+Recovery checkpoint/live-before-return-integration-20261205 verified atd7dd8b51.
+
+Native Rewards UI, pot/insurance/collections/profiles, native Mastery launch/
+resume/restart, Power-Ups, atomic paired wallet writes, receipt preservation,
+coordinated full backups and crash/retry recovery are implemented.42 eligibility,
+22 Mastery and33 coordinated backup model checks pass. Native Chromium/WebKit
+320/430 and existing Power-Up checks passed. Independent reviewer initially
+REJECTED64731a0: a failed Mastery attempt incorrectly blocked subsequent ordinary
+practice. Corrected579f462 explicitly approved after own real-browser repro in
+all4 profiles and additional15 adversarial model cases. [Independent findings](reconciliation-20261202/return-integrated-review/REVIEW-579f462.md).
+
+Final exact868c24d cumulative CI: **27 PASS / 1 FAILED**, complete. The one failed
+Family WebKit rewards tap is blocked by the existing score-panel/long-answer
+Trivia overlap; reviewer independently reproduced the exact Bethsaida question
+with the same native mixed session/restore route on archived LIVE d7dd8b51 and
+current868c24d:320 score panel blocks the correct answer in both;430 succeeds. Retain FAILED;
+no assertion weakening, random rerun-to-green, or out-of-scope layout fix. Both
+201-discovery Story browser/fault suites, Return native, Word Trails55,
+Power-Ups, wallet, reading, backup, Family setup/social/relay/continuity and all
+remaining contracts/safety/preservation checks pass. [Exact CI](reconciliation-20261202/return-integrated-review/ci-868c24d.json).
+
+Actual earlier candidate failures remain recorded: historical chapter fixture
+mixed modern index with obsolete assets missing the Return contract (corrected
+56b76a5, independently approved, every assertion retained); first WebKit Word
+Trails430 missed-letter prefix (unreproduced, all later unmodified local and CI
+runs pass;140 diagnostic trusted taps pass; independent reviewer identifies an
+unresolved intermittent verification/input risk, not a demonstrated new Stage4B
+regression). Story56b76a WebKit roundtrip differed only by valid existing Power-Up
+gift reconciliation: original production gifts(expected) exactly reproduces
+actual wallet, stars0→2/cursor4→7.868c24d waits for the durable receipt cursor,
+captures export/snapshot together and ADDS backup-wallet byte equality while
+retaining full raw wallet/checkpoint roundtrip equality; final both-engine
+fault suites pass. Final exact868c24d independently APPROVED under the accepted existing Trivia
+overlap deferral. Reviewer reran full corrected WebKit fault suite320/430
+successfully with all201 paid-hint discoveries each. [Final independent review](reconciliation-20261202/return-integrated-review/FINAL-REVIEW-868c24.md).
+
+No PR36 merge/deployment authorized. Native runtime unchanged since independently
+approved579f462;20 bounded native edits,564 baseline files unchanged (two
+additional modified fixtures are test-only). No actual player data accessed.
+
+Economy:120/day permits3,600 tokens/30days or43,800/365days per wallet, substantial
+recurring issuance relative to the240 unlock and shop prices. Owner-approved
+incentive; no independent price/reward changes. UTC day claims and durable day
+high-water prevent ordinary backward clock repeat claims and skipped earlier
+period claims. A fully local game cannot securely prevent deliberate future
+clock jumps, complete browser-data rollback or data editing. Restores reject
+older/conflicting claim/ownership history without silently merging balances.
+
+Accepted physical iPhone/Safari/audio and Trivia overlap deferrals remain NOT
+PASSED. Cosmetic wheel crop remains Stage5. Stage5 and DidYouKnow are outside
+implementation. Earlier026b845 preparation notes above are historical, superseded
+by this integrated checkpoint. No actual player data has been manipulated.
+
+
+**Stage4B disposition:** integrated candidate is ready for owner/ChatGPT deployment
+consideration, not deployed. All27 nondeferred CI gates pass; one independently
+reproduced accepted existing Trivia-overlap gate remains FAILED. No independent
+blocking finding remains. Next decision is separate explicit PR36 LIVE deployment
+authorization. Preserve checkpoints and all accepted QA limitations; do not
+interpret this review as authorization or an all-green CI result.

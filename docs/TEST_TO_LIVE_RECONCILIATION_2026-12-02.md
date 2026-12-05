@@ -1,6 +1,6 @@
 # Complete TEST-to-LIVE promotion inventory — December 2, 2026
 
-> Current implementation checkpoint: PRs31–35 are independently reviewed/deployed through **LIVE d7dd8b51**. Stage3 content/engine and Stage4 Power-Up Shop are released; preserve their newer production corrections against older TEST copies. Return Challenge remains unactivated draftPR36 with an unresolved Mastery policy and pending native integration. Stage5 remains unpromoted; DidYouKnow future-only. The dated investigation below remains historical evidence. See [current progress](LIVE_STAGED_RECONCILIATION_PROGRESS.md).
+> Current implementation checkpoint: PRs31–35 are independently reviewed/deployed through **LIVE d7dd8b51**. Stage3 content/engine and Stage4 Power-Up Shop are released; preserve their newer production corrections against older TEST copies. Return Challenge is integrated in draftPR36 with owner-approved practice-eligible daily Mastery; independent runtime/first fixture review passed after correction; final868c24d CI is27PASS/1FAIL (independently reproduced existing Trivia overlap), and final exact868c24d independently APPROVED under that previously accepted deferral. No Return deployment is authorized. Stage5 remains unpromoted; DidYouKnow future-only. The dated investigation below remains historical evidence. See [current progress](LIVE_STAGED_RECONCILIATION_PROGRESS.md).
 
 **Historical investigation snapshot at LIVE86411fb (December2). No application code, player data, merge or deployment changed during that original investigation.** This supersedes the *outstanding inventory* in the earlier selective Family audit; the old audit remains historical evidence.
 
@@ -156,3 +156,15 @@ G08/G09 economy catch-up is split for review: native Power-Up Shop/complete cons
 ## Current Stage4 disposition
 
 G09 is now LIVE via PR35/d7dd8b51 after independent corrected-head approval,25/25 CI, exact Pages publication,87 matched targets and hosted cumulative checks. G08 is only a separate unactivated preparation draftPR36/026b845, not a playable/released Return Challenge. Mastery's daily activity eligibility requires owner decision before implementation; question rewards remain strictly one-time. [Current release/verification](reconciliation-20261202/stage4-deployment/README.md), [Return boundaries](reconciliation-20261202/return-preparation/README.md). Other Stage5/environmental/unfinished groups and accepted QA deferrals remain in the inventory; no blanket TEST merge occurred.
+
+
+## Stage4B integrated candidate (supersedes old preparation-only notes)
+
+DRAFT Story-Trails PR36/868c24d implements owner-approved practice-eligible UTC
+daily Mastery120 (unlock240), native UI/lives/Power-Ups, paired canonical-wallet
+transactions and guarded coordinated backups. No deployment authorized; LIVE
+remainsd7dd8b51. [Current candidate, CI, review and economic limitations](LIVE_STAGED_RECONCILIATION_PROGRESS.md).
+Source/QA corrections and earlier actual failures are preserved in
+[permanent independent evidence](reconciliation-20261202/return-integrated-review/README.md).
+G08 is integrated for review, not yet LIVE. G09 remains released. Stage5,
+environmental/unfinished/rejected groups and DidYouKnow remain unpromoted.

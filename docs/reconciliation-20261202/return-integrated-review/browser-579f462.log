@@ -1,0 +1,12 @@
+PASS_NATIVE_MASTERY chromium 320
+PASS_RETURN_NATIVE_BROWSER {"engine":"chromium","width":320,"masteryUnlock240":true,"distinctPracticeAward120":true,"noQuestionPotStreakSurpriseRepeats":true,"shieldFifty":true,"resumeCancelRestart":true,"failedFifthRetry":true,"dailyUTCAndRollback":true,"completeBackup":true,"olderRejectedUnchanged":true,"wordTrails55":true,"booksFree66":true,"progressEntitlementsReadingPreserved":true}
+PASS_RETURN_AFTER_FAILED_MASTERY_PRACTICE chromium 320
+PASS_RETURN_NATIVE_POINT_RETRY_ONCE chromium 320
+PASS_RETURN_NATIVE_RISK chromium 320
+PASS_RETURN_FREE_PRACTICE_LOW_BALANCE chromium 320
+PASS_NATIVE_MASTERY chromium 430
+PASS_RETURN_NATIVE_BROWSER {"engine":"chromium","width":430,"masteryUnlock240":true,"distinctPracticeAward120":true,"noQuestionPotStreakSurpriseRepeats":true,"shieldFifty":true,"resumeCancelRestart":true,"failedFifthRetry":true,"dailyUTCAndRollback":true,"completeBackup":true,"olderRejectedUnchanged":true,"wordTrails55":true,"booksFree66":true,"progressEntitlementsReadingPreserved":true}
+PASS_RETURN_AFTER_FAILED_MASTERY_PRACTICE chromium 430
+PASS_RETURN_NATIVE_POINT_RETRY_ONCE chromium 430
+PASS_RETURN_NATIVE_RISK chromium 430
+PASS_RETURN_FREE_PRACTICE_LOW_BALANCE chromium 430

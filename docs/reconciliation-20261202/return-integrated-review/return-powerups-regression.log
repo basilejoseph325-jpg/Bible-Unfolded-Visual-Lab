@@ -1,0 +1,17 @@
+PASS_SHOP chromium 320
+PASS_SHIELD chromium 320
+PASS_LENS chromium 320
+PASS_STAGE4_POWERUPS_BROWSER {"engine":"chromium","width":320,"purchases":true,"stockAndPoints":true,"failedWrites":true,"nativeQuizAndShield":true,"durableLens":true,"fullBackup":true,"unsafePartialRejected":true,"wordTrails55":true,"progressPreserved":true}
+PASS_SHOP chromium 430
+PASS_SHIELD chromium 430
+PASS_LENS chromium 430
+PASS_STAGE4_POWERUPS_BROWSER {"engine":"chromium","width":430,"purchases":true,"stockAndPoints":true,"failedWrites":true,"nativeQuizAndShield":true,"durableLens":true,"fullBackup":true,"unsafePartialRejected":true,"wordTrails55":true,"progressPreserved":true}
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+PASS_SHOP webkit 320
+PASS_SHIELD webkit 320
+PASS_LENS webkit 320
+PASS_STAGE4_POWERUPS_BROWSER {"engine":"webkit","width":320,"purchases":true,"stockAndPoints":true,"failedWrites":true,"nativeQuizAndShield":true,"durableLens":true,"fullBackup":true,"unsafePartialRejected":true,"wordTrails55":true,"progressPreserved":true}
+PASS_SHOP webkit 430
+PASS_SHIELD webkit 430
+PASS_LENS webkit 430
+PASS_STAGE4_POWERUPS_BROWSER {"engine":"webkit","width":430,"purchases":true,"stockAndPoints":true,"failedWrites":true,"nativeQuizAndShield":true,"durableLens":true,"fullBackup":true,"unsafePartialRejected":true,"wordTrails55":true,"progressPreserved":true}
