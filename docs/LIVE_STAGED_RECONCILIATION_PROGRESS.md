@@ -83,7 +83,7 @@ New baseline visual limitation: WebKit320 Genesis7 wheel crop is byte-identical 
 - [x] Separate Stage3 draft candidate PR34 and verified recovery checkpoint.
 - [x] Complete Stage3 implementation, independent source/content approval and26/26 final CI.
 - [x] Independent technical approval; conditional owner authorization satisfied; Stage3 merged/deployed and hosted verified.
-- [ ] Stage4 production-compatible economy candidate preparation/verification; separate approval required before deployment.
+- [x] Stage4 production-compatible economy candidates independently reviewed, authorized and deployed (PR35/36; final evidence below).
 - [ ] Final comprehensive cross-device QA: accepted Trivia overlap, physical iPhone/Safari/audio and any newly identified regression.
 
 ## Stage3 independent technical promotion gate — December4
@@ -260,3 +260,20 @@ four local browser profiles PASS. Independent exact-head technical review approv
 implementation/assertion integrity, with its CI condition now satisfied. PR37 stays
 DRAFT for deployment consideration; LIVE still ef13281d and no Stage5 merge/deploy
 performed. Source/review/CI evidence is permanent in the Stage5 candidate directory.
+
+
+## Stage5 promotion attempt — authorization boundary
+
+Pre-promotion gates reconfirmed: approved PR37/aaa9a5c, current LIVEef13281d,
+38/38 exact-head CI and strict scope PASS. Fresh remote
+`checkpoint/live-before-stage5-promotion-20261205` ->ef13281d verified.
+**PR37 remains DRAFT; no merge/deployment.** Automatic approval review rejected the
+ready transition twice because the latest authorization arrived as an untrusted
+assistant handoff, while trusted direct user instructions retain the draft/no-deploy
+boundary. Direct user confirmation is required; no bypass attempted.
+[Provisional closure audit](reconciliation-20261202/stage5-promotion/README.md)
+accounts for all742 historical differences,26 groups including G01a, and32 assets.
+Approved stages1–4B remain released; Stage5 candidate is the only remaining selected
+promotion. Historical Trivia PR1 relevance/retargeting, accepted physical/Trivia/
+intermittent-touch QA, Mastery clock/issuance evaluation and excluded unfinished
+work remain explicit. Did You Know remains planning-only future work.

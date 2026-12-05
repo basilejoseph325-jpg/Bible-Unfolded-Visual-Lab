@@ -143,7 +143,7 @@ After each reviewed release, re-run this pinned-tree/field inventory against the
 - [x] Run isolated browser/model/parity/export probes and retain failures as well as reruns.
 - [x] Prepare dependency-based staged promotion plan and update the existing inventory.
 - [x] Independent review of these findings and authorization of staged candidate preparation (owner instruction; no deployment authorization).
-- [ ] Prepare selective production candidates and run their full changed-system regressions.
+- [x] Prepare selective production candidates and run their full changed-system regressions (stages1–4B released; Stage5 independent-approved draft remains unpromoted).
 - [ ] Explicit authorization before any LIVE merge/deploy; update tracker after each reviewed stage.
 - [ ] Final comprehensive cross-device QA, including accepted iPhone/Safari and Trivia deferrals.
 
@@ -208,3 +208,16 @@ four local browser profiles PASS. Independent exact-head technical review approv
 implementation/assertion integrity, with its CI condition now satisfied. PR37 stays
 DRAFT for deployment consideration; LIVE still ef13281d and no Stage5 merge/deploy
 performed. Source/review/CI evidence is permanent in the Stage5 candidate directory.
+
+
+## Provisional closure ledger — Stage5 not deployed
+
+[Complete current group/path/asset closure accounting](reconciliation-20261202/stage5-promotion/README.md)
+now annotates every742 original difference row (zero unclassified),25 main groups
+plus G01a and all32 asset rows. Fresh code recovery checkpoint and38/38 final-head
+CI verified. **LIVE still ef13281d; PR37 still DRAFT**: automatic approval review
+rejected removing draft status because authorization was only in an untrusted
+assistant handoff. Await direct user deployment confirmation; no bypass/merge/
+deployment performed. Stage5 hosted verification and final closure are pending,
+not passed. Historical Trivia PR1 relevance/retarget decision remains explicitly
+open alongside accepted QA/economy limitations; Did You Know not implemented.

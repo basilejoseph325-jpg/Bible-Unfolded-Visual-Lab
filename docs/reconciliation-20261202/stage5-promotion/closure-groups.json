@@ -1,0 +1,151 @@
+{
+  "state": "provisional-closure-stage5-not-deployed",
+  "current_live": "ef13281d536d7e96fe380035100a80a08701c13f",
+  "test": "62407b9be1be2fdd501e0a6f0aa80d080472ae96",
+  "candidate": "aaa9a5cd0c2aa3b2db8d501f8c65e92c0df12652",
+  "original_difference_rows": 742,
+  "covered_rows": 742,
+  "unclassified_rows": 0,
+  "original_asset_rows": 32,
+  "groups": {
+    "G01": {
+      "status": "promoted",
+      "outcome": "PR31 teaching and PR34 independently reviewed Story content; 400 pending fields/161 contexts plus34 corrections individually reviewed. Retain newer LIVE wording, not raw older TEST copies.",
+      "original_primary_rows": 3
+    },
+    "G01a": {
+      "status": "promoted",
+      "outcome": "PR31: Rehoboth Broad Places explanation and third hint; already LIVE.",
+      "original_primary_rows": 0
+    },
+    "G02": {
+      "status": "promoted",
+      "outcome": "PR34 selective Story engine/help/recovery/endings;201 discoveries/20 endings and native faults tested. Remaining cosmetic wheel fitting only is ready PR37, not LIVE.",
+      "original_primary_rows": 6
+    },
+    "G03": {
+      "status": "promoted",
+      "outcome": "PR31 food-provision wording and mirror; stable IDs/research identity preserved.",
+      "original_primary_rows": 1
+    },
+    "G04": {
+      "status": "promoted",
+      "outcome": "PR33 Names resume/replay, old mastery/paid hint positions preserved.",
+      "original_primary_rows": 0
+    },
+    "G05": {
+      "status": "already-aligned-preserve-production",
+      "outcome": "Stage5 effective cinematic Word Builder renderer is identical. Older TEST cleanup selectors are redundant; preserve LIVE short-height board safety and approved explicit art.",
+      "original_primary_rows": 4
+    },
+    "G06": {
+      "status": "superseded-and-deferred",
+      "outcome": "Approved LIVE V7/press supersedes older TEST V4/V6 and experimental surfaces; retain existing art/native lives. Known Trivia overlap unresolved deferred QA.",
+      "original_primary_rows": 16
+    },
+    "G07": {
+      "status": "partly-promoted-final-candidate-pending",
+      "outcome": "PR33 interrupted completion/reset/input reconciliation promoted. Remaining canonical TOKENS label/cache chain independently approved in PR37, blocked pending direct authorization, not LIVE.",
+      "original_primary_rows": 11
+    },
+    "G08": {
+      "status": "promoted-with-approved-production-policy",
+      "outcome": "PR36 Return/Mastery;240 unlock,120 once UTC day with5 distinct first-try canonical practice eligible questions; no duplicate question/pot/streak/surprise rewards; unlimited practice/free Books. Issuance/local-clock limitations deferred economy review.",
+      "original_primary_rows": 2
+    },
+    "G09": {
+      "status": "promoted",
+      "outcome": "PR35 Power-Up purchase/use/Lens ownership and backup schema, PR36 coordinated interactions. Conservative older-backup rejection policy owner approved.",
+      "original_primary_rows": 2
+    },
+    "G10": {
+      "status": "already-released-and-backup-gap-promoted",
+      "outcome": "Four guides/116 parts/153 chapters already LIVE; PR32 now covers Books bookmarks/completion.62 other guides unfinished in both; namespaces/free access remain intentional, no TEST gate.",
+      "original_primary_rows": 10
+    },
+    "G11": {
+      "status": "already-released-and-backup-gap-promoted",
+      "outcome": "60 Daily lessons already equal; PR32 saved/read/shared collections backup coverage promoted. LIVE daily-only selection remains intentional; no TEST editorial picker.",
+      "original_primary_rows": 4
+    },
+    "G12": {
+      "status": "already-released",
+      "outcome": "PR30 Family expansion/setup/Continue/single-slot confirmation, Relay/social/Noah already LIVE. Derived Story teaching updated by PR34; no duplicate cards or imported preview identity.",
+      "original_primary_rows": 3
+    },
+    "G13": {
+      "status": "already-released-preserve-production",
+      "outcome": "Genesis12-14 and24 approved illustrations already LIVE. Preserve LIVE loader/cancellation compatibility;8 metadata differences intentionally not copied.",
+      "original_primary_rows": 6
+    },
+    "G14": {
+      "status": "preserve-production-authority",
+      "outcome": "Canonical paired wallet/receipts/coordinator retained; PR32/35/36 explicitly extended reading/inventory/Return schemas. Never TEST balances/coordinator import or historical balance+inventory merge.",
+      "original_primary_rows": 5
+    },
+    "G15": {
+      "status": "excluded-environment",
+      "outcome": "Protected previews, migration rehearsals and TEST journal demos are not production writers.",
+      "original_primary_rows": 21
+    },
+    "G16": {
+      "status": "paused-excluded",
+      "outcome": "Treasure Quest/Discovery Hall owner-paused prototypes; do not revive stores/independent credit systems.",
+      "original_primary_rows": 4
+    },
+    "G17": {
+      "status": "unfinished-excluded",
+      "outcome": "Scripture Sparks generations, Story Crossword/Scholar/sound demos, legacy reader previews remain unapproved/unfinished separate concepts.",
+      "original_primary_rows": 18
+    },
+    "G18": {
+      "status": "environment-and-deferred-qa",
+      "outcome": "Preserve shared native audio/voices/settings; obsolete gesture overlays, duplicate TEST voices/local preferences excluded. Physical audio acceptance outstanding.",
+      "original_primary_rows": 2
+    },
+    "G19": {
+      "status": "per-asset-disposition",
+      "outcome": "All32 original asset rows retained individually in closure-assets.json. Active released assets preserved; aliases redundant; old variants superseded; unused/unapproved art excluded.",
+      "original_primary_rows": 32
+    },
+    "G20": {
+      "status": "environment-history",
+      "outcome": "75 historical docs/text paths retained, not75 missing features. Later approved releases supersede obsolete50-level/release-gate statuses; retain editorial/source ledgers.",
+      "original_primary_rows": 75
+    },
+    "G21": {
+      "status": "tooling-and-historical-failures",
+      "outcome": "509 QA/install/workflow differences are tools, not features; production assertion gates selectively adapted. Five old TEST marker checks remain failures; current38/38 candidate CI success is a distinct result.",
+      "original_primary_rows": 509
+    },
+    "G22": {
+      "status": "selective-composition-preserved",
+      "outcome": "Mixed index/loaders reconciled by bounded recipes in31-36;37 remaining view cache links pending. Retain index-1 legacy and newer LIVE economic/input/audio protections; no whole-file TEST overwrite.",
+      "original_primary_rows": 3
+    },
+    "G23": {
+      "status": "excluded-environment",
+      "outcome": "TEST identity, fences and explicit45000 developer grant excluded; synthetic balance tests are not player grants.",
+      "original_primary_rows": 3
+    },
+    "G24": {
+      "status": "already-released",
+      "outcome": "33 separate Bible Crosswords packs, exact bank already LIVE; not the Word Trails wheel game.",
+      "original_primary_rows": 1
+    },
+    "G25": {
+      "status": "already-released",
+      "outcome": "128 effective Scholar Research questions already equal; standalone mockups not additional approved bank.",
+      "original_primary_rows": 1
+    }
+  },
+  "future_decisions": [
+    "Direct trusted user authorization for PR37 draft transition/merge/LIVE deployment; latest authorization handoff rejected by auto-review as untrusted.",
+    "Historical Visual Lab Trivia PR1 independent relevance/retargeting decision; absent from both pinned mains, not silently rejected.",
+    "Final physical iPhone/Safari and physical audio acceptance; not passed.",
+    "Known Trivia score-panel overlap and unresolved intermittent Word Trails touch; do not infer resolution from later passes.",
+    "Mastery recurring currency issuance/local-clock trust reviewed in future comprehensive economy evaluation.",
+    "62 remaining Bible Books guides/prototypes/unapproved art need separate scope; not an eligible completed TEST promotion.",
+    "Did You Know requirements to be agreed separately; implementation not authorized."
+  ]
+}
