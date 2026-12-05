@@ -190,3 +190,21 @@ cosmetic wheel crop(Stage5), historical marker failures and future economy revie
 remain documented. [Complete release evidence](reconciliation-20261202/return-deployment/README.md).
 All other classified differences/unfinished/environmental/rejected groups remain
 in this inventory; no blanket TEST merge or Stage5/DidYouKnow implementation.
+
+## Stage5 selective candidate checkpoint (supersedes pending G05/G06/G07 presentation notes)
+
+DRAFT Story-Trails PR37/aaa9a5c is prepared against LIVEef13281d. Actual effective
+renderers show G05 already aligned and G06's older TEST paint superseded by approved
+LIVE V7. Only missing G07 token label plus native Story WebKit fitting and required
+cache links are selected; no blanket import. Prior production-only short-height,
+input, economy/restore/audio/art protections retained. Four fresh parent browser
+profiles and12independent first-open probes pass; final cumulative CI in progress.
+[Current scope, verification, exclusions and independent review](reconciliation-20261202/stage5-candidate/README.md).
+This candidate is not deployed; existing QA deferrals and unresolved input observation
+remain. Did You Know? remains future development.
+
+Stage5 final exact aaa9a5c gates: **38/38 CI SUCCESS**, zero pending/failures; all
+four local browser profiles PASS. Independent exact-head technical review approved
+implementation/assertion integrity, with its CI condition now satisfied. PR37 stays
+DRAFT for deployment consideration; LIVE still ef13281d and no Stage5 merge/deploy
+performed. Source/review/CI evidence is permanent in the Stage5 candidate directory.
