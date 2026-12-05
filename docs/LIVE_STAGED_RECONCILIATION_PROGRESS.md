@@ -277,3 +277,19 @@ Approved stages1–4B remain released; Stage5 candidate is the only remaining se
 promotion. Historical Trivia PR1 relevance/retargeting, accepted physical/Trivia/
 intermittent-touch QA, Mastery clock/issuance evaluation and excluded unfinished
 work remain explicit. Did You Know remains planning-only future work.
+
+
+## Stage5 directly authorized LIVE publication — verification in progress
+
+Direct owner confirmation superseded the prior handoff-only rejection. PR37 exact
+approvedaaa9a5c merged/deployed as **a4c847574a5911473b6be81f47022e0ac409e320**;
+identical reviewed tree. Before checkpoint ef13281d and published checkpointa4c8475
+verified. Exact Pages47556244364 and all5 normal production checks SUCCESS.
+93published targets/plain entries and44 active cache/dependency URLs match.
+[Current publication evidence, initial readiness failure and hosted verification](reconciliation-20261202/stage5-deployment/README.md).
+Hosted cumulative checks IN PROGRESS, not final passed. Initial new presentation
+failure retained: static60 before child load; baseline/prod reproduce proper1575
+shared value after load, independently classified test readiness. Config-only
+load wait preserves all assertions; no application change. Physical/Trivia/touch/
+audio/history deferrals retained; final semantic closure awaits hosted results.
+Did You Know? not implemented; historical Trivia PR1 decision remains open.

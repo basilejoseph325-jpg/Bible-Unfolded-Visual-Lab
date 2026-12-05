@@ -1,0 +1,2 @@
+BEFORE_CHILD_LOAD http://127.0.0.1:8176/index.html { ready: 'interactive', points: '60' } 1575
+AFTER_CHILD_LOAD http://127.0.0.1:8176/index.html { ready: 'complete', points: '1575' } 1575

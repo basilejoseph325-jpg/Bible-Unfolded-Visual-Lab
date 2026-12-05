@@ -1,4 +1,8 @@
-# Stage5 pre-promotion verification and provisional closure audit
+# Historical Stage5 pre-promotion verification and provisional closure audit
+
+> Superseded: direct owner authorization subsequently received; PR37 merged/deployed
+> as a4c8475. [Current publication and in-progress verification](../stage5-deployment/README.md).
+> Original blocked attempt below retained accurately.
 
 **BLOCKED — not merged or deployed.** Current LIVE is still
 `ef13281d536d7e96fe380035100a80a08701c13f`.
