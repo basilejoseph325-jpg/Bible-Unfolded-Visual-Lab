@@ -1,0 +1,14 @@
+START family-continuity-legacybaseline
+RESULT {"name": "family-continuity-legacybaseline", "exit_code": 0, "seconds": 90.4, "log": "/tmp/return-hosted-family-continuity-legacybaseline.log"}
+START story-faults-chromium
+RESULT {"name": "story-faults-chromium", "exit_code": 0, "seconds": 45.5, "log": "/tmp/return-hosted-story-faults-chromium.log"}
+START story-faults-webkit
+RESULT {"name": "story-faults-webkit", "exit_code": 0, "seconds": 52.6, "log": "/tmp/return-hosted-story-faults-webkit.log"}
+START wordtrails55
+RESULT {"name": "wordtrails55", "exit_code": 0, "seconds": 310.1, "log": "/tmp/return-hosted-wordtrails55.log"}
+START family-setup
+RESULT {"name": "family-setup", "exit_code": 0, "seconds": 57.4, "log": "/tmp/return-hosted-family-setup.log"}
+START family-relay
+RESULT {"name": "family-relay", "exit_code": 0, "seconds": 174.1, "log": "/tmp/return-hosted-family-relay.log"}
+START family-social
+RESULT {"name": "family-social", "exit_code": 0, "seconds": 108.3, "log": "/tmp/return-hosted-family-social.log"}

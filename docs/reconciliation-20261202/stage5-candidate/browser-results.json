@@ -1,0 +1,54 @@
+[
+  {
+    "engine": "chromium",
+    "width": 320,
+    "discoveries": 117,
+    "letterRectanglesAndHitTargets": true,
+    "nativeWrongCorrectNext": true,
+    "activeDragDiameterGuard": true,
+    "WBMultiplayerResume": true,
+    "tokenLabelAnd45000": true,
+    "legacyCoinsUnchanged": true,
+    "masteryInventoryLivesSettingsPreserved": true,
+    "physicalDevice": false
+  },
+  {
+    "engine": "chromium",
+    "width": 430,
+    "discoveries": 117,
+    "letterRectanglesAndHitTargets": true,
+    "nativeWrongCorrectNext": true,
+    "activeDragDiameterGuard": true,
+    "WBMultiplayerResume": true,
+    "tokenLabelAnd45000": true,
+    "legacyCoinsUnchanged": true,
+    "masteryInventoryLivesSettingsPreserved": true,
+    "physicalDevice": false
+  },
+  {
+    "engine": "webkit",
+    "width": 320,
+    "discoveries": 117,
+    "letterRectanglesAndHitTargets": true,
+    "nativeWrongCorrectNext": true,
+    "activeDragDiameterGuard": false,
+    "WBMultiplayerResume": true,
+    "tokenLabelAnd45000": true,
+    "legacyCoinsUnchanged": true,
+    "masteryInventoryLivesSettingsPreserved": true,
+    "physicalDevice": false
+  },
+  {
+    "engine": "webkit",
+    "width": 430,
+    "discoveries": 117,
+    "letterRectanglesAndHitTargets": true,
+    "nativeWrongCorrectNext": true,
+    "activeDragDiameterGuard": false,
+    "WBMultiplayerResume": true,
+    "tokenLabelAnd45000": true,
+    "legacyCoinsUnchanged": true,
+    "masteryInventoryLivesSettingsPreserved": true,
+    "physicalDevice": false
+  }
+]

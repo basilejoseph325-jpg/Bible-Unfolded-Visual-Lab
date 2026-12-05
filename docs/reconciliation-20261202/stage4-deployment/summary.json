@@ -1,0 +1,18 @@
+{
+  "merge": "d7dd8b51e79c2b04dc1884b821ac0d84e417f00b",
+  "reviewedHead": "a9f006a31c55d48114d97ce0c38ae1081ba27c7a",
+  "reviewedCI": "25/25 SUCCESS",
+  "pagesRun": 47451204919,
+  "pagesConclusion": "success",
+  "publishedMatches": 87,
+  "plainHomeAndIndexMatch": true,
+  "hostedPowerups": "Chromium/WebKit320/430 PASS",
+  "hostedStory": "201 discoveries/20 endings each Chromium/WebKit320/430 PASS",
+  "hostedWalletReadingFamilyRecovery": "all four profiles plus fresh/daily/seal/hint rollback/single writer PASS",
+  "hostedModesAudioSettings": "automated state/navigation/checkpoint/reveal preservation PASS",
+  "actualPlayerDataUsed": false,
+  "physicalDeviceTests": false,
+  "checkpoint": "checkpoint/live-before-powerups-promotion-20261204",
+  "checkpointSHA": "6be93a02e6baf4e60ad10dfaf4378b68f562288b",
+  "returnDeploymentAuthorized": false
+}

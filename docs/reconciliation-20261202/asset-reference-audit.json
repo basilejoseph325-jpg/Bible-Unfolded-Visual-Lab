@@ -1,0 +1,172 @@
+[
+  {
+    "path": "assets/ui/daily-complete-score-plaque-v1.svg",
+    "literalReferences": [
+      "daily-completion-premium-test.css"
+    ]
+  },
+  {
+    "path": "assets/ui/daily-discovery-explanation-scroll-v1.webp",
+    "literalReferences": [
+      "daily-discovery-explanation-scroll.css"
+    ]
+  },
+  {
+    "path": "assets/ui/daily-discovery-explanation-scroll-v2.webp",
+    "literalReferences": [
+      "daily-discovery-explanation-scroll.css"
+    ]
+  },
+  {
+    "path": "assets/ui/trivia-gold-boost-v1.svg",
+    "literalReferences": [
+      "native-boost-shop-test-v1.css"
+    ]
+  },
+  {
+    "path": "assets/ui/trivia-tablet-a-relief-v3.svg",
+    "literalReferences": [
+      "trivia-excavated-tablets-v3.css"
+    ]
+  },
+  {
+    "path": "assets/ui/trivia-tablet-b-relief-v3.svg",
+    "literalReferences": [
+      "trivia-excavated-tablets-v3.css"
+    ]
+  },
+  {
+    "path": "assets/ui/trivia-tablet-c-relief-v3.svg",
+    "literalReferences": [
+      "trivia-excavated-tablets-v3.css"
+    ]
+  },
+  {
+    "path": "assets/ui/trivia-tablet-d-relief-v3.svg",
+    "literalReferences": [
+      "trivia-excavated-tablets-v3.css"
+    ]
+  },
+  {
+    "path": "assets/ui/trivia-unearthed-patina-v2.svg",
+    "literalReferences": [
+      "trivia-excavated-tablets-v2.css"
+    ]
+  },
+  {
+    "path": "family-worship-menu-art/v1/topic-08-cain-and-abel.webp",
+    "literalReferences": []
+  },
+  {
+    "path": "family-worship-menu-art/v1/topic-10-the-tower-of-babel.webp",
+    "literalReferences": []
+  },
+  {
+    "path": "family-worship-menu-art/v1/topic-19-elisha.webp",
+    "literalReferences": []
+  },
+  {
+    "path": "family-worship-menu-art/v1/topic-25-peter-early-disciples.webp",
+    "literalReferences": [
+      "family-worship-picker-gallery-v3.js"
+    ]
+  },
+  {
+    "path": "family-worship-menu-art/v1/topic-27-samuel.webp",
+    "literalReferences": []
+  },
+  {
+    "path": "family-worship-menu-art/v4/topic-38-jesus-ministry.webp",
+    "literalReferences": [
+      "daily-discovery-insights-content-test-v1.js",
+      "family-worship-gallery-crop-v4.css",
+      "family-worship-picker-gallery-v3.js"
+    ]
+  },
+  {
+    "path": "file_000000004f1881f8a3b942f7de427c41.png",
+    "literalReferences": []
+  },
+  {
+    "path": "file_00000000f48481f58cb4e7328ff5704b.png",
+    "literalReferences": []
+  },
+  {
+    "path": "hero.jpg",
+    "literalReferences": [
+      "bible-word-challenges-visual.js",
+      "word-builder-players-visual.js"
+    ]
+  },
+  {
+    "path": "panel.jpg",
+    "literalReferences": [
+      "word-builder-players-visual.js"
+    ]
+  },
+  {
+    "path": "scrolls.jpg",
+    "literalReferences": [
+      "word-builder-players-visual.js"
+    ]
+  },
+  {
+    "path": "story-adventure-art/genesis10/esau-jacob-brothers.webp",
+    "literalReferences": []
+  },
+  {
+    "path": "tiles.jpg",
+    "literalReferences": [
+      "word-builder-players-visual.js"
+    ]
+  },
+  {
+    "path": "topic-10-tower-of-babel.jpg",
+    "literalReferences": [
+      "family-worship-picker-gallery-v3.js"
+    ]
+  },
+  {
+    "path": "topic-19-elisha.jpg",
+    "literalReferences": [
+      "family-worship-picker-gallery-v3.js"
+    ]
+  },
+  {
+    "path": "topic-27-samuel.jpg",
+    "literalReferences": [
+      "family-worship-picker-gallery-v3.js"
+    ]
+  },
+  {
+    "path": "wb-hero-olive-corners.svg",
+    "literalReferences": []
+  },
+  {
+    "path": "word-builder-bottom-clean.png",
+    "literalReferences": []
+  },
+  {
+    "path": "word-builder-olive-overlay.png",
+    "literalReferences": [
+      "mixed-trivia-noninteractive-visual-v1.css",
+      "word-builder-flat-hero-v2.css"
+    ]
+  },
+  {
+    "path": "word-builder-players-hero.jpg",
+    "literalReferences": []
+  },
+  {
+    "path": "word-builder-scroll-bottom.webp",
+    "literalReferences": []
+  },
+  {
+    "path": "word-builder-scroll-top.webp",
+    "literalReferences": []
+  },
+  {
+    "path": "word-builder-top-clean.png",
+    "literalReferences": []
+  }
+]

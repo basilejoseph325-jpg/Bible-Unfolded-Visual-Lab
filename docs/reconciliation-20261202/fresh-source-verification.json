@@ -1,0 +1,16 @@
+[
+  {
+    "retrieved": "2026-12-02",
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/26/",
+    "sha256": "dffaddbac44f2170edbe867ba8e95b693b98d54e5c88c6ed6c9cd4d6b0ef3a58",
+    "checked": "Genesis 26:22 and its linked footnote fn214927090: Meaning “Broad Places.”",
+    "scope": "NWT 2013; fresh direct source read, not a fresh review of every historic Story or Daily entry"
+  },
+  {
+    "retrieved": "2026-12-02",
+    "url": "https://www.jw.org/en/library/bible/nwt/books/genesis/1/",
+    "sha256": "d711bee0acab75466be3096daa7b49589ba507c675f0041c31155c552dbf764b",
+    "checked": "Genesis 1:29–30: provision for humans vs other living creatures; no exclusive prohibition on other vegetation inferred",
+    "scope": "NWT 2013; fresh direct source read, not a fresh review of every historic Story or Daily entry"
+  }
+]

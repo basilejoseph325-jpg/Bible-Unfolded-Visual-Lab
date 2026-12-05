@@ -1,0 +1,20 @@
+{
+  "pr": 32,
+  "reviewedHead": "4d91a48653b2664aa1cb3505e2ff8d66ada8990e",
+  "merge": "da038deead189ee9e88642c1ea35b4ed484e8585",
+  "checkpoint": "checkpoint/live-before-reading-backup-20261203",
+  "checkpointCommit": "567ef128456bf073df7ac4be0cfc939e1c3964a7",
+  "candidateCI": "20/20 SUCCESS",
+  "pagesRun": 47212653688,
+  "pagesResult": "success exact merge",
+  "publishedMatches": 64,
+  "plainRootAndIndex": true,
+  "hostedReadingCases": 4,
+  "hostedWalletCases": 4,
+  "hostedTeachingCases": 4,
+  "additionalWalletCases": "both engines fresh daily, level50seal, hint rollback/paid recovery, single-writer",
+  "publishedBooksWorkflows": "6/6 success",
+  "physicalDevices": false,
+  "actualOwnerDataAccessed": false,
+  "independentReview": "original1e4 rejected; corrected4d approved; original never deployed"
+}

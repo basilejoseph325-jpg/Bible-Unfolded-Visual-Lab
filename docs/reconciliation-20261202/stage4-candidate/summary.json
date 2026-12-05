@@ -1,0 +1,22 @@
+{
+  "candidate": "7ab9ad5961aaf638335ce6ccd1cb8b6811db6b81",
+  "pullRequest": "https://github.com/basilejoseph325-jpg/Story-Trails/pull/35",
+  "draft": true,
+  "deployed": false,
+  "live": "6be93a02e6baf4e60ad10dfaf4378b68f562288b",
+  "recoveryRef": "checkpoint/live-before-stage4-economy-20261204",
+  "ciPassed": 25,
+  "ciFailed": 0,
+  "extensionModels": 26,
+  "inventoryBackupModels": 27,
+  "unchangedBaselineFiles": 550,
+  "boundedNativePatches": 12,
+  "physicalDevices": false,
+  "actualPlayerDataUsed": false,
+  "unimplemented": "Return Challenge pending economic eligibility decision; Stage5 and Did You Know excluded",
+  "reviewRequired": [
+    "Independent technical review of Power-Up/native hint/backup integration",
+    "Incomplete older-backup ownership policy",
+    "Return Challenge reward eligibility, including already answered native Trivia"
+  ]
+}

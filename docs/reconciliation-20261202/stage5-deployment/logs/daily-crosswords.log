@@ -1,0 +1,6 @@
+FAIL_LIVE_CANDIDATE Error: net::ERR_CERT_AUTHORITY_INVALID at https://basilejoseph325-jpg.github.io/Story-Trails/index.html
+    at navigate (file:///workspace/bu-live-test-tools/node_modules/puppeteer-core/lib/puppeteer/cdp/Frame.js:191:27)
+    at async Deferred.race (file:///workspace/bu-live-test-tools/node_modules/puppeteer-core/lib/puppeteer/util/Deferred.js:33:20)
+    at async CdpFrame.goto (file:///workspace/bu-live-test-tools/node_modules/puppeteer-core/lib/puppeteer/cdp/Frame.js:153:25)
+    at async CdpPage.goto (file:///workspace/bu-live-test-tools/node_modules/puppeteer-core/lib/puppeteer/api/Page.js:587:20)
+    at async /workspace/Story-Trails-Return/scripts/qa_live_daily60_crosswords33_no_editor.cjs:31:4

@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-03",
+  "pr": 31,
+  "reviewedHead": "6569924bd0dd59119847ddc45818746d8ed245b7",
+  "previousLive": "86411fb76d1856b2c481847ebac1d1a08de051d7",
+  "merge": "567ef128456bf073df7ac4be0cfc939e1c3964a7",
+  "recovery": "checkpoint/live-before-teaching-20261203",
+  "reviewer": "/root/independent_release_review; separate fresh context",
+  "decision": "approve isolated teaching candidate",
+  "ci": {
+    "passed": 17,
+    "total": 17
+  },
+  "pages": {
+    "run": 47206309884,
+    "head": "567ef128456bf073df7ac4be0cfc939e1c3964a7",
+    "result": "success"
+  },
+  "publishedFiles": {
+    "passed": 63,
+    "total": 63
+  },
+  "hosted": {
+    "teachingBrowserCases": 4,
+    "walletBrowserCases": 4,
+    "freshDailySealHintRollbackPaidHintRecoverySingleWriter": "passed in Chromium and WebKit",
+    "physicalDeviceTesting": false,
+    "profiles": "disposable, no actual player data"
+  },
+  "acceptedDeferrals": [
+    "physical iPhone/Safari",
+    "known Trivia overlap",
+    "physical audio review"
+  ],
+  "stoppedCandidate": {
+    "pr": 32,
+    "rejectedOldHead": "1e4b6e3",
+    "reason": "normal wallet commits froze Books reader; never deployed",
+    "correctedHead": "4d91a48653b2664aa1cb3505e2ff8d66ada8990e",
+    "independentCorrectedReview": "approve; hosted CI still required"
+  }
+}

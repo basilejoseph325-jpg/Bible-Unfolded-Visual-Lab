@@ -1,0 +1,9 @@
+AssertionError [ERR_ASSERTION]: .github/workflows/qa-live-family-clue-relay-candidate.yml
+    at /workspace/Story-Trails-Reconciliation-Baseline/scripts/qa_issue13_safety.cjs:58:273 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

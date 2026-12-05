@@ -1,0 +1,5 @@
+PASS_READING_BACKUP_BROWSER chromium 320 real export/file-restore/reload, collections/wallet, old-v2 preservation, normal award/spend keep reader writable, stale Books guard
+PASS_READING_BACKUP_BROWSER chromium 430 real export/file-restore/reload, collections/wallet, old-v2 preservation, normal award/spend keep reader writable, stale Books guard
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+PASS_READING_BACKUP_BROWSER webkit 320 real export/file-restore/reload, collections/wallet, old-v2 preservation, normal award/spend keep reader writable, stale Books guard
+PASS_READING_BACKUP_BROWSER webkit 430 real export/file-restore/reload, collections/wallet, old-v2 preservation, normal award/spend keep reader writable, stale Books guard

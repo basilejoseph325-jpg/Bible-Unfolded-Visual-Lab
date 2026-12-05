@@ -1,0 +1,9 @@
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+ROUND 0
+ROUND 5
+ROUND 10
+ROUND 15
+ROUND 20
+ROUND 25
+ROUND 30
+DONE {"delays":0}

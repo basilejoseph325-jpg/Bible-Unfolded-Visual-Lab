@@ -1,0 +1,5 @@
+PASS_RECOVERY chromium 320 completion +4 once, legacy coins/receipts, reset cancel/confirm, Names resume/replay; timings 606 295
+PASS_RECOVERY chromium 430 completion +4 once, legacy coins/receipts, reset cancel/confirm, Names resume/replay; timings 896 321
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+PASS_RECOVERY webkit 320 completion +4 once, legacy coins/receipts, reset cancel/confirm, Names resume/replay; timings 1591 642
+PASS_RECOVERY webkit 430 completion +4 once, legacy coins/receipts, reset cancel/confirm, Names resume/replay; timings 1835 1379

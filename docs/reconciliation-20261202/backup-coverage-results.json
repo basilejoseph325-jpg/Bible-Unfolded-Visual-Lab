@@ -1,0 +1,24 @@
+{
+  "fixtureOnly": true,
+  "restoreCalled": false,
+  "scope": "Bible Unfolded LIVE",
+  "version": 2,
+  "keys": [
+    "bible-unfolded-rewards-v17",
+    "bible-unfolded-wheel-ownership-v3825",
+    "bible-unfolded-voice-pref-recovery-v3813",
+    "bible-unfolded-wheel-ownership-v3825-backup",
+    "bible-unfolded-rewards-v17-recovery-v3811",
+    "bible-unfolded-private-voice-pref-v381"
+  ],
+  "extensionNames": [
+    "sharedAudio",
+    "dailyWordTrail",
+    "wordTrailsNext"
+  ],
+  "fixtureKeysIncluded": {
+    "buLiveGuideLast:0": false,
+    "buLiveGuideFinished:0": false,
+    "bu-daily-insight-live-v1": false
+  }
+}

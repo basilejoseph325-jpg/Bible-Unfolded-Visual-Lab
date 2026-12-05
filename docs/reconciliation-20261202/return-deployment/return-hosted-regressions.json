@@ -1,0 +1,98 @@
+[
+  {
+    "name": "powerups",
+    "exit_code": 0,
+    "seconds": 114.5,
+    "log": "/tmp/return-hosted-powerups.log"
+  },
+  {
+    "name": "story-chromium",
+    "exit_code": 0,
+    "seconds": 140.9,
+    "log": "/tmp/return-hosted-story-chromium.log"
+  },
+  {
+    "name": "story-webkit",
+    "exit_code": 0,
+    "seconds": 201.2,
+    "log": "/tmp/return-hosted-story-webkit.log"
+  },
+  {
+    "name": "wallet",
+    "exit_code": 0,
+    "seconds": 335.9,
+    "log": "/tmp/return-hosted-wallet.log"
+  },
+  {
+    "name": "reading",
+    "exit_code": 0,
+    "seconds": 49.4,
+    "log": "/tmp/return-hosted-reading.log"
+  },
+  {
+    "name": "recovery",
+    "exit_code": 0,
+    "seconds": 56.8,
+    "log": "/tmp/return-hosted-recovery.log"
+  },
+  {
+    "name": "preservation",
+    "exit_code": 1,
+    "seconds": 9.8,
+    "log": "/tmp/return-hosted-preservation.log"
+  },
+  {
+    "name": "preservation-current",
+    "exit_code": 0,
+    "seconds": 31.3,
+    "log": "/tmp/return-hosted-preservation-current.log"
+  },
+  {
+    "name": "family-continuity",
+    "exit_code": 1,
+    "seconds": 3.3,
+    "log": "/tmp/return-hosted-family-continuity.log"
+  },
+  {
+    "name": "family-continuity-legacybaseline",
+    "exit_code": 0,
+    "seconds": 90.4,
+    "log": "/tmp/return-hosted-family-continuity-legacybaseline.log"
+  },
+  {
+    "name": "story-faults-chromium",
+    "exit_code": 0,
+    "seconds": 45.5,
+    "log": "/tmp/return-hosted-story-faults-chromium.log"
+  },
+  {
+    "name": "story-faults-webkit",
+    "exit_code": 0,
+    "seconds": 52.6,
+    "log": "/tmp/return-hosted-story-faults-webkit.log"
+  },
+  {
+    "name": "wordtrails55",
+    "exit_code": 0,
+    "seconds": 310.1,
+    "log": "/tmp/return-hosted-wordtrails55.log"
+  },
+  {
+    "name": "family-setup",
+    "exit_code": 0,
+    "seconds": 57.4,
+    "log": "/tmp/return-hosted-family-setup.log"
+  },
+  {
+    "name": "family-relay",
+    "exit_code": 0,
+    "seconds": 174.1,
+    "log": "/tmp/return-hosted-family-relay.log"
+  },
+  {
+    "name": "family-social",
+    "exit_code": 0,
+    "seconds": 108.3,
+    "log": "/tmp/return-hosted-family-social.log"
+  }
+]

@@ -1,0 +1,9 @@
+# Return Challenge preparation — not a playable release
+
+DRAFT Story-Trails PR36, **026b845b9a6f124c861eaaaf65da61322bb4023b**, branch feature/live-return-challenge-eligibility-20261204. Baseline and verified recovery checkpoint/live-before-return-preparation-20261204 are released d7dd8b51. All573 production files unchanged. No activation, UI, native storage write, competing balance, Books gate or extra lives counter.
+
+Pure plans implement native/Return one-time question eligibility, first-attempt/lives conditions, practice, one-time streak/surprise receipts, at-risk pots, generation-bound idempotent banking, cap-safe insurance and once-only approved collectibles/profiles.42 financial models,573-file boundary and exact-head pure CI PASS. Independent subset review approves this exact preparation after rejecting/fixing an unseen stale-bank command that could bank a later equal-value pot. Separate adversarial1000answer/76bank/24context cases, stale-after-bank/loss and required milestone receipt deletion checks pass. Original and corrected findings preserved in REVIEW.md. This does NOT certify native save/restore integration, browser gameplay or release readiness.
+
+Economic owner decision remains before Mastery implementation: may the source daily120 activity prize count five distinct previously answered practice questions, with zero duplicate question/pot rewards, or require five never-rewarded questions? The latter eventually exhausts the bank and may make access240 unusable. Neither interpretation/purchase/payout is implemented. Full matrix and integration gates are in PR36 docs/return-challenge/ELIGIBILITY_AND_REVIEW.md.
+
+Pending: approved Mastery eligibility, native quiz/lives/backup/UI adapter, no-loss pot handoff, restore/rollback/ownership protections, browser320/430 cumulative regression, independent full-game review and separate deployment authorization. Physical Safari/audio/Trivia overlap remain deferred; Stage5/DidYouKnow excluded.

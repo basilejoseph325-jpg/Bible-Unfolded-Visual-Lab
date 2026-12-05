@@ -1,0 +1,14 @@
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ 'classic'
+- undefined
+
+    at /workspace/Story-Trails-Return/scripts/qa_live_family_continuity.cjs:19:39 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 'classic',
+  expected: undefined,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

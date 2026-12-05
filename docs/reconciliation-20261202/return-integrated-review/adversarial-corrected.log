@@ -1,0 +1,329 @@
+{
+  "engine": "chromium",
+  "width": 320,
+  "before": {
+    "step": 1,
+    "answered": false,
+    "mastery": {
+      "active": false,
+      "id": "a4e8071e-f1e9-4b15-8143-f53fd46f4778",
+      "session": "c2b0f3be-1586-4c4a-b154-3892df892cd8",
+      "day": 20792,
+      "passed": [],
+      "practice": false
+    }
+  },
+  "after": {
+    "step": 1,
+    "answered": true,
+    "toast": "+14 added to your pot. Bank it whenever you’re ready.",
+    "mastery": {
+      "active": false,
+      "id": "a4e8071e-f1e9-4b15-8143-f53fd46f4778",
+      "session": "c2b0f3be-1586-4c4a-b154-3892df892cd8",
+      "day": 20792,
+      "passed": [],
+      "practice": false
+    }
+  },
+  "final": {
+    "balance": 760,
+    "state": {
+      "schema": "StoryTrailsReturnV1",
+      "v": 1,
+      "pot": 105,
+      "potVersion": 4,
+      "chain": 4,
+      "best": 4,
+      "total": 4,
+      "rewarded": [
+        "1m0yo9e",
+        "jaeunm",
+        "etpudl",
+        "5dr7f0"
+      ],
+      "achievements": [
+        "streak:3"
+      ],
+      "banked": [],
+      "insurance": 0,
+      "owned": [
+        "mastery"
+      ],
+      "profile": null,
+      "run": {
+        "id": "c2b0f3be-1586-4c4a-b154-3892df892cd8",
+        "attempted": [
+          "m5ehtd",
+          "1m0yo9e",
+          "jaeunm",
+          "etpudl",
+          "5dr7f0"
+        ]
+      },
+      "revision": 7,
+      "dayMax": 20792,
+      "claimed": [],
+      "mastery": {
+        "active": false,
+        "id": "a4e8071e-f1e9-4b15-8143-f53fd46f4778",
+        "session": "c2b0f3be-1586-4c4a-b154-3892df892cd8",
+        "day": 20792,
+        "passed": [],
+        "practice": false
+      }
+    },
+    "daily": {
+      "d": 20792,
+      "claimed": false,
+      "rollback": false
+    }
+  }
+}
+{
+  "engine": "chromium",
+  "width": 430,
+  "before": {
+    "step": 1,
+    "answered": false,
+    "mastery": {
+      "active": false,
+      "id": "b10e7dc9-d3c8-4308-aac6-beb680319507",
+      "session": "dbeb391e-51cc-45ea-8599-6bd78466bdb6",
+      "day": 20792,
+      "passed": [],
+      "practice": false
+    }
+  },
+  "after": {
+    "step": 1,
+    "answered": true,
+    "toast": "+14 added to your pot. Bank it whenever you’re ready.",
+    "mastery": {
+      "active": false,
+      "id": "b10e7dc9-d3c8-4308-aac6-beb680319507",
+      "session": "dbeb391e-51cc-45ea-8599-6bd78466bdb6",
+      "day": 20792,
+      "passed": [],
+      "practice": false
+    }
+  },
+  "final": {
+    "balance": 760,
+    "state": {
+      "schema": "StoryTrailsReturnV1",
+      "v": 1,
+      "pot": 105,
+      "potVersion": 4,
+      "chain": 4,
+      "best": 4,
+      "total": 4,
+      "rewarded": [
+        "vtmr0h",
+        "1pkzo8n",
+        "17rcwdc",
+        "1bxv21j"
+      ],
+      "achievements": [
+        "streak:3"
+      ],
+      "banked": [],
+      "insurance": 0,
+      "owned": [
+        "mastery"
+      ],
+      "profile": null,
+      "run": {
+        "id": "dbeb391e-51cc-45ea-8599-6bd78466bdb6",
+        "attempted": [
+          "193mk8w",
+          "vtmr0h",
+          "1pkzo8n",
+          "17rcwdc",
+          "1bxv21j"
+        ]
+      },
+      "revision": 7,
+      "dayMax": 20792,
+      "claimed": [],
+      "mastery": {
+        "active": false,
+        "id": "b10e7dc9-d3c8-4308-aac6-beb680319507",
+        "session": "dbeb391e-51cc-45ea-8599-6bd78466bdb6",
+        "day": 20792,
+        "passed": [],
+        "practice": false
+      }
+    },
+    "daily": {
+      "d": 20792,
+      "claimed": false,
+      "rollback": false
+    }
+  }
+}
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+{
+  "engine": "webkit",
+  "width": 320,
+  "before": {
+    "step": 1,
+    "answered": false,
+    "mastery": {
+      "active": false,
+      "id": "1f5fede6-27a2-482c-9429-915b2f4b189c",
+      "session": "31389ad7-c933-41f4-860d-c702ddd2b8ab",
+      "day": 20792,
+      "passed": [],
+      "practice": false
+    }
+  },
+  "after": {
+    "step": 1,
+    "answered": true,
+    "toast": "+14 added to your pot. Bank it whenever you’re ready.",
+    "mastery": {
+      "active": false,
+      "id": "1f5fede6-27a2-482c-9429-915b2f4b189c",
+      "session": "31389ad7-c933-41f4-860d-c702ddd2b8ab",
+      "day": 20792,
+      "passed": [],
+      "practice": false
+    }
+  },
+  "final": {
+    "balance": 760,
+    "state": {
+      "schema": "StoryTrailsReturnV1",
+      "v": 1,
+      "pot": 105,
+      "potVersion": 4,
+      "chain": 4,
+      "best": 4,
+      "total": 4,
+      "rewarded": [
+        "1xo9o24",
+        "1pag34r",
+        "19rln3m",
+        "1lp7npj"
+      ],
+      "achievements": [
+        "streak:3"
+      ],
+      "banked": [],
+      "insurance": 0,
+      "owned": [
+        "mastery"
+      ],
+      "profile": null,
+      "run": {
+        "id": "31389ad7-c933-41f4-860d-c702ddd2b8ab",
+        "attempted": [
+          "dut5bf",
+          "1xo9o24",
+          "1pag34r",
+          "19rln3m",
+          "1lp7npj"
+        ]
+      },
+      "revision": 7,
+      "dayMax": 20792,
+      "claimed": [],
+      "mastery": {
+        "active": false,
+        "id": "1f5fede6-27a2-482c-9429-915b2f4b189c",
+        "session": "31389ad7-c933-41f4-860d-c702ddd2b8ab",
+        "day": 20792,
+        "passed": [],
+        "practice": false
+      }
+    },
+    "daily": {
+      "d": 20792,
+      "claimed": false,
+      "rollback": false
+    }
+  }
+}
+{
+  "engine": "webkit",
+  "width": 430,
+  "before": {
+    "step": 1,
+    "answered": false,
+    "mastery": {
+      "active": false,
+      "id": "f4f4f451-a65a-4ad9-a4d1-c1c79c10de44",
+      "session": "6ae0a7f8-f5dd-4a39-804c-7c9f9e2bf215",
+      "day": 20792,
+      "passed": [],
+      "practice": false
+    }
+  },
+  "after": {
+    "step": 1,
+    "answered": true,
+    "toast": "+14 added to your pot. Bank it whenever you’re ready.",
+    "mastery": {
+      "active": false,
+      "id": "f4f4f451-a65a-4ad9-a4d1-c1c79c10de44",
+      "session": "6ae0a7f8-f5dd-4a39-804c-7c9f9e2bf215",
+      "day": 20792,
+      "passed": [],
+      "practice": false
+    }
+  },
+  "final": {
+    "balance": 760,
+    "state": {
+      "schema": "StoryTrailsReturnV1",
+      "v": 1,
+      "pot": 105,
+      "potVersion": 4,
+      "chain": 4,
+      "best": 4,
+      "total": 4,
+      "rewarded": [
+        "q8eo3h",
+        "1ki72f2",
+        "vt5mui",
+        "7aggri"
+      ],
+      "achievements": [
+        "streak:3"
+      ],
+      "banked": [],
+      "insurance": 0,
+      "owned": [
+        "mastery"
+      ],
+      "profile": null,
+      "run": {
+        "id": "6ae0a7f8-f5dd-4a39-804c-7c9f9e2bf215",
+        "attempted": [
+          "u2wk6x",
+          "q8eo3h",
+          "1ki72f2",
+          "vt5mui",
+          "7aggri"
+        ]
+      },
+      "revision": 7,
+      "dayMax": 20792,
+      "claimed": [],
+      "mastery": {
+        "active": false,
+        "id": "f4f4f451-a65a-4ad9-a4d1-c1c79c10de44",
+        "session": "6ae0a7f8-f5dd-4a39-804c-7c9f9e2bf215",
+        "day": 20792,
+        "passed": [],
+        "practice": false
+      }
+    },
+    "daily": {
+      "d": 20792,
+      "claimed": false,
+      "rollback": false
+    }
+  }
+}

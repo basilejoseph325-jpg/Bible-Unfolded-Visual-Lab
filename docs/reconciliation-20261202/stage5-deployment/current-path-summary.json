@@ -1,0 +1,16 @@
+{
+  "refs": {
+    "test": "62407b9be1be2fdd501e0a6f0aa80d080472ae96",
+    "live": "a4c847574a5911473b6be81f47022e0ac409e320"
+  },
+  "paths": 1212,
+  "test_files": 1020,
+  "live_files": 603,
+  "counts": {
+    "live-only": 192,
+    "test-only": 609,
+    "equal": 361,
+    "different": 50
+  },
+  "note": "Current byte/path comparison, not a missing feature count; intentional environment/history/tools, superseded and production-safe implementations remain different."
+}

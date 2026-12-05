@@ -1,0 +1,239 @@
+{
+  "sha": "ef13281d536d7e96fe380035100a80a08701c13f",
+  "activeIndexURLs": [
+    {
+      "url": "bible-books-made-simple-card-v1.js?v=20261114-live-books-v1",
+      "status": 200,
+      "matches": true,
+      "sha256": "0509a17b4203b6168a7c0cd2ba7857c5efac767f4ea205c1219f8ae915a7bfe8"
+    },
+    {
+      "url": "bible-word-challenges-visual.js?v=approved-20261103",
+      "status": 200,
+      "matches": true,
+      "sha256": "f390d2cd8f6f259048426252854d7a2629741e5b4c025824243c8ae0d78b4851"
+    },
+    {
+      "url": "bible_unfolded_core_part1.js?v=live-story-stage3-20261204-v1",
+      "status": 200,
+      "matches": true,
+      "sha256": "070613ee0326dfb68a7c62ccfb6507158c57f2d76017c0efc25435c8c1e60d0f"
+    },
+    {
+      "url": "bible_unfolded_core_part2.js?v=live-story-stage3-20261204-v1",
+      "status": 200,
+      "matches": true,
+      "sha256": "997a761d40a846a0fc6a3a5540e49da618d25bdf79cdd27674a7657eb465db55"
+    },
+    {
+      "url": "bible_unfolded_core_part3.js?v=live-story-stage3-20261204-v1",
+      "status": 200,
+      "matches": true,
+      "sha256": "8272e9ae50c08bba040a18135819380cae65d45c5b8af4f8257b5ce6d4856f95"
+    },
+    {
+      "url": "bible_unfolded_core_part4.js?v=live-story-stage3-20261204-v1",
+      "status": 200,
+      "matches": true,
+      "sha256": "7aab3b624cfeb1fe5d1da1bda615992c1e6ca7b6406d6a517fe46e30f7f1046a"
+    },
+    {
+      "url": "bible_unfolded_core_part5.js?v=live-story-stage3-20261204-v1",
+      "status": 200,
+      "matches": true,
+      "sha256": "ae768a8347f4e56c800575bce37a57b289db970d92def857b76730b11a05d6d4"
+    },
+    {
+      "url": "bu-platform-saves-v2.js?v=live-return-stage4b-20261205-v1",
+      "status": 200,
+      "matches": true,
+      "sha256": "04ab0edfd6e4d28a1d8137c0159a44b954325efe62d58a8adc60e01b2f735f10"
+    },
+    {
+      "url": "experiments/family-clue-relay-questions-v1.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "e9a08157b76fb6cf0fb7e40f4a4e558892e24e6fcf7e2cfd45859b9d3975933b"
+    },
+    {
+      "url": "experiments/family-clue-relay-rules-v1.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "206f000c5e6835459f23d1eacfc117b92f2d7be8377931cf9767c378487a45df"
+    },
+    {
+      "url": "family-fresh-mix-native-relay-v1.js?v=1",
+      "status": 200,
+      "matches": true,
+      "sha256": "f9cb1357d3b87fe6ff5863cc7dc5156a6f8b093c41cb912e20c9eaafe2fb2e51"
+    },
+    {
+      "url": "family-fresh-mix-native-v1.css?v=1",
+      "status": 200,
+      "matches": true,
+      "sha256": "e931a69868f82728cfca196bce21dc83dd830487abb69b4b8a65a5a61907115d"
+    },
+    {
+      "url": "family-fresh-mix/friendship-activities-v1.js?v=2",
+      "status": 200,
+      "matches": true,
+      "sha256": "491bc3ad97445aa6e26d21ec6d4baf4a734b4e635fb2e933b710f1a4538148a7"
+    },
+    {
+      "url": "family-fresh-mix/friendship-prompts-v1.js?v=2",
+      "status": 200,
+      "matches": true,
+      "sha256": "9bdeba408418b11446efd600f8a8bf2c502894b6c8232276561ebb521e4c9b1e"
+    },
+    {
+      "url": "journey-cinematic.css",
+      "status": 200,
+      "matches": true,
+      "sha256": "9b226232b3ab8aad7a435dd8636db2129180238260f7fb6da79de2c516c578fc"
+    },
+    {
+      "url": "journey-cinematic.js",
+      "status": 200,
+      "matches": true,
+      "sha256": "6a6dc97b5873a2030d3a8ae5212226da6f7ebf2c3b08ee7e2e4c6913c1618805"
+    },
+    {
+      "url": "journey-progress-caption.css?v=approved-20261104",
+      "status": 200,
+      "matches": true,
+      "sha256": "070743856a7fbfe00508bffa3e14adb916156749d15c864ea75ace7b567c00d0"
+    },
+    {
+      "url": "journey-progress-caption.js?v=live-story-stage3-20261204-v1",
+      "status": 200,
+      "matches": true,
+      "sha256": "4c641a8ad2d5b9cf4ad5a12e9b15e611286ef9fdf109d7cc3f4c1ee7c59c2b71"
+    },
+    {
+      "url": "live-economy-extension-contract-v1.js?v=live-economy-stage4-20261204-v1",
+      "status": 200,
+      "matches": true,
+      "sha256": "68db269a0208221d4fe6af110f06a9a0872b1891aa535bdd380a32013bd7b4a4"
+    },
+    {
+      "url": "live-power-up-shop-v1.css?v=live-economy-stage4-20261204-v1",
+      "status": 200,
+      "matches": true,
+      "sha256": "531d9b155f9e060ab51ec5e74f4cb2d493bc37b5502376c8e530b3ad9399e2a0"
+    },
+    {
+      "url": "live-power-up-shop-v1.js?v=live-return-stage4b-20261205-v1",
+      "status": 200,
+      "matches": true,
+      "sha256": "d9d27a5362b16fb088da38a8f523ca43154a352a5a55b70a4422717fcbf75a0a"
+    },
+    {
+      "url": "live-return-challenge-v1.css?v=live-return-stage4b-20261205-v1",
+      "status": 200,
+      "matches": true,
+      "sha256": "964f7a10daa4fdf239ddf2163ae899dbf60ec3f95f53bff5cc0cdbd582241bee"
+    },
+    {
+      "url": "live-return-challenge-v1.js?v=live-return-stage4b-20261205-v1",
+      "status": 200,
+      "matches": true,
+      "sha256": "2e330c71fe1de658f426ad7522b877c5bbd13d3f593705e99fe1366d55019bb3"
+    },
+    {
+      "url": "live-shared-wallet-v1.js?v=live-word-trails55-v1",
+      "status": 200,
+      "matches": true,
+      "sha256": "627bc8bff7fdc9434f0132c0695df753e8baf75f9a9bb0a6072c9cc9ca4bcc70"
+    },
+    {
+      "url": "live-teaching-corrections-v1.js?v=teaching-20261202-v1",
+      "status": 200,
+      "matches": true,
+      "sha256": "021ae556b5aa39974ed9ad38e43e1cc4e340da2ec132e26493d155146f866a2a"
+    },
+    {
+      "url": "live-word-trails-economy-v1.js?v=live-word-trails55-v1",
+      "status": 200,
+      "matches": true,
+      "sha256": "20956ce3e6b7f0cabe262eb7d33eba183eca86b7659270bfc305597253c2ee60"
+    },
+    {
+      "url": "return-challenge-eligibility-core-v1.js?v=live-return-stage4b-20261205-v1",
+      "status": 200,
+      "matches": true,
+      "sha256": "bb77a917db5fbe5279b9cfa6509aad1b6d5be1414312a45873b2bd40fa6837e1"
+    },
+    {
+      "url": "story-adventure-assistance.css?v=live-story-stage3-20261204-v1",
+      "status": 200,
+      "matches": true,
+      "sha256": "09078044bc8265c9d543ae26a1ee73e32fc08cfd01ee9d047abb5e9f742df140"
+    },
+    {
+      "url": "trivia-lives-live-v1.css?v=nov11-live-1",
+      "status": 200,
+      "matches": true,
+      "sha256": "e16540a18c159381fad54440ea738f75652a7f476db8ff5db353fbf0ba4f062b"
+    },
+    {
+      "url": "trivia-lives-live-v1.js?v=live-return-stage4b-20261205-v1",
+      "status": 200,
+      "matches": true,
+      "sha256": "62414bb069b2c3d9392e387f97984ecf717f9d48cd4e2ad67b7d43d5bbcbe60e"
+    },
+    {
+      "url": "trivia-stone-press-live-v1.css?v=nov11-live-1",
+      "status": 200,
+      "matches": true,
+      "sha256": "ab188c5bcd597e5180dcbe09c7761d7622ab497ba24d07eb91b85fed63b42471"
+    },
+    {
+      "url": "trivia-stone-press-live-v1.js?v=nov11-live-1",
+      "status": 200,
+      "matches": true,
+      "sha256": "c48dfd1eb045bd27edf3da8374a82e2a460ef0711924e1196a2bb1ae7354d34d"
+    },
+    {
+      "url": "trivia-stone-uniform-live-v1.css?v=nov11-live-1",
+      "status": 200,
+      "matches": true,
+      "sha256": "4e4d1fc8005c387b44b4bf529e3e86c665f088b25a728e6fa5f95e0861d1d38e"
+    },
+    {
+      "url": "trivia-together-premium.css?v=play-together-live-mask-fix-v2",
+      "status": 200,
+      "matches": true,
+      "sha256": "82b63661abab9a5aedf993d65bccf1269c062a62b255dd1a2f79091e28a1121f"
+    },
+    {
+      "url": "trivia-together-premium.js?v=play-together-live-20261102",
+      "status": 200,
+      "matches": true,
+      "sha256": "1cdc3e362c0ebfd45e49b55ddc8a8728c2d583dc7daaa60e09f19e66fa478d5e"
+    },
+    {
+      "url": "word-builder-ancient-scroll.js?v=live-1",
+      "status": 200,
+      "matches": true,
+      "sha256": "6cea34c1431bafc3086412d4a1d372cdc714d8f4bd4aa81f7f42fa080bbe47ec"
+    },
+    {
+      "url": "word-builder-flat-hero-v2.css?v=approved-20261103",
+      "status": 200,
+      "matches": true,
+      "sha256": "a1083fe965b582742596c3c30809edcfbd7d7d677452a51df4088cc976fdf522"
+    },
+    {
+      "url": "word-builder-players-visual.js?v=live-20261103",
+      "status": 200,
+      "matches": true,
+      "sha256": "bbcacf267ed29e6679a97590085684b3b1b3409561403a980e33a95e3c6bff02"
+    },
+    {
+      "url": "word-builder-score-layout-live-v1.css?v=nov11-live-1",
+      "status": 200,
+      "matches": true,
+      "sha256": "2737eea4f61f1ad0fb67e86e5c59d571ee3585dd7a8f4c27d4f36afebfa6bf4c"
+    }
+  ]
+}

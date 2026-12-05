@@ -1,0 +1,58 @@
+Open chromium 320
+Social case chromium 320 2 beyond
+Social case chromium 320 2 paradise
+Social case chromium 320 2 predict
+Social case chromium 320 2 faith
+Social case chromium 320 2 common
+Social case chromium 320 2 build
+Social case chromium 320 6 beyond
+Social case chromium 320 6 paradise
+Social case chromium 320 6 predict
+Social case chromium 320 6 faith
+Social case chromium 320 6 common
+Social case chromium 320 6 build
+PASS friendships chromium 320 six activities, 2/6 players, private restore, rotation, fair turns, skips, scoring, Classic and wallet isolation
+Open chromium 430
+Social case chromium 430 2 beyond
+Social case chromium 430 2 paradise
+Social case chromium 430 2 predict
+Social case chromium 430 2 faith
+Social case chromium 430 2 common
+Social case chromium 430 2 build
+Social case chromium 430 6 beyond
+Social case chromium 430 6 paradise
+Social case chromium 430 6 predict
+Social case chromium 430 6 faith
+Social case chromium 430 6 common
+Social case chromium 430 6 build
+PASS friendships chromium 430 six activities, 2/6 players, private restore, rotation, fair turns, skips, scoring, Classic and wallet isolation
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+Open webkit 320
+Social case webkit 320 2 beyond
+Social case webkit 320 2 paradise
+Social case webkit 320 2 predict
+Social case webkit 320 2 faith
+Social case webkit 320 2 common
+Social case webkit 320 2 build
+Social case webkit 320 6 beyond
+Social case webkit 320 6 paradise
+Social case webkit 320 6 predict
+Social case webkit 320 6 faith
+Social case webkit 320 6 common
+Social case webkit 320 6 build
+PASS friendships webkit 320 six activities, 2/6 players, private restore, rotation, fair turns, skips, scoring, Classic and wallet isolation
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+Open webkit 430
+Social case webkit 430 2 beyond
+Social case webkit 430 2 paradise
+Social case webkit 430 2 predict
+Social case webkit 430 2 faith
+Social case webkit 430 2 common
+Social case webkit 430 2 build
+Social case webkit 430 6 beyond
+Social case webkit 430 6 paradise
+Social case webkit 430 6 predict
+Social case webkit 430 6 faith
+Social case webkit 430 6 common
+Social case webkit 430 6 build
+PASS friendships webkit 430 six activities, 2/6 players, private restore, rotation, fair turns, skips, scoring, Classic and wallet isolation

@@ -1,0 +1,17 @@
+# Independent hosted iframe readiness assessment
+
+Reviewed source and supplied logs on2026-12-05 without browser execution or application changes. Confirmed merge a4c847574a5911473b6be81f47022e0ac409e320 has identical tree d9c73a655f84344cb55fb43a0cccb93335c8b4aa to approved aaa9a5cd0c2aa3b2db8d501f8c65e92c0df12652.
+
+Finding: the hosted presentation test's early balance assertion is a test-readiness race; current evidence does not establish a new material wallet/application regression. The original failure remains a failure and must not be counted as a passed run.
+
+The test waited only for #coin-label, an element in static HTML. That can exist before deferred game scripts execute. Static #points is60 in both exact LIVE baseline and deployed candidate. Existing unchanged engine ui() calls syncShared() then renders the shared balance. Supplied hosted probe records interactive/60 while parent wallet1575, then complete/1575 equal parent1575 after native iframe load. The baseline probe records complete/1575 both before and after waiting; this corroborates final baseline balance but does not independently reproduce the pre-load race on baseline. Baseline's identical static60 and financial engine source establish the underlying startup order predates Stage5. Parent reports original suite expected1585; isolated probe's1575 comes from its different synthetic flow, so the probe verifies initialization ordering, not the original suite's expected final balance.
+
+The wrapper /tmp/stage5-hosted-presentation-ready.cjs changes exactly one uniquely anchored source location to await f.waitForLoadState('load') immediately before existing HUD assertions. It neither changes application code nor expected balances, removes assertions, retries failures or waits for an expected value. This matches scripts/qa_live_shared_wallet_browser.cjs launch(), which already awaits iframe load. Accept the wrapper as a valid readiness correction for the hosted rerun. Full existing exact HUD/wallet assertions must still pass afterward; no resulting rerun pass is claimed in this assessment.
+
+A transient pre-initialization static60 can be observed under slower hosted loading, but that placeholder and engine initialization existed in baseline. No financial code or wallet data change was identified. This assessment does not erase original failure or accepted deferrals (physical Safari/audio, known Trivia overlap, intermittent Word Trails touch observation, historical marker limitations, and excluded Did You Know work). No further code changes, merge or deployment action performed or authorized by this assessment.
+
+## Controlled baseline reproduction
+
+Reviewed /tmp/stage5-baseline-balance-latency.log and /tmp/stage5-balance-readiness-latency.cjs. Exact LIVE baseline ef13281d at8176 reproduces interactive/60 then complete/1575, with parent wallet1575 throughout. The only network intervention delays the original word-trails-next-v1.js request1500ms before route.continue(); no response bytes are replaced. This resolves the earlier lack of direct baseline pre-load reproduction and strengthens classification as an existing startup placeholder exposed by insufficient test readiness, rather than a new Stage5 wallet regression.
+
+Parent reports corrected hosted Chromium320/430 primary runs passed; WebKit remains running at this update. This report does not count the original failed run as a pass or claim pending results. No application changes.

@@ -1,0 +1,548 @@
+[
+  {
+    "path": ".github/workflows/qa-live-economy-stage4.yml",
+    "kind": "QA/tooling",
+    "first_add_commit": "8db0b328ca9d63ffd557e1d645cdbc98c2da24a0",
+    "live_blob": "71b55d12a5797a42d40858e49d01dff36a21dfed",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": ".github/workflows/qa-live-reading-backup.yml",
+    "kind": "QA/tooling",
+    "first_add_commit": "9066f70f0206a06ba3d10fa095c927c0784b2569",
+    "live_blob": "86b6678f6234b65cf9f8d40de11ba17465892911",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": ".github/workflows/qa-live-reconciliation-candidates.yml",
+    "kind": "QA/tooling",
+    "first_add_commit": "6569924bd0dd59119847ddc45818746d8ed245b7",
+    "live_blob": "b05ab2997f2c7780b32d88d1ec134fb6ba1331fe",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": ".github/workflows/qa-live-stage5.yml",
+    "kind": "QA/tooling",
+    "first_add_commit": "b813d004b0872ee2a3e321aeca7af65c0b2a0592",
+    "live_blob": "2540e76a828796ed704bde52035abe26ce3033bb",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": ".github/workflows/qa-live-story-stage3.yml",
+    "kind": "QA/tooling",
+    "first_add_commit": "17c22f55c1058bf704e50c342ed6c28223f44bda",
+    "live_blob": "3b3e451de7aba3ed3b1e54f8deaddc19a9a38cdf",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": ".github/workflows/qa-return-eligibility-preparation.yml",
+    "kind": "QA/tooling",
+    "first_add_commit": "8faf52368152f6babeed6ca9808c3e8b250cb40f",
+    "live_blob": "026db7a0596425360345924916326318e1f08019",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/LIVE_READING_BACKUP_CANDIDATE.md",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "9066f70f0206a06ba3d10fa095c927c0784b2569",
+    "live_blob": "94617822cca39a38d313d30bd469f88b653dc53f",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/LIVE_RECONCILIATION_SCOPE.json",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "6569924bd0dd59119847ddc45818746d8ed245b7",
+    "live_blob": "dbcf911cf82a4f572aed9aee503fa1091f17e23f",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/LIVE_RECOVERY_RESUME_CANDIDATE.md",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "97672c7777f02b2a3f0b31ff530168a1e191ae98",
+    "live_blob": "fac72019c9d4387f960fc26d8e4005e5e16666c4",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/LIVE_STORY_STAGE3_PROGRESS.md",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "b6c9220c28cda6103e9724d7186a9d8b8077bb4a",
+    "live_blob": "31b333a5279bc63a419935c7ba118dbab66a45a5",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/LIVE_TEACHING_CANDIDATE.md",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "6569924bd0dd59119847ddc45818746d8ed245b7",
+    "live_blob": "ee10ae38ad4e288761c9cde4ddfcb2e64b8ea9d4",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/return-challenge/ELIGIBILITY_AND_REVIEW.md",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "8faf52368152f6babeed6ca9808c3e8b250cb40f",
+    "live_blob": "a962cfa6b3aefe4a919c2f85df24ee7ba4e9c7da",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/return-challenge/QA_CHANGES.md",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "64731a07453d5f2768e39f382edd73eba002254b",
+    "live_blob": "f28a7add8f9f24795bebae58fd72fbeb466f2d41",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/return-challenge/build-manifest.json",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "64731a07453d5f2768e39f382edd73eba002254b",
+    "live_blob": "6276ca7f7e52b7b130357554f3ee76a019256130",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage3/build-manifest.json",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "17c22f55c1058bf704e50c342ed6c28223f44bda",
+    "live_blob": "98bbf2296c66043df0ce099a28ffd98e2c21f145",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage3/editorial/FINAL_VERDICT.md",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "b6c9220c28cda6103e9724d7186a9d8b8077bb4a",
+    "live_blob": "8362f9250e3ea055d54763ccad3824c00577cb9b",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage3/editorial/RUNTIME_PARITY_VERDICT.md",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "17c22f55c1058bf704e50c342ed6c28223f44bda",
+    "live_blob": "d89a9333860ef6df3c48c2f4e421395e071f355b",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage3/editorial/approved-content.json",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "b6c9220c28cda6103e9724d7186a9d8b8077bb4a",
+    "live_blob": "65dc11a6a514d23b85257d8b6b840c1839292584",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage3/editorial/corrections-rereview.json",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "b6c9220c28cda6103e9724d7186a9d8b8077bb4a",
+    "live_blob": "cdd2183f21dfad88b09e0ae47021b8487aab178a",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage3/editorial/independent-review.json",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "b6c9220c28cda6103e9724d7186a9d8b8077bb4a",
+    "live_blob": "d5e72a0055e3f9022367db0c3c8fa7d1fa8b32b0",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage3/editorial/runtime-parity-review.json",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "17c22f55c1058bf704e50c342ed6c28223f44bda",
+    "live_blob": "2724734cd2bc2a491a52f41940c11466930c5ff1",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage3/editorial/source-retrieval.json",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "b6c9220c28cda6103e9724d7186a9d8b8077bb4a",
+    "live_blob": "13e760178605098f87b33c6e6238adc16f88823a",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage3/verification/chromium-help-faults-touch-runtime-37c3b8e.json",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "5b31c93dd041cbecec7233001da9986f134388dc",
+    "live_blob": "fdf0fc5a376faa8c85fc4a8a02ebb817bfd04bf5",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage3/verification/chromium-playthrough-runtime-before-touch-fix.json",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "5b31c93dd041cbecec7233001da9986f134388dc",
+    "live_blob": "90058ab88109541558348cfdad3db41ff4c2c487",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage3/verification/runtime-boundary.json",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "5b31c93dd041cbecec7233001da9986f134388dc",
+    "live_blob": "fdd18522f67903179ced1418dd619ca915fc23f1",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage3/verification/webkit-help-faults-touch-runtime-37c3b8e.json",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "5b31c93dd041cbecec7233001da9986f134388dc",
+    "live_blob": "804b2d7e4c195c9c3b04a37de276a4a2918369aa",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage3/verification/webkit-playthrough-runtime-37c3b8e.json",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "5b31c93dd041cbecec7233001da9986f134388dc",
+    "live_blob": "90058ab88109541558348cfdad3db41ff4c2c487",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage4/PORT_PROVENANCE.json",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "8db0b328ca9d63ffd557e1d645cdbc98c2da24a0",
+    "live_blob": "59c814abd26651df60e281dfb2f595e15d8fed37",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage4/PROGRESS.md",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "8e16db45644bba53c664b868a898bdb64bc1ad2e",
+    "live_blob": "abc9f3c0bbd53bbbe809db8f3c0608fcee45d05f",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage4/QA_CHANGES.md",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "4b8266a8f9d09b278ded92419068d7f323a59374",
+    "live_blob": "fd0366ca3b4e9ae45c409038c34d6a1baf9929bc",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage4/REVIEW_DECISIONS.md",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "8db0b328ca9d63ffd557e1d645cdbc98c2da24a0",
+    "live_blob": "7f6bab1fae89211a0191a8a279e6aef146179b75",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage4/build-manifest.json",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "8db0b328ca9d63ffd557e1d645cdbc98c2da24a0",
+    "live_blob": "ddb637d79972d5d7c4b6069b68eec2729378be5a",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage5/PLAN_AND_VERIFICATION.md",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "b813d004b0872ee2a3e321aeca7af65c0b2a0592",
+    "live_blob": "503e9ceeb6277f1b73e019d3831ba87d312a4987",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage5/build-manifest.json",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "b813d004b0872ee2a3e321aeca7af65c0b2a0592",
+    "live_blob": "af722686ea4e5d8d546107933c2a40bb9bdb9a6c",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage5/visual/baseline-chromium-320.png",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "b813d004b0872ee2a3e321aeca7af65c0b2a0592",
+    "live_blob": "492d2d1a848f8ff90c821e995a490618a14beb3d",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage5/visual/baseline-chromium-430.png",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "b813d004b0872ee2a3e321aeca7af65c0b2a0592",
+    "live_blob": "33aab9b502c4ae8aac32abb66909c145d4077160",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage5/visual/baseline-webkit-320.png",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "b813d004b0872ee2a3e321aeca7af65c0b2a0592",
+    "live_blob": "59a90644e76dd4e5316bb7259109beb35ab0c383",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage5/visual/baseline-webkit-430.png",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "b813d004b0872ee2a3e321aeca7af65c0b2a0592",
+    "live_blob": "72613312aad51adf22632e80aa0f9bb0bdbde2a7",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage5/visual/candidate-chromium-320.png",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "b813d004b0872ee2a3e321aeca7af65c0b2a0592",
+    "live_blob": "390284587899b20e0c4554f15648018c6943fcc7",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage5/visual/candidate-chromium-430.png",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "b813d004b0872ee2a3e321aeca7af65c0b2a0592",
+    "live_blob": "33aab9b502c4ae8aac32abb66909c145d4077160",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage5/visual/candidate-webkit-320.png",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "b813d004b0872ee2a3e321aeca7af65c0b2a0592",
+    "live_blob": "9e50aae2271f0cf03ebd02f75173ace2eb903028",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage5/visual/candidate-webkit-430.png",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "b813d004b0872ee2a3e321aeca7af65c0b2a0592",
+    "live_blob": "d588e9b1902ff06f4dd2763e3afbc53ca928dba7",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "docs/stage5/visual/paired-results.json",
+    "kind": "documentation/review evidence",
+    "first_add_commit": "b813d004b0872ee2a3e321aeca7af65c0b2a0592",
+    "live_blob": "03c3aa3489912712ac2cf5ef426de316b8096a6e",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "live-economy-extension-contract-v1.js",
+    "kind": "PR35 PowerUp contract and PR36 Return extensions",
+    "first_add_commit": "8e16db45644bba53c664b868a898bdb64bc1ad2e",
+    "live_blob": "02ee087f288647f4494ae81f5b5c2c0db4185547",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "live-power-up-shop-v1.css",
+    "kind": "PR35 PowerUp UI",
+    "first_add_commit": "8db0b328ca9d63ffd557e1d645cdbc98c2da24a0",
+    "live_blob": "bf4602cb790d8e5b13a11139df3ec870c35320b5",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "live-power-up-shop-v1.js",
+    "kind": "PR35 PowerUp UI/transactions",
+    "first_add_commit": "8db0b328ca9d63ffd557e1d645cdbc98c2da24a0",
+    "live_blob": "2dcdbf59bfa4dc20d1769db19e751d5f49c1cba0",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "live-reading-restore-guard-v1.js",
+    "kind": "PR32 reading backup integrity",
+    "first_add_commit": "9066f70f0206a06ba3d10fa095c927c0784b2569",
+    "live_blob": "d4c55b2ee714c315116aab9a8666c86eca9e4223",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "live-return-challenge-v1.css",
+    "kind": "PR36 Return UI",
+    "first_add_commit": "64731a07453d5f2768e39f382edd73eba002254b",
+    "live_blob": "6df555c3c35b9fd44ecf0c6582b47145bffd42bc",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "live-return-challenge-v1.js",
+    "kind": "PR36 Return native adapter",
+    "first_add_commit": "64731a07453d5f2768e39f382edd73eba002254b",
+    "live_blob": "db184c0db70785a001ca7ef2c8f46f732399d22e",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "live-stage5-presentation-v1.js",
+    "kind": "PR37 native wheel view fitting",
+    "first_add_commit": "b813d004b0872ee2a3e321aeca7af65c0b2a0592",
+    "live_blob": "8d2ec4f04002ecad027e863f7e9aa26eba121824",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "live-teaching-corrections-v1.js",
+    "kind": "PR31 teaching",
+    "first_add_commit": "6569924bd0dd59119847ddc45818746d8ed245b7",
+    "live_blob": "614fc0e1f64281691a6b1149e13fd252827e6d8a",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "return-challenge-eligibility-core-v1.js",
+    "kind": "PR36 Return/Mastery economic contract",
+    "first_add_commit": "8faf52368152f6babeed6ca9808c3e8b250cb40f",
+    "live_blob": "7d7c390a0709cf72294ca1faab856935089c894f",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/build_live_return.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "64731a07453d5f2768e39f382edd73eba002254b",
+    "live_blob": "0737fcb63dea2b357776dac90fc87ab2872324b9",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/build_live_stage4.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "8db0b328ca9d63ffd557e1d645cdbc98c2da24a0",
+    "live_blob": "2bbf80175a50f129666a18dcaf23091405f76334",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/build_live_stage5.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "b813d004b0872ee2a3e321aeca7af65c0b2a0592",
+    "live_blob": "12d9606dff7d71b29ddce1d387bdfd298233d5bb",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/build_story_stage3.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "17c22f55c1058bf704e50c342ed6c28223f44bda",
+    "live_blob": "2d36570083a268401b57aa00e671e317e787e38b",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/qa_live_reading_backup_browser.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "9066f70f0206a06ba3d10fa095c927c0784b2569",
+    "live_blob": "69ebf961804172caa70719ba232aaba6ff7fd58c",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/qa_live_reading_backup_model.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "9066f70f0206a06ba3d10fa095c927c0784b2569",
+    "live_blob": "937fdd808147026cc0ae9fe687f592fa99ef266b",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/qa_live_reading_backup_scope.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "9066f70f0206a06ba3d10fa095c927c0784b2569",
+    "live_blob": "54d27574ba8be1370dbdf8f9123e546c4facd10b",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/qa_live_reconciliation_scope.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "6569924bd0dd59119847ddc45818746d8ed245b7",
+    "live_blob": "9be5b1e58ad4031cdf2cb45f80d5ead521b6f8d6",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/qa_live_recovery_browser.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "97672c7777f02b2a3f0b31ff530168a1e191ae98",
+    "live_blob": "9a10f921e6976b37201568a13d11f75cee88890d",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/qa_live_return_scope.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "64731a07453d5f2768e39f382edd73eba002254b",
+    "live_blob": "fa8a8998a6c1a296a6d746c266a6d75418f28fb9",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/qa_live_stage4_backup_model.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "8db0b328ca9d63ffd557e1d645cdbc98c2da24a0",
+    "live_blob": "08b15182c05ccf44fcb19cf59d5b11f0a35bd5b9",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/qa_live_stage4_economy_model.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "8e16db45644bba53c664b868a898bdb64bc1ad2e",
+    "live_blob": "e1bec72741ec42727c419c02eb5ad308fbc171e9",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/qa_live_stage4_powerups_browser.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "8db0b328ca9d63ffd557e1d645cdbc98c2da24a0",
+    "live_blob": "974b7d5de403123e4ecb6343d40a118e54bc7bc5",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/qa_live_stage4_scope.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "8db0b328ca9d63ffd557e1d645cdbc98c2da24a0",
+    "live_blob": "08c80433ab6db82b70c65981c900e407b52c3d86",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/qa_live_stage5_browser.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "b813d004b0872ee2a3e321aeca7af65c0b2a0592",
+    "live_blob": "7676104946a9fa7a0a8713208a69f9ee31b1fa00",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/qa_live_stage5_scope.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "b813d004b0872ee2a3e321aeca7af65c0b2a0592",
+    "live_blob": "39c48b598bdf0141632165af619e4770e38b3d0d",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/qa_live_teaching_browser.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "6569924bd0dd59119847ddc45818746d8ed245b7",
+    "live_blob": "7059706514e02a5e62c9be95d6e9c98103d278ed",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/qa_return_backup_model.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "64731a07453d5f2768e39f382edd73eba002254b",
+    "live_blob": "d5fe480bb3214d0b324ae914c1627f95ad3086f8",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/qa_return_eligibility_model.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "8faf52368152f6babeed6ca9808c3e8b250cb40f",
+    "live_blob": "fa4dd5ac40c7062f4f7d276e4e0202026fb09905",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/qa_return_mastery_model.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "64731a07453d5f2768e39f382edd73eba002254b",
+    "live_blob": "c5a652eb0dca0dace154662b4e13284f7d7f43f6",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/qa_return_native_browser.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "64731a07453d5f2768e39f382edd73eba002254b",
+    "live_blob": "8ae2ed3682382eb18e82b98da6023d70da1c3b5e",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/qa_return_preparation_scope.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "8faf52368152f6babeed6ca9808c3e8b250cb40f",
+    "live_blob": "09886fa17128af760369924be495401af0bc5076",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/qa_story_stage3_browser.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "17c22f55c1058bf704e50c342ed6c28223f44bda",
+    "live_blob": "5bb5618b6a8ab26cdfc90a47f46c6f30af78f33a",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/qa_story_stage3_faults.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "17c22f55c1058bf704e50c342ed6c28223f44bda",
+    "live_blob": "84656f03afa94f4d8c50133bcfef0696bf3537b6",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/qa_story_stage3_scope.cjs",
+    "kind": "QA/tooling",
+    "first_add_commit": "17c22f55c1058bf704e50c342ed6c28223f44bda",
+    "live_blob": "b32fc461dc5520e8951d348e0d04dfc316c1c4b5",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  },
+  {
+    "path": "scripts/stage3/engine-recipes.json",
+    "kind": "QA/tooling",
+    "first_add_commit": "17c22f55c1058bf704e50c342ed6c28223f44bda",
+    "live_blob": "4880cc3752788d51c6fa777bab85f459dc2ccc4c",
+    "promote_to_test_note": "Not a missing TEST feature; new reviewed production support added during controlled reconciliation."
+  }
+]

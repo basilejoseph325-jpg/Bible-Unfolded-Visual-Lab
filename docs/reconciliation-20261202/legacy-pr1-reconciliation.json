@@ -1,0 +1,54 @@
+{
+  "test": {
+    "addedLines": 48,
+    "missingAddedLines": [
+      "</style><style id=\"bu-trivia-native-landing-approved-v2\">",
+      "#bu34-trivia .bu-native-trivia{--bu-native-hero:url('data:image/webp;base64,UklGRmaXAwBXRUJQVlA4IFqXAwDQQgydASqEA0YFPnUuk0YkoqqpLZbdQVAOiWwtpeDE5CKituSeccEft94b58fGOQSN9Icu6eg3jf2J/P/yP7tfmj8qnIPZt8M+8f5z/u/5P91vt//l//T/ddv3vH/J/bf0+fY/6j/z/6b8tfmT/x",
+      "#bu34-trivia:has(.bu-native-trivia) .bu34-top{display:none!important}",
+      "#bu34-trivia #bu34-body:has(.bu-native-trivia){padding:0!important;max-width:none!important;width:100%!important}",
+      "#bu34-trivia .bu-native-exit{display:inline-block;background:#143a48;color:#ffebae;border:1px solid #e8c17f;border-radius:12px;padding:12px 20px;margin:12px;cursor:pointer}",
+      "#bu34-trivia .bu-native-trivia:before{content:\"\";position:absolute;inset:0;background-image:linear-gradient(180deg,rgba(1,16,27,.18) 3%,rgba(1,22,30,.39) 46%,rgba(1,22,28,.78) 100%),var(--bu-native-hero);background-repeat:no-repeat;background-size:co",
+      ".labTop{position:relative;min-height:250px;padding:9px 0 0;background-image:linear-gradient(180deg,rgba(2,14,23,.25),rgba(3,17,27,.05) 50%,rgba(4,19,27,.18)),var(--bu-native-hero);background-size:cover;background-position:center 68%;box-shadow:0 12px",
+      "<meta name=\"bu-native-trivia\" content=\"visual-lab-1\">",
+      "body.innerHTML=\"<main class=\\\"bu-native-trivia\\\" aria-label=\\\"Bible Trivia landing\\\">\\n <div class=\\\"labContent\\\">\\n  <section class=\\\"labTop\\\" aria-label=\\\"Bible Trivia\\\">\\n   <header class=\\\"labHeader\\\">\\n    <button type=\\\"button\\\" class=\\\"labCirc",
+      "const wallet=(typeof economy!=='undefined'&&economy)?economy:{points:0,coins:0};",
+      "document.getElementById('labPoints').textContent=Number(wallet.points||0).toLocaleString()+' Points';",
+      "document.getElementById('labTokens').textContent=Number(wallet.coins||0).toLocaleString()+' Tokens';",
+      "document.getElementById('labMenu').onclick=()=>document.getElementById('bu34-menu').click();",
+      "document.getElementById('labReward').onclick=()=>document.getElementById('home-rewards').click();",
+      "body.querySelector('[data-target=\"Play Mixed Trivia\"]').onclick=()=>bu386OpenSetup();",
+      "body.querySelector('[data-target=\"Choose a Topic\"]').onclick=()=>{bu386Trivia.page='browse';bu386TriviaRender()};",
+      "body.querySelector('[data-target=\"Bible Master\"]').onclick=()=>bu34Start('master');",
+      "body.querySelector('#bu3834-entry').onclick=()=>{if(typeof bu3834Start==='function')bu3834Start();else if(typeof bu3835TrackMenu==='function')bu3835TrackMenu();};",
+      "body.querySelector('[data-target=\"Play Trivia Together\"]').onclick=()=>{bu35Setup.quick='trivia';bu35Open('setup')};",
+      "document.getElementById('bu-native-exit').onclick=()=>document.getElementById('bu34-back').click();"
+    ],
+    "approvedV2StylePresent": false
+  },
+  "live": {
+    "addedLines": 48,
+    "missingAddedLines": [
+      "</style><style id=\"bu-trivia-native-landing-approved-v2\">",
+      "#bu34-trivia .bu-native-trivia{--bu-native-hero:url('data:image/webp;base64,UklGRmaXAwBXRUJQVlA4IFqXAwDQQgydASqEA0YFPnUuk0YkoqqpLZbdQVAOiWwtpeDE5CKituSeccEft94b58fGOQSN9Icu6eg3jf2J/P/yP7tfmj8qnIPZt8M+8f5z/u/5P91vt//l//T/ddv3vH/J/bf0+fY/6j/z/6b8tfmT/x",
+      "#bu34-trivia:has(.bu-native-trivia) .bu34-top{display:none!important}",
+      "#bu34-trivia #bu34-body:has(.bu-native-trivia){padding:0!important;max-width:none!important;width:100%!important}",
+      "#bu34-trivia .bu-native-exit{display:inline-block;background:#143a48;color:#ffebae;border:1px solid #e8c17f;border-radius:12px;padding:12px 20px;margin:12px;cursor:pointer}",
+      "#bu34-trivia .bu-native-trivia:before{content:\"\";position:absolute;inset:0;background-image:linear-gradient(180deg,rgba(1,16,27,.18) 3%,rgba(1,22,30,.39) 46%,rgba(1,22,28,.78) 100%),var(--bu-native-hero);background-repeat:no-repeat;background-size:co",
+      ".labTop{position:relative;min-height:250px;padding:9px 0 0;background-image:linear-gradient(180deg,rgba(2,14,23,.25),rgba(3,17,27,.05) 50%,rgba(4,19,27,.18)),var(--bu-native-hero);background-size:cover;background-position:center 68%;box-shadow:0 12px",
+      "<meta name=\"bu-native-trivia\" content=\"visual-lab-1\">",
+      "body.innerHTML=\"<main class=\\\"bu-native-trivia\\\" aria-label=\\\"Bible Trivia landing\\\">\\n <div class=\\\"labContent\\\">\\n  <section class=\\\"labTop\\\" aria-label=\\\"Bible Trivia\\\">\\n   <header class=\\\"labHeader\\\">\\n    <button type=\\\"button\\\" class=\\\"labCirc",
+      "const wallet=(typeof economy!=='undefined'&&economy)?economy:{points:0,coins:0};",
+      "document.getElementById('labPoints').textContent=Number(wallet.points||0).toLocaleString()+' Points';",
+      "document.getElementById('labTokens').textContent=Number(wallet.coins||0).toLocaleString()+' Tokens';",
+      "document.getElementById('labMenu').onclick=()=>document.getElementById('bu34-menu').click();",
+      "document.getElementById('labReward').onclick=()=>document.getElementById('home-rewards').click();",
+      "body.querySelector('[data-target=\"Play Mixed Trivia\"]').onclick=()=>bu386OpenSetup();",
+      "body.querySelector('[data-target=\"Choose a Topic\"]').onclick=()=>{bu386Trivia.page='browse';bu386TriviaRender()};",
+      "body.querySelector('[data-target=\"Bible Master\"]').onclick=()=>bu34Start('master');",
+      "body.querySelector('#bu3834-entry').onclick=()=>{if(typeof bu3834Start==='function')bu3834Start();else if(typeof bu3835TrackMenu==='function')bu3835TrackMenu();};",
+      "body.querySelector('[data-target=\"Play Trivia Together\"]').onclick=()=>{bu35Setup.quick='trivia';bu35Open('setup')};",
+      "document.getElementById('bu-native-exit').onclick=()=>document.getElementById('bu34-back').click();"
+    ],
+    "approvedV2StylePresent": false
+  }
+}

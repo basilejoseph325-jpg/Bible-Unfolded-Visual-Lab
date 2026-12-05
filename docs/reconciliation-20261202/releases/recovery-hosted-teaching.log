@@ -1,0 +1,5 @@
+PASS_TEACHING chromium 320 paid hints 15/25, refresh/resume, source wording, correct/wrong/replayed answers
+PASS_TEACHING chromium 430 paid hints 15/25, refresh/resume, source wording, correct/wrong/replayed answers
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+PASS_TEACHING webkit 320 paid hints 15/25, refresh/resume, source wording, correct/wrong/replayed answers
+PASS_TEACHING webkit 430 paid hints 15/25, refresh/resume, source wording, correct/wrong/replayed answers
