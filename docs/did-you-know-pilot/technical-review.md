@@ -1,0 +1,29 @@
+# Independent technical review — five-note TEST pilot
+
+Reviewer: independent technical reviewer agent `/root/dyk_independent_technical`, separate from implementation. Date: 2026-12-05. Status: source/scope review passes; browser acceptance and exact-commit review pending. No merge, deployment, LIVE or data action authorized by this report.
+
+## Independently checked
+
+Read the optional module, loader generator, scope gate, browser assertions, existing discovery-scroll enhancer, actual native modal/render code captured in `/tmp/dyk-test-core.js`, runtime context and independent editorial report. Ran `node scripts/did-you-know/scope.cjs`: PASS, including all 1,019 baseline files outside index byte-identical against 62407b9be1be2fdd501e0a6f0aa80d080472ae96 and index equal to baseline plus exactly one optional deferred loader. This gate rebuilds its expected index in memory; it does not regenerate packed sources.
+
+The module adds only five approved-ID text blocks to an existing native dialog. It reads native current discovery, solved/revealed state and answer metadata; it does not invoke solve, award, save, wallet, audio or analytics functions or intercept native events. Text uses DOM textContent, with fixed HTTPS official-source anchors and noopener/noreferrer. There is no automatic source fetch. No new modal, storage key or persistence schema exists.
+
+Eligibility is conservatively bounded by connected native layer, visible story screen, Genesis episode 10, allowlisted current ID, solved state, rendered content discovery ID, native final-answer title and exact original explanation including native revealed solution prefix. Incorrect unsolved answers, hints, story/scripture reading and other chapter dialogs cannot qualify under the reviewed implementation. Duplicate blocks are rejected. Observer watches added elements only; native synchronous construction of each complete layer satisfies this dependency. If native titles, IDs or original explanation formatting change, omission is the expected safe result, requiring integration revalidation.
+
+Native Read explanation uses precisely the same final-answer text and title as the completion dialog, but its existing button is Got it and its existing visual style is not the parchment scroll. Annotating that native reread respects final-answer-only reading scope: no new reading surface or original title/body text/style/button handler is replaced. This interpretation is explicit; approval is not a claim that every note appears on parchment. Source links add focus targets. Native trap enumerates buttons, but standard anchor order between Close and Done preserves forward/reverse traversal and boundary wrapping for these layouts. Real-browser verification remains necessary for overflow and focus behavior.
+
+## Assertions and outstanding validation
+
+Browser assertions meaningfully compare original body text, full localStorage byte strings around reading/reopen, native state around reading, candidate/baseline native transcripts, controls hit-testing, source activation/opener isolation, keyboard traversal, Escape/focus restoration, progression and missing-module native continuation. Waiting for native boost earned-set reconciliation and celebration closure before taking a settled snapshot is appropriate if baseline diagnosis proves those writes native; it avoids attributing native asynchronous reward reconciliation to reading without removing equality assertions.
+
+At review time `/tmp/dyk-browser-ready.log` recorded a baseline Chromium 320 failure at the first correct case (current ID advanced to g10-d02 while the test expected the solved current scene). This is not candidate defect evidence, but the requested matrix has not passed. No browser slot was used by this reviewer.
+
+Correction after inspecting underlying native open: `bu3857Open(id, fromStart=false)` uses true to restart position/solved/work; `wasComplete` derives independently from saved completion. True is not intrinsically a no-reward replay flag. Therefore the first fresh matrix pass can exercise initial awards, with subsequent repeated rewards constrained by the native earned set. My earlier replay-only concern was not substantiated. Browser pass claims require completed Chromium/WebKit 320/430 logs and results, including note/no-note, correct/revealed-wrong, reread, controls, keyboard, scroll and missing-module coverage. No physical-device or assistive-technology claim is made.
+
+This report is provisional until the final draft is committed and its exact SHA is independently rereviewed with final browser evidence. No source changes were made by the reviewer.
+
+## Independent untouched first-play diagnostic
+
+Used a fresh synthetic Chromium 320×568 mobile/touch context for each of touch and keyboard, untouched TEST server 8181, actual `bu3857Open('genesis_ep10')` with no second argument, and native PROMISE letter inputs. Set only preceding chapter unlock and persisted it before opening. No response delays, retries, solve calls or forced scene steps were used. Before input: step 0, g10-d01, unsolved, no modal. Immediately after touch taps: step 0, g10-d01 solved, native Discovery complete/Next Discovery modal present; coins 70 and earned `story-genesis_ep10-g10-d01`. Keyboard focus plus Enter on each native letter button produced the same result in its own fresh context. Thus this independent reproduction did **not** reproduce the reported baseline touch auto-advance and does not establish a finishing-touch engine defect. Evidence: `/tmp/dyk-independent-repro.cjs` and `/tmp/dyk-independent-repro.log` (temporary diagnostic artifacts, not shipped source).
+
+Actual global `bu3857Open.toString()` is the Genesis14 unlock guard forwarding wrapper, not the underlying implementation. Underlying captured native source lines 478–496 confirms the fromStart semantics described above. Parent browser slot released after diagnostic.

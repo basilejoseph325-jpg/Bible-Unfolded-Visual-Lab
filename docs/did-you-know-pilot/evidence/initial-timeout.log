@@ -1,0 +1,6 @@
+locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('#bu3863-dialog-layer .bu3863-dialog-done') to be visible[22m
+
+    at result (/workspace/Bible-Unfolded-DidYouKnow/scripts/did-you-know/browser.cjs:11:86)
+    at /workspace/Bible-Unfolded-DidYouKnow/scripts/did-you-know/browser.cjs:25:9
