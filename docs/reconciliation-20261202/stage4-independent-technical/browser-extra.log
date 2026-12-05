@@ -1,0 +1,11 @@
+chromium 50/50 actual computed [
+  { opacity: '1', disabled: true, pointer: 'none' },
+  { opacity: '1', disabled: true, pointer: 'none' }
+]
+chromium contextual-only chapter Lens preserves native hint receipt
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+webkit 50/50 actual computed [
+  { opacity: '1', disabled: true, pointer: 'none' },
+  { opacity: '1', disabled: true, pointer: 'none' }
+]
+webkit contextual-only chapter Lens preserves native hint receipt

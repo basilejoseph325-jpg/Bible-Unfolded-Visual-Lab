@@ -1,6 +1,6 @@
 # Complete TEST-to-LIVE promotion inventory — December 2, 2026
 
-> Implementation checkpoint (December4): PRs31–34 are independently reviewed and deployed through LIVE6be93a02. Stage3 older Story content/engine is now released, including34 corrections newer than TEST that must be preserved in future ports. Stage4 economy preparation has begun from this verified LIVE baseline; Stage4/5 remain unpromoted. See [current progress](LIVE_STAGED_RECONCILIATION_PROGRESS.md).
+> Current implementation checkpoint: PRs31–35 are independently reviewed/deployed through **LIVE d7dd8b51**. Stage3 content/engine and Stage4 Power-Up Shop are released; preserve their newer production corrections against older TEST copies. Return Challenge remains unactivated draftPR36 with an unresolved Mastery policy and pending native integration. Stage5 remains unpromoted; DidYouKnow future-only. The dated investigation below remains historical evidence. See [current progress](LIVE_STAGED_RECONCILIATION_PROGRESS.md).
 
 **Historical investigation snapshot at LIVE86411fb (December2). No application code, player data, merge or deployment changed during that original investigation.** This supersedes the *outstanding inventory* in the earlier selective Family audit; the old audit remains historical evidence.
 
@@ -152,3 +152,7 @@ No eligible difference is silently declared deployed. There are two small ready 
 ## December4 Stage4 candidate update
 
 G08/G09 economy catch-up is split for review: native Power-Up Shop/complete consumable backups are prepared in Story-Trails draftPR35/7ab9ad5; Return Challenge remains pending an explicit replay-reward policy decision. [Current evidence and review boundaries](reconciliation-20261202/stage4-candidate/README.md). This is preparation only, not promotion or full TEST/LIVE alignment. Stage3/newer LIVE protections remain authoritative; no TEST core or wallet blanket copy occurred. Final CI evidence must accompany independent review before any separate Stage4 deployment authorization.
+
+## Current Stage4 disposition
+
+G09 is now LIVE via PR35/d7dd8b51 after independent corrected-head approval,25/25 CI, exact Pages publication,87 matched targets and hosted cumulative checks. G08 is only a separate unactivated preparation draftPR36/026b845, not a playable/released Return Challenge. Mastery's daily activity eligibility requires owner decision before implementation; question rewards remain strictly one-time. [Current release/verification](reconciliation-20261202/stage4-deployment/README.md), [Return boundaries](reconciliation-20261202/return-preparation/README.md). Other Stage5/environmental/unfinished groups and accepted QA deferrals remain in the inventory; no blanket TEST merge occurred.

@@ -1,6 +1,6 @@
 # Staged TEST-to-LIVE reconciliation — current release checkpoint
 
-Updated December 3, 2026. Verified LIVE is **cd8c83ded288afed121ef9d3e68dda745858bdf2**. TEST main remains62407b9be1be2fdd501e0a6f0aa80d080472ae96. The owner authorized controlled promotion of PRs31–33 after independent review and preservation gates; all three are now deployed. **Stages3–5 are not authorized for LIVE deployment.** No blanket TEST merge, actual owner data access/reset/import or unrelated feature work occurred.
+Current verified LIVE is **d7dd8b51e79c2b04dc1884b821ac0d84e417f00b**. PRs31–35 have completed their authorized independent-review, deployment and hosted-preservation gates (accepted/historical failures remain distinguished below). TEST main remains62407b9be1be2fdd501e0a6f0aa80d080472ae96. Stage3 and Stage4 Power-Ups are released. Return Challenge is only unactivated draftPR36 pending Mastery policy and full integration/review; it has no deployment authorization. Stage5/DidYouKnow remain outside implementation. No blanket TEST merge or actual owner-data operations occurred.
 
 The [complete original path/field inventory](TEST_TO_LIVE_RECONCILIATION_2026-12-02.md) and its1134-path/742-rename-aware comparison remain pinned historical evidence. This document records subsequent dispositions; do not rerun released work or assume the historical outstanding list is current.
 
@@ -11,12 +11,17 @@ The [complete original path/field inventory](TEST_TO_LIVE_RECONCILIATION_2026-12
 | [31 teaching](https://github.com/basilejoseph325-jpg/Story-Trails/pull/31) |6569924 → **567ef128456bf073df7ac4be0cfc939e1c3964a7** |17/17 PASS|APPROVE actual source/behavior; hosted verified. Rehoboth “Broad Places” explanation/third hint and food-provision teaching precision.|
 | [32 separate reading backups](https://github.com/basilejoseph325-jpg/Story-Trails/pull/32) |corrected4d91a486 → **da038deead189ee9e88642c1ea35b4ed484e8585**|20/20 PASS|Original1e4b6e3 REJECT; normal wallet transactions froze Books. Never deployed. Corrected entry-aware guard independently re-reviewed and APPROVED.|
 | [33 recovery/resume](https://github.com/basilejoseph325-jpg/Story-Trails/pull/33) |0aa67274 → **cd8c83ded288afed121ef9d3e68dda745858bdf2**|**27 PASS,1 FAILED**|APPROVE promotion;27/27 nondeferred gates passed. Failed WebKit rewards check remains failed due independently reproduced, explicitly accepted existing Trivia overlap. Not an all-green claim.|
+| [34 Story reconciliation](https://github.com/basilejoseph325-jpg/Story-Trails/pull/34) |e8d98273 → **6be93a02e6baf4e60ad10dfaf4378b68f562288b**|26/26 PASS|Independent editorial and technical APPROVE; all201/20 hosted gates passed. Cosmetic preexisting wheel crop retained forStage5.|
+| [35 native Power-Ups](https://github.com/basilejoseph325-jpg/Story-Trails/pull/35) |correcteda9f006a → **d7dd8b51e79c2b04dc1884b821ac0d84e417f00b**|25/25 PASS|Original7ab rejected50/50 visual defect; correction independently re-reviewed APPROVE. Owner-approved old-backup policy;87 published hashes and hosted preservation passed.|
 
 Before each merge, remote main/head and fresh checkpoint were verified. PR31 preceded33;32 reconciled onto actual567ef128 and33 onto actualda038dee. Merge trees match reviewed candidates; no admin/protection bypass. Recovery refs:
 
 - checkpoint/live-before-teaching-20261203 →86411fb76d1856b2c481847ebac1d1a08de051d7.
 - checkpoint/live-before-reading-backup-20261203 →567ef128456bf073df7ac4be0cfc939e1c3964a7.
 - checkpoint/live-before-recovery-resume-20261203 →da038deead189ee9e88642c1ea35b4ed484e8585.
+- checkpoint/live-before-stage3-promotion-20261204 →cd8c83ded288afed121ef9d3e68dda745858bdf2.
+- checkpoint/live-before-powerups-promotion-20261204 →6be93a02e6baf4e60ad10dfaf4378b68f562288b.
+- checkpoint/live-before-return-preparation-20261204 →d7dd8b51e79c2b04dc1884b821ac0d84e417f00b.
 - Earlier staged/reconciliation checkpoints remain. Rejected reading1e4b6e3 and original recoveryc3ddda6 are separately preserved in candidate checkpoints. These refs preserve code, not copies of player data.
 
 ## Implementation and verification
@@ -104,3 +109,13 @@ Stage4 preparation has begun on isolated `feature/live-economy-extensions-stage4
 Native Lens ownership is coordinated atomically with existing hint receipts, so the first two letters cannot be resold by paid hints. G10/G11 contextual-only hints remain unchanged. All5 packed Story core files remain byte-identical to deployedStage3; native wallet authority, entitlements, released55-level content, Noah/Family, art/audio/settings preserved. Scope identifies12 bounded index/backup edits and550 untouched baseline files.
 
 **Stage4 not complete:** Return Challenge remains separately blocked on its replay-payout policy versus the reward-once requirement. Recommended unique-question/milestone receipts and daily Mastery policy require economic approval; preserve existing free Books access, native lives/refills and zero-life practice. PR35's fail-closed incomplete-old-backup policy also requires explicit data-integrity review. No Stage4 activation, Stage5 implementation or DidYouKnow work.
+
+## Power-Up LIVE release and Return preparation — final continuation
+
+**G09 DEPLOYED:** PR35 corrected/independently approved head a9f006a31c55d48114d97ce0c38ae1081ba27c7a merged as **d7dd8b51e79c2b04dc1884b821ac0d84e417f00b**. Fresh25/25 CI; verified recovery6be93a02; exact Pages47451204919 and published Books check SUCCESS;87/87 published target hashes/home/index match. Full hosted Power-Up, wallet, reading, Family, recovery, mode/audio/settings and201-discovery/20-ending four-profile regressions PASS. [Independent gate](reconciliation-20261202/stage4-independent-technical/README.md) and [deployment evidence](reconciliation-20261202/stage4-deployment/README.md). Initial7ab rejected50/50 defect corrected before promotion; no hidden assertion weakening, actual player data operations or new material regression. Owner-approved conservative older-backup policy is active. Prior historical marker failures stay documented, not called passes.
+
+**G08 NOT DEPLOYED / NOT PLAYABLE:** separate DRAFT PR36 at026b845b9a6f124c861eaaaf65da61322bb4023b contains only unactivated pure one-time Return plans and42-model/573-file-preservation tests, exact-head CI and independent preparation-only approval. [Evidence/remaining work](reconciliation-20261202/return-preparation/README.md). Fixed an independently found unseen stale-bank command by binding bank actions to durable pot generations and requiring earned milestone receipts. All573 production files unchanged; no UI/save/lives adapter yet. Recovery checkpoint/live-before-return-preparation-20261204 ->d7dd8b51.
+
+Question replay rule is resolved: native or Return previously rewarded questions never earn another question/pot payout; education/practice stays unlimited. **Owner decision before Mastery implementation:** whether its once-daily120 activity award may use five distinct practice questions, or only five never-rewarded questions. No Mastery purchase/payout/policy is silently implemented. Subsequent native integration, full independent review and separate LIVE authorization remain required.
+
+Stage4 is partly promoted, not fully complete. Stage5, DidYouKnow and excluded TEST developer systems remain outside implementation. Physical iPhone/Safari/audio and known Trivia overlap remain deferred/not passed; cosmetic wheel crop stays Stage5. Preserve newer LIVE Story/touch/reward and Power-Up/hint/restore protections against older TEST copies.

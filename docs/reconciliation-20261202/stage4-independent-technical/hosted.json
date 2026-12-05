@@ -1,0 +1,58 @@
+{
+  "url": "https://basilejoseph325-jpg.github.io/Story-Trails/",
+  "merge": "d7dd8b51e79c2b04dc1884b821ac0d84e417f00b",
+  "reviewedTree": "a9f006a31c55d48114d97ce0c38ae1081ba27c7a",
+  "bytes": [
+    {
+      "file": "index.html",
+      "sha256": "b7af8287d2d1fa4dcd6e0507ccd45fb7272270b79b9505dc22a89e8c837c928a"
+    },
+    {
+      "file": "live-economy-extension-contract-v1.js",
+      "sha256": "68db269a0208221d4fe6af110f06a9a0872b1891aa535bdd380a32013bd7b4a4"
+    },
+    {
+      "file": "live-power-up-shop-v1.js",
+      "sha256": "09ac7221be68020335777b7f996228a748ec394ddb916ad8a14ea37bfbe322aa"
+    },
+    {
+      "file": "live-power-up-shop-v1.css",
+      "sha256": "531d9b155f9e060ab51ec5e74f4cb2d493bc37b5502376c8e530b3ad9399e2a0"
+    },
+    {
+      "file": "bu-platform-saves-v2.js",
+      "sha256": "0461d5029abc3081f203e32b6bdf88d581f6f6656ab724c98c55332b5949a814"
+    }
+  ],
+  "purchased": {
+    "coins": 815,
+    "stock": {
+      "fifty": 2,
+      "shield": 2,
+      "letter": 2
+    }
+  },
+  "removed": [
+    {
+      "opacity": 0.32,
+      "disabled": true,
+      "pointer": "none"
+    },
+    {
+      "opacity": 0.32,
+      "disabled": true,
+      "pointer": "none"
+    }
+  ],
+  "correct": {
+    "opacity": 1,
+    "disabled": false
+  },
+  "lens": {
+    "coins": 815,
+    "stock": 1,
+    "owned": true,
+    "receipt": 4
+  },
+  "pageErrors": []
+}
