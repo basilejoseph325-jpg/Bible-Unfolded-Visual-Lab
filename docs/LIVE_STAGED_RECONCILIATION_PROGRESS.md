@@ -1,6 +1,6 @@
 # Staged TEST-to-LIVE reconciliation — current release checkpoint
 
-Current published LIVE is **ef13281d536d7e96fe380035100a80a08701c13f** (owner-authorized PR36 merge, exact reviewed868c24d tree). Pages succeeded;91critical files, plain home/index and39active dependency/cache URLs match. Hosted Return native4profiles, Power-Ups4profiles and both-engine Story201 primary suites pass; remaining cumulative/recovery checks are in progress. Prior baseline/checkpointsd7dd8b51 remain available. TEST remains62407b9be1be2fdd501e0a6f0aa80d080472ae96. No actual player data operations. Stage5/DidYouKnow remain outside implementation. [Promotion evidence](reconciliation-20261202/return-deployment/README.md).
+Current verified LIVE is **ef13281d536d7e96fe380035100a80a08701c13f** (owner-authorized PR36 merge, exact reviewed868c24d tree). Pages succeeded;91critical files, plain root/index,39active dependency/cache URLs and6reused Return images match. All21current hosted suite/diagnostic executions pass. Two initial baseline/configuration failures remain recorded and independently explained, with correct current checks passing. Known Trivia overlap remains reproduced/deferred, not passed; intermittent WordTrails touch observation unresolved. Before/after remote checkpointsd7dd8b51/ef13281d verified. No actual player data operations. Stages1–4B are promoted; other classified inventory/Stage5/DidYouKnow remain unpromoted. [Final promotion evidence](reconciliation-20261202/return-deployment/README.md).
 
 The [complete original path/field inventory](TEST_TO_LIVE_RECONCILIATION_2026-12-02.md) and its1134-path/742-rename-aware comparison remain pinned historical evidence. This document records subsequent dispositions; do not rerun released work or assume the historical outstanding list is current.
 
@@ -121,7 +121,7 @@ Question replay rule is resolved: native or Return previously rewarded questions
 Stage4 is partly promoted, not fully complete. Stage5, DidYouKnow and excluded TEST developer systems remain outside implementation. Physical iPhone/Safari/audio and known Trivia overlap remain deferred/not passed; cosmetic wheel crop stays Stage5. Preserve newer LIVE Story/touch/reward and Power-Up/hint/restore protections against older TEST copies.
 
 
-## Stage4B integrated Return Challenge — current candidate checkpoint
+## Historical Stage4B integrated candidate — superseded by release below
 
 Owner resolved Mastery policy:240-token permanent access, five distinct canonical
 first-try successes including previously rewarded practice,120 tokens once per
@@ -190,7 +190,7 @@ authorization. Preserve checkpoints and all accepted QA limitations; do not
 interpret this review as authorization or an all-green CI result.
 
 
-## Stage4B owner-authorized LIVE promotion — hosted verification in progress
+## Stage4B owner-authorized LIVE promotion — completed
 
 PR36/868c24d was explicitly authorized after independent approval. Reverified
 remotehead868c24d, productiond7dd8b51 and recovery refs; created/read back fresh
@@ -203,3 +203,41 @@ discoveries/20chapter endings pass in Chromium andWebKit primary suites.
 Remaining hosted cumulative/recovery checks still running; no final all-pass claim.
 Full original27PASS/1FAILED review gate and accepted QA limitations retained.
 No actual player data accessed/manipulated; no unrelated code modifications.
+
+
+### Final Stage4B release disposition
+
+**COMPLETE / PUBLISHED:** PR36 merged and verified at ef13281d536d7e96fe380035100a80a08701c13f.
+All21current hosted executions passed:14main groups +4recovery groups +native
+Return +Daily60/Crosswords33 smoke +instrumented touch diagnostic. Both-engine
+320/430native Mastery/Power-Ups/wallet/reading/recovery/Family and Story201/faults
+pass;51–55allpuzzles plusall55restore/replay, native lives, question reward
+eligibility, backup rejection, completed-reward persistence and10real-browser
+interrupted-Mastery journal cases pass. Modes/audio/Settings/reading state and
+existing progress/entitlements remain preserved in disposable fixtures.
+
+Two exploratory execution failures are NOT passed: old preservation assumed
+pre-reading2.1baseline(D7already2.2; same error reproduced D7vsD7), and a legacy
+Family migration test was initially given post-expansionD7 instead of the CI's
+pre-expansion6f65d62. Maintained/current and correctly configured unchanged checks
+pass; independent POSTDEPLOY-CONFIGURATION-ASSESSMENT confirms no new regression.
+[Full logs/summary](reconciliation-20261202/return-deployment/release-summary.json).
+
+Known Family WebKit long-answer overlap is directly reproduced on published
+LIVE320and remains the accepted FAILED/DEFERRED gate.430tap succeeds; random
+reward fixtures passing do not resolve it. Original intermittent WordTrails
+missed-letter remains unresolved despite subsequent native/diagnostic passes.
+Historical marker failures remain historical, not passed. Physical iPhone/Safari
+and physical audio remain deferred/notpassed; cosmetic wheel crop staysStage5.
+
+Verified checkpoints: beforepromotion->d7dd8b51; publishedrelease->ef13281d.
+Approved Mastery240unlock/120onceUTCday/five distinct first-try practice questions
+unchanged, with no repeat question/pot/streak/surprise payouts. Recurring issuance
+3,600/30days or43,800/365days and local-clock/data-edit limitations retained for
+future economy evaluation. FreeBooks/unlimitedpractice/canonicalwallet/Points,
+native lives/Power-Ups, complete backups and existing data protections preserved.
+
+No further deployment or implementation performed. Remaining inventory groups,
+Stage5 and DidYouKnow stay outside this release; final comprehensive physical QA
+and later economy evaluation remain pending. Earlier candidate/no-deployment
+statements above are historical and superseded by this owner-authorized release.

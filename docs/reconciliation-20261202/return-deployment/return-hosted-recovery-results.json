@@ -1,0 +1,26 @@
+[
+  {
+    "name": "interrupted-claim",
+    "exit_code": 0,
+    "seconds": 108.2,
+    "log": "/tmp/return-hosted-interrupted-claim.log"
+  },
+  {
+    "name": "backup",
+    "exit_code": 0,
+    "seconds": 65.7,
+    "log": "/tmp/return-hosted-backup.log"
+  },
+  {
+    "name": "resilience",
+    "exit_code": 0,
+    "seconds": 63.4,
+    "log": "/tmp/return-hosted-resilience.log"
+  },
+  {
+    "name": "family-rewards",
+    "exit_code": 0,
+    "seconds": 126.1,
+    "log": "/tmp/return-hosted-family-rewards.log"
+  }
+]

@@ -1,0 +1,5 @@
+START preservation-current
+RESULT {"name": "preservation-current", "exit_code": 0, "seconds": 31.3, "log": "/tmp/return-hosted-preservation-current.log"}
+START family-continuity
+RESULT {"name": "family-continuity", "exit_code": 1, "seconds": 3.3, "log": "/tmp/return-hosted-family-continuity.log"}
+STOP_ON_FAILURE family-continuity

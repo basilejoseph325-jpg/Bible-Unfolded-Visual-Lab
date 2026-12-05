@@ -1,6 +1,6 @@
 # Complete TEST-to-LIVE promotion inventory — December 2, 2026
 
-> Current implementation checkpoint: owner-authorized PR36 is published at LIVE **ef13281d536d7e96fe380035100a80a08701c13f**, tree-identical to independently approved868c24d. Pages/hash and initial hosted native/Story/Power-Up checks pass; remaining cumulative/recovery hosted verification is in progress. PRs31–35 releases remain preserved. Stage5/DidYouKnow remain unimplemented. The dated investigation below remains historical; see [current progress](LIVE_STAGED_RECONCILIATION_PROGRESS.md).
+> Current implementation checkpoint: owner-authorized PR36 is fully published/verified at LIVE **ef13281d536d7e96fe380035100a80a08701c13f**, tree-identical to independently approved868c24d. Published hashes and21current hosted executions pass; two initial configuration failures are retained/explained with passing current checks. Known Trivia overlap remains failed/deferred, WordTrails intermittent touch remains unresolved. PRs31–35 preserved. Other classified inventory/Stage5/DidYouKnow remain unpromoted. The dated investigation below is historical; see [current progress](LIVE_STAGED_RECONCILIATION_PROGRESS.md).
 
 **Historical investigation snapshot at LIVE86411fb (December2). No application code, player data, merge or deployment changed during that original investigation.** This supersedes the *outstanding inventory* in the earlier selective Family audit; the old audit remains historical evidence.
 
@@ -177,3 +177,16 @@ with unchanged approved240/120policy, no duplicate-question rewards and complete
 production protections. Final hosted cumulative verification is in progress;
 [release evidence](reconciliation-20261202/return-deployment/README.md). Existing
 QA deferrals/first intermittent WordTrails observation remain, not resolved.
+
+
+### Final G08 release verification
+
+G08 is now owner-authorized LIVE PR36/ef13281d, not merely a candidate. G09 remains
+released viaPR35. All21current hosted verification executions pass, with retained
+initial configuration failures independently explained and no new app regression.
+Known deterministic Trivia overlap remains FAILED/deferred; no claim to have fixed
+the original intermittent WordTrails touch observation. Physical Safari/audio,
+cosmetic wheel crop(Stage5), historical marker failures and future economy review
+remain documented. [Complete release evidence](reconciliation-20261202/return-deployment/README.md).
+All other classified differences/unfinished/environmental/rejected groups remain
+in this inventory; no blanket TEST merge or Stage5/DidYouKnow implementation.

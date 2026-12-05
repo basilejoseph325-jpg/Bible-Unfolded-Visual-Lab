@@ -1,0 +1,8 @@
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ '2.2.0-live-reading'
+- '2.1.0-live'
+     ^
+
+    at /workspace/Story-Trails-Return/scripts/qa_release_preservation.cjs:59:11
