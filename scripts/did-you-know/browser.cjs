@@ -29,10 +29,16 @@ async function controls(p){for(const sel of ['.bu3863-close','.bu3863-dialog-don
   await controls(p);const settled=await stores(p),settledState=await state(p);
   if(expectedNote){
    const links=p.locator('.bu-story-dyk a');assert.equal(await p.locator('.bu-story-dyk-heading').textContent(),'Did you know?');assert.equal(await links.count(),id==='g10-d07'?2:1);
-   const scrollBefore=await p.locator('.bu3863-dialog-body').evaluate(e=>({top:e.scrollTop,overflow:e.scrollHeight>e.clientHeight+1}));await p.locator('.bu3863-close').focus();await p.keyboard.press('Tab');assert(await links.first().evaluate(e=>e===document.activeElement),'Source reachable by native Tab order');if(scrollBefore.overflow)assert(await p.locator('.bu3863-dialog-body').evaluate(e=>e.scrollTop>0),'Native focus must scroll overflowing explanation to its source');assert.equal(await p.evaluate(()=>scrollY),0,'Only parchment content scrolls');
-   const linkRect=await links.first().boundingBox();assert(linkRect.width>50&&linkRect.y>=0&&linkRect.y+linkRect.height<=await p.evaluate(()=>innerHeight));
+   const scrollBefore=await p.locator('.bu3863-dialog-body').evaluate(e=>{const body=e.getBoundingClientRect(),last=e.querySelector('.bu-story-dyk a:last-child').getBoundingClientRect();return{top:e.scrollTop,lastHidden:last.bottom>body.bottom+1||last.top<body.top-1}});
+   await p.locator('.bu3863-close').focus();
+   for(let n=0;n<await links.count();n++){
+    await p.keyboard.press('Tab');assert(await links.nth(n).evaluate(e=>e===document.activeElement),'Every source reachable by native Tab order');
+    const visible=await links.nth(n).evaluate(e=>{const r=e.getBoundingClientRect(),body=e.closest('.bu3863-dialog-body').getBoundingClientRect();return r.width>50&&r.top>=body.top-1&&r.bottom<=body.bottom+1&&r.left>=body.left-1&&r.right<=body.right+1&&r.top>=0&&r.bottom<=innerHeight});assert(visible,'Source fully inside its native scroll region and viewport');
+   }
+   if(scrollBefore.lastHidden)assert(await p.locator('.bu3863-dialog-body').evaluate((e,top)=>e.scrollTop!==top,scrollBefore.top),'Native Tab must actually scroll to an initially hidden last source');
+   assert.equal(await p.evaluate(()=>scrollY),0,'Only parchment content scrolls');
    if(id==='g10-d06'&&!reveal)await p.screenshot({path:`work/did-you-know/${engine}-${width}-answer.png`,animations:'disabled'});
-   await p.keyboard.press('Tab');if(id==='g10-d07')await p.keyboard.press('Tab');assert(await p.locator('.bu3863-dialog-done').evaluate(e=>e===document.activeElement));await p.keyboard.press('Tab');assert(await p.locator('.bu3863-close').evaluate(e=>e===document.activeElement),'Native focus trap retained');
+   await p.keyboard.press('Tab');assert(await p.locator('.bu3863-dialog-done').evaluate(e=>e===document.activeElement));await p.keyboard.press('Tab');assert(await p.locator('.bu3863-close').evaluate(e=>e===document.activeElement),'Native focus trap retained');
    if(engine==='webkit'){await p.keyboard.press('Tab');await p.keyboard.press('PageUp');await p.keyboard.press('PageDown')}else{await p.locator('.bu3863-dialog-body').hover();await p.mouse.wheel(0,600)}await controls(p);assert.equal(await p.locator('.bu-story-dyk').count(),1);
 
   }
