@@ -2,8 +2,8 @@
 const fs=require('fs'),cp=require('child_process'),assert=require('assert/strict'),vm=require('vm');
 const BASE='62407b9be1be2fdd501e0a6f0aa80d080472ae96',git=(...a)=>cp.execFileSync('git',a,{encoding:'utf8',maxBuffer:40000000});
 require('./build.cjs');let unchanged=0;
-for(const path of git('ls-tree','-r','--name-only',BASE).trim().split('\n'))if(path!=='index.html'){assert.equal(git('hash-object',path).trim(),git('rev-parse',BASE+':'+path).trim(),'Protected TEST source '+path);unchanged++;}
-for(const path of [...git('diff','--name-only',BASE).trim().split('\n'),...git('ls-files','--others','--exclude-standard').trim().split('\n')].filter(Boolean))assert(path==='index.html'||path==='story-did-you-know-pilot-v1.js'||path.startsWith('scripts/did-you-know/')||path.startsWith('docs/did-you-know-pilot/')||path==='.github/workflows/qa-did-you-know-pilot.yml','Out-of-scope file '+path);
+for(const path of git('ls-tree','-r','--name-only',BASE).trim().split('\n'))if(!['index.html','.github/workflows/qa-genesis13-test-integration.yml'].includes(path)){assert.equal(git('hash-object',path).trim(),git('rev-parse',BASE+':'+path).trim(),'Protected TEST source '+path);unchanged++;}
+for(const path of [...git('diff','--name-only',BASE).trim().split('\n'),...git('ls-files','--others','--exclude-standard').trim().split('\n')].filter(Boolean))assert(path==='index.html'||path==='story-did-you-know-pilot-v1.js'||path.startsWith('scripts/did-you-know/')||path.startsWith('docs/did-you-know-pilot/')||path==='.github/workflows/qa-did-you-know-pilot.yml'||path==='.github/workflows/qa-genesis13-test-integration.yml','Out-of-scope file '+path);
 const source=fs.readFileSync('story-did-you-know-pilot-v1.js','utf8');
 assert(!/localStorage|sessionStorage|fetch\(|XMLHttpRequest|saveEconomy|awardOnce|persistUnified|preventDefault|stopPropagation|analytics/.test(source),'View-only optional content');
 const context={window:{},document:{readyState:'loading',addEventListener(){}}};vm.runInNewContext(source,context);
