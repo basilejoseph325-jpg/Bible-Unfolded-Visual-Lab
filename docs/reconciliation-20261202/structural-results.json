@@ -1,0 +1,65 @@
+{
+  "native": {
+    "legacyWheelLetterMultisets": 84,
+    "modernDiscoveryIds": 117,
+    "unchangedModernAnswers": 87,
+    "runtimeCrosswordPacks": 33,
+    "triviaQuestions": 1122,
+    "triviaChanges": "Only Genesis topic item 14 / mirrored supplemental item 7; stable correct index",
+    "dailyExactObjectParity": true,
+    "scholarExactObjectParity": true
+  },
+  "guides": [
+    {
+      "book": "genesis",
+      "parts": 23,
+      "chapters": 50,
+      "liveStatus": "GENESIS_V1_OWNER_APPROVED_READING_GUIDE",
+      "testStatus": "TEST_EDITORIAL_REVIEW",
+      "bodyEqual": true
+    },
+    {
+      "book": "exodus",
+      "parts": 30,
+      "chapters": 40,
+      "liveStatus": "EXODUS_V1_OWNER_APPROVED_LIVE_20261114",
+      "testStatus": "EXODUS_TEST_EDITORIAL_AND_BROWSER_REVIEW",
+      "bodyEqual": true
+    },
+    {
+      "book": "leviticus",
+      "parts": 27,
+      "chapters": 27,
+      "liveStatus": "LEVITICUS_V1_OWNER_APPROVED_LIVE_20261114",
+      "testStatus": "LEVITICUS_TEST_EDITORIAL_AND_BROWSER_REVIEW",
+      "bodyEqual": true
+    },
+    {
+      "book": "numbers",
+      "parts": 36,
+      "chapters": 36,
+      "liveStatus": "NUMBERS_V1_OWNER_APPROVED_LIVE_20261114",
+      "testStatus": "NUMBERS_TEST_EDITORIAL_AND_BROWSER_REVIEW",
+      "bodyEqual": true
+    }
+  ],
+  "wordTrails": {
+    "levels": 55,
+    "crosswordWords": 284,
+    "discoveryBanks": 55,
+    "bonusBanks": 55,
+    "exactDataParity": true,
+    "allIntersectionsRackCountsAndConnectivity": true
+  },
+  "familyExactCopies": {
+    "family-fresh-mix-native-relay-v1.js": "f9cb1357d3b87fe6ff5863cc7dc5156a6f8b093c41cb912e20c9eaafe2fb2e51",
+    "family-fresh-mix-native-v1.css": "e931a69868f82728cfca196bce21dc83dd830487abb69b4b8a65a5a61907115d",
+    "family-fresh-mix/friendship-prompts-v1.js": "9bdeba408418b11446efd600f8a8bf2c502894b6c8232276561ebb521e4c9b1e",
+    "family-fresh-mix/friendship-activities-v1.js": "491bc3ad97445aa6e26d21ec6d4baf4a734b4e635fb2e933b710f1a4538148a7",
+    "family-worship-gathering-v1.css": "04153981d9a5618b366dbc977eba6f68c5044bdac20c8546a8aadb21641753af",
+    "family-worship-picker-gallery-v3.js": "6b3dc2b6815b22887c903cc583179664f42910c4155d360cbb62c4ff5c81ff97",
+    "experiments/family-clue-relay-questions-v1.js": "e9a08157b76fb6cf0fb7e40f4a4e558892e24e6fcf7e2cfd45859b9d3975933b",
+    "experiments/family-clue-relay-rules-v1.js": "206f000c5e6835459f23d1eacfc117b92f2d7be8377931cf9767c378487a45df"
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,1 @@
+PASS_SHARED_BACKUP_V2 {"validSnapshot":true,"fullRestore":true,"pointsNegative":true,"purchasesInventoryReceipts":true,"unscopedAndPreviewsUnchanged":true,"invalidFiles":23,"prior50AndNew55Restored":true,"checksummedFutureLevelsRejected":true,"stalePreview":true,"writeFailurePoints":11,"crashRecoveryPoints":11,"corruptJournalFailClosed":true}

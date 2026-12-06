@@ -1,0 +1,465 @@
+{
+  "sha": "da038deead189ee9e88642c1ea35b4ed484e8585",
+  "files": [
+    {
+      "path": "index.html",
+      "expected": "88ece1cfde223239c4966f645331b1c6f97d6b664945f6923f8a500cbd19a916",
+      "status": 200,
+      "published": "88ece1cfde223239c4966f645331b1c6f97d6b664945f6923f8a500cbd19a916",
+      "matches": true
+    },
+    {
+      "path": "bible_unfolded_core_part1.js",
+      "expected": "7edb6b70f8067eac5f68a6b8e8a1902888c5714f39fc7502edae0500e05ba1df",
+      "status": 200,
+      "published": "7edb6b70f8067eac5f68a6b8e8a1902888c5714f39fc7502edae0500e05ba1df",
+      "matches": true
+    },
+    {
+      "path": "bible_unfolded_core_part2.js",
+      "expected": "2562f73365c884b39974b2a661341465c76b7f37458ddd9773c632fb5424c3e7",
+      "status": 200,
+      "published": "2562f73365c884b39974b2a661341465c76b7f37458ddd9773c632fb5424c3e7",
+      "matches": true
+    },
+    {
+      "path": "bible_unfolded_core_part3.js",
+      "expected": "3bb4627e11052d16178769c04b1a1f6adbeca165fb2e1a125ad68f6b7841b41e",
+      "status": 200,
+      "published": "3bb4627e11052d16178769c04b1a1f6adbeca165fb2e1a125ad68f6b7841b41e",
+      "matches": true
+    },
+    {
+      "path": "bible_unfolded_core_part4.js",
+      "expected": "7aab3b624cfeb1fe5d1da1bda615992c1e6ca7b6406d6a517fe46e30f7f1046a",
+      "status": 200,
+      "published": "7aab3b624cfeb1fe5d1da1bda615992c1e6ca7b6406d6a517fe46e30f7f1046a",
+      "matches": true
+    },
+    {
+      "path": "bible_unfolded_core_part5.js",
+      "expected": "699b22ed201ea4df1656af8ce9f34da396dd3fccd553dcf9e38f6c939370f361",
+      "status": 200,
+      "published": "699b22ed201ea4df1656af8ce9f34da396dd3fccd553dcf9e38f6c939370f361",
+      "matches": true
+    },
+    {
+      "path": "live-shared-wallet-v1.js",
+      "expected": "627bc8bff7fdc9434f0132c0695df753e8baf75f9a9bb0a6072c9cc9ca4bcc70",
+      "status": 200,
+      "published": "627bc8bff7fdc9434f0132c0695df753e8baf75f9a9bb0a6072c9cc9ca4bcc70",
+      "matches": true
+    },
+    {
+      "path": "live-word-trails-economy-v1.js",
+      "expected": "20956ce3e6b7f0cabe262eb7d33eba183eca86b7659270bfc305597253c2ee60",
+      "status": 200,
+      "published": "20956ce3e6b7f0cabe262eb7d33eba183eca86b7659270bfc305597253c2ee60",
+      "matches": true
+    },
+    {
+      "path": "bu-platform-rewards-v1.js",
+      "expected": "dfc9ccba24f945786bd56b3affc84abe08c312f3790fa391d1ff899c7b8752b7",
+      "status": 200,
+      "published": "dfc9ccba24f945786bd56b3affc84abe08c312f3790fa391d1ff899c7b8752b7",
+      "matches": true
+    },
+    {
+      "path": "bu-platform-saves-v2.js",
+      "expected": "8a51cfa02485761a3bb5688895fd5cc39598b7df0a49ba235c7ce873e0b07c39",
+      "status": 200,
+      "published": "8a51cfa02485761a3bb5688895fd5cc39598b7df0a49ba235c7ce873e0b07c39",
+      "matches": true
+    },
+    {
+      "path": "word-trails-live-bootstrap-v1.js",
+      "expected": "bbab5ebff290cbc477574584755ddceaad97361fa0795c3a65748626daf86593",
+      "status": 200,
+      "published": "bbab5ebff290cbc477574584755ddceaad97361fa0795c3a65748626daf86593",
+      "matches": true
+    },
+    {
+      "path": "word-trails-native-shell-v1.js",
+      "expected": "75e6e0afdaefd7a3ca72531a5bf6574d2d5041c883fa7108e2d68708ee59f004",
+      "status": 200,
+      "published": "75e6e0afdaefd7a3ca72531a5bf6574d2d5041c883fa7108e2d68708ee59f004",
+      "matches": true
+    },
+    {
+      "path": "journey-progress-caption.js",
+      "expected": "359b080743fad17de4a2ad693fc28da9ec8bc8f9eeaac4dc4bfc4b6c7e488b0e",
+      "status": 200,
+      "published": "359b080743fad17de4a2ad693fc28da9ec8bc8f9eeaac4dc4bfc4b6c7e488b0e",
+      "matches": true
+    },
+    {
+      "path": "live-teaching-corrections-v1.js",
+      "expected": "021ae556b5aa39974ed9ad38e43e1cc4e340da2ec132e26493d155146f866a2a",
+      "status": 200,
+      "published": "021ae556b5aa39974ed9ad38e43e1cc4e340da2ec132e26493d155146f866a2a",
+      "matches": true
+    },
+    {
+      "path": "experiments/word-trails-next-v1.html",
+      "expected": "705f515ab4d154a28b1be9ac0ae6741ff34c6268deb80d544968cdae903b57f3",
+      "status": 200,
+      "published": "705f515ab4d154a28b1be9ac0ae6741ff34c6268deb80d544968cdae903b57f3",
+      "matches": true
+    },
+    {
+      "path": "experiments/word-trails-next-v1.js",
+      "expected": "8ca9529a2b2adb44d12aa397a9739152a7f6723aecfe24d086378b2d620cc256",
+      "status": 200,
+      "published": "8ca9529a2b2adb44d12aa397a9739152a7f6723aecfe24d086378b2d620cc256",
+      "matches": true
+    },
+    {
+      "path": "experiments/word-trails-daily-v1.js",
+      "expected": "143e75e7c2cca3ec26c58cbfaec00746b7ff5c378e7404fb56739c2f26bc7927",
+      "status": 200,
+      "published": "143e75e7c2cca3ec26c58cbfaec00746b7ff5c378e7404fb56739c2f26bc7927",
+      "matches": true
+    },
+    {
+      "path": "experiments/word-trails-daily-v1.html",
+      "expected": "4921ed4759de37ef20a508864b8ceb38aa6b59cb0eb976a968adf03648d5c67e",
+      "status": 200,
+      "published": "4921ed4759de37ef20a508864b8ceb38aa6b59cb0eb976a968adf03648d5c67e",
+      "matches": true
+    },
+    {
+      "path": "experiments/word-trails-levels-51-55-v1.js",
+      "expected": "57790cd999a84db8cd4e714a4ac4f397960a5418bb67b1801c104666f2750f4f",
+      "status": 200,
+      "published": "57790cd999a84db8cd4e714a4ac4f397960a5418bb67b1801c104666f2750f4f",
+      "matches": true
+    },
+    {
+      "path": "family-worship-gathering-v1.js",
+      "expected": "f8be01cb371b791f296f5f749781ddbb2aac2610c52108f1a28c750678872445",
+      "status": 200,
+      "published": "f8be01cb371b791f296f5f749781ddbb2aac2610c52108f1a28c750678872445",
+      "matches": true
+    },
+    {
+      "path": "family-worship-gathering-v1.css",
+      "expected": "04153981d9a5618b366dbc977eba6f68c5044bdac20c8546a8aadb21641753af",
+      "status": 200,
+      "published": "04153981d9a5618b366dbc977eba6f68c5044bdac20c8546a8aadb21641753af",
+      "matches": true
+    },
+    {
+      "path": "family-worship-picker-gallery-v3.js",
+      "expected": "6b3dc2b6815b22887c903cc583179664f42910c4155d360cbb62c4ff5c81ff97",
+      "status": 200,
+      "published": "6b3dc2b6815b22887c903cc583179664f42910c4155d360cbb62c4ff5c81ff97",
+      "matches": true
+    },
+    {
+      "path": "family-fresh-mix-native-relay-v1.js",
+      "expected": "f9cb1357d3b87fe6ff5863cc7dc5156a6f8b093c41cb912e20c9eaafe2fb2e51",
+      "status": 200,
+      "published": "f9cb1357d3b87fe6ff5863cc7dc5156a6f8b093c41cb912e20c9eaafe2fb2e51",
+      "matches": true
+    },
+    {
+      "path": "family-fresh-mix-native-v1.css",
+      "expected": "e931a69868f82728cfca196bce21dc83dd830487abb69b4b8a65a5a61907115d",
+      "status": 200,
+      "published": "e931a69868f82728cfca196bce21dc83dd830487abb69b4b8a65a5a61907115d",
+      "matches": true
+    },
+    {
+      "path": "family-fresh-mix/friendship-prompts-v1.js",
+      "expected": "9bdeba408418b11446efd600f8a8bf2c502894b6c8232276561ebb521e4c9b1e",
+      "status": 200,
+      "published": "9bdeba408418b11446efd600f8a8bf2c502894b6c8232276561ebb521e4c9b1e",
+      "matches": true
+    },
+    {
+      "path": "family-fresh-mix/friendship-activities-v1.js",
+      "expected": "491bc3ad97445aa6e26d21ec6d4baf4a734b4e635fb2e933b710f1a4538148a7",
+      "status": 200,
+      "published": "491bc3ad97445aa6e26d21ec6d4baf4a734b4e635fb2e933b710f1a4538148a7",
+      "matches": true
+    },
+    {
+      "path": "daily-discovery-insights-content-v1.js",
+      "expected": "ff3fe374e1dbe9c93ea15d726f8548289c6ea08ba501aeda13a4bb45d9ccd6f6",
+      "status": 200,
+      "published": "ff3fe374e1dbe9c93ea15d726f8548289c6ea08ba501aeda13a4bb45d9ccd6f6",
+      "matches": true
+    },
+    {
+      "path": "daily-discovery-illustrated-v1.js",
+      "expected": "57aa547703ed1e13d1ab6239912fd31729fdf19b159e62e9c5d59a207a6fbd55",
+      "status": 200,
+      "published": "57aa547703ed1e13d1ab6239912fd31729fdf19b159e62e9c5d59a207a6fbd55",
+      "matches": true
+    },
+    {
+      "path": "premium-sfx.js",
+      "expected": "f4ba10a561b6704d108ee1718267efa7cf8efe94195a368dc5ca75e7cda23c8b",
+      "status": 200,
+      "published": "f4ba10a561b6704d108ee1718267efa7cf8efe94195a368dc5ca75e7cda23c8b",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-release-compat.js",
+      "expected": "85f07540a1a7096fe5eb041f1fcb1c73e9aae338eb9c9537dbd60566144484c9",
+      "status": 200,
+      "published": "85f07540a1a7096fe5eb041f1fcb1c73e9aae338eb9c9537dbd60566144484c9",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-episode13-release.js",
+      "expected": "f651d7bab3860514e480d426c6afc96f10b73b525a5800245c00bc991822b065",
+      "status": 200,
+      "published": "f651d7bab3860514e480d426c6afc96f10b73b525a5800245c00bc991822b065",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-episode14-release.js",
+      "expected": "0a5cb13dbf7301df7607c46cd25d6591f6bc2905f472d95de2d7fe11668785ca",
+      "status": 200,
+      "published": "0a5cb13dbf7301df7607c46cd25d6591f6bc2905f472d95de2d7fe11668785ca",
+      "matches": true
+    },
+    {
+      "path": "bible-book-guides/books-v3.js",
+      "expected": "3578899859ed68d227f5c45ba2f58a0daab5e43cb51edad4672dfb34766a695f",
+      "status": 200,
+      "published": "3578899859ed68d227f5c45ba2f58a0daab5e43cb51edad4672dfb34766a695f",
+      "matches": true
+    },
+    {
+      "path": "bible-book-guides/index.html",
+      "expected": "e6e403f4bcce60d9e1cc8190459aee63b6450f073cb3b3600a2e688b85c82b2a",
+      "status": 200,
+      "published": "e6e403f4bcce60d9e1cc8190459aee63b6450f073cb3b3600a2e688b85c82b2a",
+      "matches": true
+    },
+    {
+      "path": "bible-book-guides/read.html",
+      "expected": "14aaa91768d861179c246c615e37d7a699342d0ddfa600ff12f5c10ba3a9e5c3",
+      "status": 200,
+      "published": "14aaa91768d861179c246c615e37d7a699342d0ddfa600ff12f5c10ba3a9e5c3",
+      "matches": true
+    },
+    {
+      "path": "bible-book-guides/genesis-draft.json",
+      "expected": "42b39ec5f6da9d8176c81b7ca249118b2be43fceba7dc40c7adc5d3ea057fb82",
+      "status": 200,
+      "published": "42b39ec5f6da9d8176c81b7ca249118b2be43fceba7dc40c7adc5d3ea057fb82",
+      "matches": true
+    },
+    {
+      "path": "bible-book-guides/exodus-draft.json",
+      "expected": "51875088c71217df68483c2429d22bca58335ee2fd1198a91816492313ee9cf6",
+      "status": 200,
+      "published": "51875088c71217df68483c2429d22bca58335ee2fd1198a91816492313ee9cf6",
+      "matches": true
+    },
+    {
+      "path": "bible-book-guides/leviticus-draft.json",
+      "expected": "ace7d58be709d251f0adfac970c94313b9b59a5ae4e34d1ee0078fb9c4307c76",
+      "status": 200,
+      "published": "ace7d58be709d251f0adfac970c94313b9b59a5ae4e34d1ee0078fb9c4307c76",
+      "matches": true
+    },
+    {
+      "path": "bible-book-guides/numbers-draft.json",
+      "expected": "74d1eea82e1180fc52c584ac39e4c93d7212a63de52ed2928d0daeaa23fb0234",
+      "status": 200,
+      "published": "74d1eea82e1180fc52c584ac39e4c93d7212a63de52ed2928d0daeaa23fb0234",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis13/g13-d01.webp",
+      "expected": "9c9e5e81dd613aebb6c9b21df2d8457003084b6180e7053a6691df99afcf5be8",
+      "status": 200,
+      "published": "9c9e5e81dd613aebb6c9b21df2d8457003084b6180e7053a6691df99afcf5be8",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis13/g13-d02.webp",
+      "expected": "26436ad093f456e95c2953f3ed4239b073613a02c3eec98bcac997ac59aa3dd8",
+      "status": 200,
+      "published": "26436ad093f456e95c2953f3ed4239b073613a02c3eec98bcac997ac59aa3dd8",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis13/g13-d03.webp",
+      "expected": "11011b1a9ccf8a25cea1353afb2d2d304d6fbcad0455ea594cec5d9800d4e99b",
+      "status": 200,
+      "published": "11011b1a9ccf8a25cea1353afb2d2d304d6fbcad0455ea594cec5d9800d4e99b",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis13/g13-d04.webp",
+      "expected": "20f79e8e5c83431d3a14748b1a3b64ccafad41a0caf578bc57edbe519cccfbc9",
+      "status": 200,
+      "published": "20f79e8e5c83431d3a14748b1a3b64ccafad41a0caf578bc57edbe519cccfbc9",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis13/g13-d05.webp",
+      "expected": "14f3d04909b3c314b8d2d0630a456bae139c32758aef3006c09fcc22f21f2976",
+      "status": 200,
+      "published": "14f3d04909b3c314b8d2d0630a456bae139c32758aef3006c09fcc22f21f2976",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis13/g13-d06.webp",
+      "expected": "0fd90d0e0f9f021c2d5ee125dd4d3e2000f3557eba6dd0976ef6850f5bcbac51",
+      "status": 200,
+      "published": "0fd90d0e0f9f021c2d5ee125dd4d3e2000f3557eba6dd0976ef6850f5bcbac51",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis13/g13-d07.webp",
+      "expected": "aa7cd110de809d55d02e3a573c33669ea68e31f2dc2bca3611b395b236aa3de1",
+      "status": 200,
+      "published": "aa7cd110de809d55d02e3a573c33669ea68e31f2dc2bca3611b395b236aa3de1",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis13/g13-d08.webp",
+      "expected": "e9b9da545d7260d0eea67297d746840c5d4a5b0b1eb18210c2b583224926b131",
+      "status": 200,
+      "published": "e9b9da545d7260d0eea67297d746840c5d4a5b0b1eb18210c2b583224926b131",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis13/g13-d09.webp",
+      "expected": "b24e2ecd74a2aaa416a3b5a7e24b7ee7a7611068d18093eae1d105d8abbdd8f9",
+      "status": 200,
+      "published": "b24e2ecd74a2aaa416a3b5a7e24b7ee7a7611068d18093eae1d105d8abbdd8f9",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis13/g13-d10.webp",
+      "expected": "fa81c42daa0d43b2ab196fa3e9b5ddc80fddc161ea3a7c834a7a07db7f9a4a6c",
+      "status": 200,
+      "published": "fa81c42daa0d43b2ab196fa3e9b5ddc80fddc161ea3a7c834a7a07db7f9a4a6c",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis13/g13-d11.webp",
+      "expected": "1f29d97d24a7e66637667c4c57bd0bca639c81f8524eae67cbc2c61587cc9a38",
+      "status": 200,
+      "published": "1f29d97d24a7e66637667c4c57bd0bca639c81f8524eae67cbc2c61587cc9a38",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis13/g13-d12.webp",
+      "expected": "916a0044cef1f9a37873f62be30b7df7d4ed8941a5365c40972d0b807c12ba83",
+      "status": 200,
+      "published": "916a0044cef1f9a37873f62be30b7df7d4ed8941a5365c40972d0b807c12ba83",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis14/g14-d01.webp",
+      "expected": "cda795192cde8f6ad5e595e91024637ca25f723f8c756e6a59f176ef6bc4dcb9",
+      "status": 200,
+      "published": "cda795192cde8f6ad5e595e91024637ca25f723f8c756e6a59f176ef6bc4dcb9",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis14/g14-d02.webp",
+      "expected": "d3abb70208428321b289771e51df0459e0a4f688d8aee73d7cfbc94ccbb546fd",
+      "status": 200,
+      "published": "d3abb70208428321b289771e51df0459e0a4f688d8aee73d7cfbc94ccbb546fd",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis14/g14-d03.webp",
+      "expected": "5e6c33be8c167ff51cdd5585b487e1b62f3b926cbbc878cde035227018a2c799",
+      "status": 200,
+      "published": "5e6c33be8c167ff51cdd5585b487e1b62f3b926cbbc878cde035227018a2c799",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis14/g14-d04.webp",
+      "expected": "6de86b60cd5443c69f89345ac3cfd01ed7ee61a1c7f9401dc9ed7e151bc20733",
+      "status": 200,
+      "published": "6de86b60cd5443c69f89345ac3cfd01ed7ee61a1c7f9401dc9ed7e151bc20733",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis14/g14-d05.webp",
+      "expected": "372ae10265b33a22cd792c5d08ce7e74bd88935c80a4219c8c65f9a7cffb3960",
+      "status": 200,
+      "published": "372ae10265b33a22cd792c5d08ce7e74bd88935c80a4219c8c65f9a7cffb3960",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis14/g14-d06.webp",
+      "expected": "8fa0b4259361aef3a028eff90f75b70f70188aaeb989d4f956c79f4a38ec3e3c",
+      "status": 200,
+      "published": "8fa0b4259361aef3a028eff90f75b70f70188aaeb989d4f956c79f4a38ec3e3c",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis14/g14-d07.webp",
+      "expected": "8eb796c461dfb706168eaaef4c6faf4d20e15b050875bbe3c8918b0929310681",
+      "status": 200,
+      "published": "8eb796c461dfb706168eaaef4c6faf4d20e15b050875bbe3c8918b0929310681",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis14/g14-d08.webp",
+      "expected": "0243d0098eccd02c77915cded82f73208bee225a9f2eaece56094327a4caf36e",
+      "status": 200,
+      "published": "0243d0098eccd02c77915cded82f73208bee225a9f2eaece56094327a4caf36e",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis14/g14-d09.webp",
+      "expected": "db2be531c3619e0d846f2008fb2745247c604c292fa3debb89373745794b99e2",
+      "status": 200,
+      "published": "db2be531c3619e0d846f2008fb2745247c604c292fa3debb89373745794b99e2",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis14/g14-d10.webp",
+      "expected": "75a7d5d5af748cf45ae694c5acac9c4eaf78393ed3610642af2c6575b50d2ff4",
+      "status": 200,
+      "published": "75a7d5d5af748cf45ae694c5acac9c4eaf78393ed3610642af2c6575b50d2ff4",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis14/g14-d11.webp",
+      "expected": "b5d7cc427e90ea525456a4497d1386f06eec4ac57d2508fe448b499bc98e5d9e",
+      "status": 200,
+      "published": "b5d7cc427e90ea525456a4497d1386f06eec4ac57d2508fe448b499bc98e5d9e",
+      "matches": true
+    },
+    {
+      "path": "story-adventure-art/genesis14/g14-d12.webp",
+      "expected": "3ece20ee3c41c7575ecea58a067a02bcf2dd19187235a74dc6ea718b7f3f4eeb",
+      "status": 200,
+      "published": "3ece20ee3c41c7575ecea58a067a02bcf2dd19187235a74dc6ea718b7f3f4eeb",
+      "matches": true
+    },
+    {
+      "path": "live-reading-restore-guard-v1.js",
+      "expected": "1908fcb8d60d20b90c3ae1a9a52185d79cf4294d53aac4ae70a8b8619bc9b90f",
+      "status": 200,
+      "published": "1908fcb8d60d20b90c3ae1a9a52185d79cf4294d53aac4ae70a8b8619bc9b90f",
+      "matches": true
+    }
+  ],
+  "plainEntryPoints": [
+    {
+      "path": "/",
+      "matches": true,
+      "published": "88ece1cfde223239c4966f645331b1c6f97d6b664945f6923f8a500cbd19a916"
+    },
+    {
+      "path": "index.html",
+      "matches": true,
+      "published": "88ece1cfde223239c4966f645331b1c6f97d6b664945f6923f8a500cbd19a916"
+    }
+  ]
+}

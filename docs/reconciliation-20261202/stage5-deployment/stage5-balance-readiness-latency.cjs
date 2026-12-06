@@ -1,0 +1,18 @@
+'use strict';
+// Fresh synthetic profiles. Real browser input; no actual player data.
+const {chromium,webkit}=require('playwright'),fs=require('fs'),assert=require('assert/strict');
+const C=require('/workspace/Story-Trails-Stage5/live-economy-extension-contract-v1.js'),R=require('/workspace/Story-Trails-Stage5/return-challenge-eligibility-core-v1.js');
+const ROOT=process.env.STAGE5_URL||'http://127.0.0.1:8175/index.html',ENGINES=(process.env.STAGE5_BROWSER||'chromium,webkit').split(',');
+const W='bible-unfolded-rewards-v17',REC=W+'-recovery-v3811',T='bible-unfolded-word-trails-next-v1',WB='bible-unfolded-word-builder-v36';
+fs.mkdirSync('work/stage5',{recursive:true});
+async function frames(p){await p.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));}
+async function ready(p){await p.waitForFunction(()=>window.BUStoryGenesis14Test?.status==='ready'&&window.BULiveWalletSession?.writable()&&window.BULiveInsightBridge?.prepare().ok);if(await p.locator('#daily-close').isVisible())await p.locator('#daily-close').tap();await p.waitForFunction(()=>economy.buNativeBoostState.cursor===economy.earned.length);}
+const economic=p=>p.evaluate(({W,REC})=>({wallet:localStorage.getItem(W),recovery:localStorage.getItem(REC),audio:{musicOn,sfxOn,musicVolume,sfxVolume}}),{W,REC});
+(async()=>{const results=[];for(const engine of ENGINES){const b=await(engine==='webkit'?webkit.launch():chromium.launch({executablePath:process.env.CHROME_BIN||'/usr/bin/chromium',args:['--no-sandbox']}));try{for(const width of [320]){
+const c=await b.newContext({viewport:{width,height:width===320?568:932},isMobile:true,hasTouch:true});
+let wallet={coins:2000,points:-250,earned:['existing-player-fixture'],spent:[],purchases:['seawheel'],equippedWheel:'seawheel',hints:{},lastDay:new Date().toISOString().slice(0,10),lastPopup:new Date().toISOString().slice(0,10),buTriviaLivesV1:{v:1,lives:5,nextRefillAt:0,wrongCount:0}};
+wallet[C.FIELD]=C.fresh(wallet);wallet=C.buy(wallet,'explorer');wallet=R.buy(wallet,'mastery').wallet;
+await c.addInitScript(({W,REC,T,wallet})=>{if(localStorage.getItem('stage5-fixture'))return;localStorage.setItem('stage5-fixture','1');for(const k of[W,REC])localStorage.setItem(k,JSON.stringify(wallet));localStorage.setItem(T,JSON.stringify({level:40,unlocked:45,coins:230,points:900,completed:Array.from({length:40},(_,i)=>i),claimedFreeHints:[40],paidWords:[],paidBonuses:[],claimedSparks:[],boardBible:[],sound:true,progress:null}));localStorage.setItem('stage5-unrelated','unchanged');},{W,REC,T,wallet});
+const p=await c.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));p.on('dialog',d=>d.accept());try{
+await c.route('**/word-trails-next-v1.js?*',async route=>{await new Promise(r=>setTimeout(r,1500));await route.continue()});await p.goto(ROOT,{waitUntil:'domcontentloaded'});await ready(p);await p.locator('#home-cross').tap();await p.waitForFunction(()=>document.getElementById('bu-wt-native-game')?.contentWindow?.document.querySelector('.points'));const f=p.frames().find(f=>f.url().includes('word-trails-next-v1.html'));console.log('BEFORE_CHILD_LOAD',ROOT,await f.evaluate(()=>({ready:document.readyState,points:document.getElementById('points').textContent})),await p.evaluate(()=>economy.coins));await f.waitForLoadState('load');console.log('AFTER_CHILD_LOAD',ROOT,await f.evaluate(()=>({ready:document.readyState,points:document.getElementById('points').textContent})),await p.evaluate(()=>economy.coins));await p.screenshot({path:'/tmp/stage5-wt-'+new URL(ROOT).port+'.png'});
+}finally{await c.close()}}}finally{await b.close()}}})().catch(e=>{console.error(e);process.exitCode=1});

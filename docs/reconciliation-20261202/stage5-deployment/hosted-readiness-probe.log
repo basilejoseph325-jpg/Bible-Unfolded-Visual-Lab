@@ -1,0 +1,2 @@
+BEFORE_CHILD_LOAD https://basilejoseph325-jpg.github.io/Story-Trails/index.html { ready: 'interactive', points: '60' } 1575
+AFTER_CHILD_LOAD https://basilejoseph325-jpg.github.io/Story-Trails/index.html { ready: 'complete', points: '1575' } 1575

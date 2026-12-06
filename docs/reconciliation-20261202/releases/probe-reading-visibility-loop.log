@@ -1,0 +1,10 @@
+PROBE_VISIBILITY_40 chromium 320 delayed 0
+PASS_READING_BACKUP_BROWSER chromium 320 real export/file-restore/reload, collections/wallet, old-v2 preservation, normal award/spend keep reader writable, stale Books guard
+PROBE_VISIBILITY_40 chromium 430 delayed 0
+PASS_READING_BACKUP_BROWSER chromium 430 real export/file-restore/reload, collections/wallet, old-v2 preservation, normal award/spend keep reader writable, stale Books guard
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+PROBE_CROSS_PROCESS_LAG webkit 320 9 {"target":"7","other":"8"}
+PROBE_VISIBILITY_40 webkit 320 delayed 1
+PASS_READING_BACKUP_BROWSER webkit 320 real export/file-restore/reload, collections/wallet, old-v2 preservation, normal award/spend keep reader writable, stale Books guard
+PROBE_VISIBILITY_40 webkit 430 delayed 0
+PASS_READING_BACKUP_BROWSER webkit 430 real export/file-restore/reload, collections/wallet, old-v2 preservation, normal award/spend keep reader writable, stale Books guard

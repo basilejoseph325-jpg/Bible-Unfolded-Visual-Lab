@@ -1,0 +1,10 @@
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+http://127.0.0.1:8176/index.html [
+  { text: 'E', x: 136, y: 324.84375, w: 50, h: 50 },
+  { text: 'R', x: 195.140625, y: 353.328125, w: 50, h: 50 },
+  { text: 'D', x: 209.75, y: 417.328125, w: 50, h: 50 },
+  { text: 'F', x: 168.8125, y: 468.65625, w: 50, h: 50 },
+  { text: 'M', x: 103.171875, y: 468.65625, w: 50, h: 50 },
+  { text: 'O', x: 62.234375, y: 417.328125, w: 50, h: 50 },
+  { text: 'E', x: 76.84375, y: 353.328125, w: 50, h: 50 }
+]

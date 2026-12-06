@@ -1,0 +1,138 @@
+{
+  "merge": "cd8c83ded288afed121ef9d3e68dda745858bdf2",
+  "root": "https://basilejoseph325-jpg.github.io/Story-Trails/",
+  "results": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 11732196,
+      "match": true,
+      "sha256": "489746b21e1e4bac810ab18750d78d749facaed9f73df39a89c22f88608fa892"
+    },
+    {
+      "path": "bu-platform-saves-v2.js",
+      "status": 200,
+      "bytes": 36465,
+      "match": true,
+      "sha256": "8a51cfa02485761a3bb5688895fd5cc39598b7df0a49ba235c7ce873e0b07c39"
+    },
+    {
+      "path": "live-reading-restore-guard-v1.js",
+      "status": 200,
+      "bytes": 2445,
+      "match": true,
+      "sha256": "1908fcb8d60d20b90c3ae1a9a52185d79cf4294d53aac4ae70a8b8619bc9b90f"
+    },
+    {
+      "path": "live-teaching-corrections-v1.js",
+      "status": 200,
+      "bytes": 4373,
+      "match": true,
+      "sha256": "021ae556b5aa39974ed9ad38e43e1cc4e340da2ec132e26493d155146f866a2a"
+    },
+    {
+      "path": "live-word-trails-economy-v1.js",
+      "status": 200,
+      "bytes": 2258,
+      "match": true,
+      "sha256": "20956ce3e6b7f0cabe262eb7d33eba183eca86b7659270bfc305597253c2ee60"
+    },
+    {
+      "path": "bu-platform-rewards-v1.js",
+      "status": 200,
+      "bytes": 4349,
+      "match": true,
+      "sha256": "dfc9ccba24f945786bd56b3affc84abe08c312f3790fa391d1ff899c7b8752b7"
+    },
+    {
+      "path": "journey-progress-caption.js",
+      "status": 200,
+      "bytes": 22274,
+      "match": true,
+      "sha256": "29502267930668bfad506a79cf165157c2b71bcb88e5aabb093c01f282d5db35"
+    },
+    {
+      "path": "word-trails-live-bootstrap-v1.js",
+      "status": 200,
+      "bytes": 6844,
+      "match": true,
+      "sha256": "080dde8185af030dad176dad848fdac0878ca85a3c2dd3491c0ba5a2293c5c85"
+    },
+    {
+      "path": "word-trails-native-shell-v1.js",
+      "status": 200,
+      "bytes": 8868,
+      "match": true,
+      "sha256": "49d6c62f59637ba949f57f0b70c2b0cabe68700204349266bab71d14a73dc4da"
+    },
+    {
+      "path": "experiments/word-trails-next-v1.html",
+      "status": 200,
+      "bytes": 9573,
+      "match": true,
+      "sha256": "78d5aad391c8b5043e5e5b02ae33d808938a491fd0961b48a9754b8fe17bb1c7"
+    },
+    {
+      "path": "experiments/word-trails-next-v1.js",
+      "status": 200,
+      "bytes": 53348,
+      "match": true,
+      "sha256": "7a4e8c3d2abe3d3a7b04a36d95670a01234801ea5b943ba788541e4c325386ef"
+    },
+    {
+      "path": "bible-book-guides/index.html",
+      "status": 200,
+      "bytes": 2277,
+      "match": true,
+      "sha256": "e6e403f4bcce60d9e1cc8190459aee63b6450f073cb3b3600a2e688b85c82b2a"
+    },
+    {
+      "path": "bible-book-guides/read.html",
+      "status": 200,
+      "bytes": 3173,
+      "match": true,
+      "sha256": "14aaa91768d861179c246c615e37d7a699342d0ddfa600ff12f5c10ba3a9e5c3"
+    },
+    {
+      "path": "bible_unfolded_core_part1.js",
+      "status": 200,
+      "bytes": 4434703,
+      "match": true,
+      "sha256": "7edb6b70f8067eac5f68a6b8e8a1902888c5714f39fc7502edae0500e05ba1df"
+    },
+    {
+      "path": "bible_unfolded_core_part2.js",
+      "status": 200,
+      "bytes": 4434926,
+      "match": true,
+      "sha256": "2562f73365c884b39974b2a661341465c76b7f37458ddd9773c632fb5424c3e7"
+    },
+    {
+      "path": "bible_unfolded_core_part3.js",
+      "status": 200,
+      "bytes": 4488010,
+      "match": true,
+      "sha256": "3bb4627e11052d16178769c04b1a1f6adbeca165fb2e1a125ad68f6b7841b41e"
+    },
+    {
+      "path": "bible_unfolded_core_part4.js",
+      "status": 200,
+      "bytes": 4434650,
+      "match": true,
+      "sha256": "7aab3b624cfeb1fe5d1da1bda615992c1e6ca7b6406d6a517fe46e30f7f1046a"
+    },
+    {
+      "path": "bible_unfolded_core_part5.js",
+      "status": 200,
+      "bytes": 4495382,
+      "match": true,
+      "sha256": "699b22ed201ea4df1656af8ce9f34da396dd3fccd553dcf9e38f6c939370f361"
+    },
+    {
+      "path": "plain-root",
+      "status": 200,
+      "bytes": 11732196,
+      "match": true
+    }
+  ]
+}

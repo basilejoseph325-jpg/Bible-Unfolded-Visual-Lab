@@ -1,0 +1,470 @@
+[
+  {
+    "environment": "test",
+    "path": "index.html",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/index.html",
+    "expected_sha256": "83a918e4476fc3099e6a471710d55f612f3ea34429ace990a59b5ab0cd9d3aa6",
+    "status": 200,
+    "published_sha256": "83a918e4476fc3099e6a471710d55f612f3ea34429ace990a59b5ab0cd9d3aa6",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "bible_unfolded_core_part1.js",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/bible_unfolded_core_part1.js",
+    "expected_sha256": "0dec483de41ce8077771fd4ef3b94f785b6898d1eae4d14bd6ee6908cc88c526",
+    "status": 200,
+    "published_sha256": "0dec483de41ce8077771fd4ef3b94f785b6898d1eae4d14bd6ee6908cc88c526",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "bible_unfolded_core_part2.js",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/bible_unfolded_core_part2.js",
+    "expected_sha256": "db3313aa26cfe2f57c583d4c1a7d62b77697e92226a078b1b55ea96e7071a9c2",
+    "status": 200,
+    "published_sha256": "db3313aa26cfe2f57c583d4c1a7d62b77697e92226a078b1b55ea96e7071a9c2",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "bible_unfolded_core_part3.js",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/bible_unfolded_core_part3.js",
+    "expected_sha256": "a6411bddf4bd0e5bc4f70fae129fe109706fa4404a60c3dcbd5f4085d3a41b4c",
+    "status": 200,
+    "published_sha256": "a6411bddf4bd0e5bc4f70fae129fe109706fa4404a60c3dcbd5f4085d3a41b4c",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "bible_unfolded_core_part4.js",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/bible_unfolded_core_part4.js",
+    "expected_sha256": "7aab3b624cfeb1fe5d1da1bda615992c1e6ca7b6406d6a517fe46e30f7f1046a",
+    "status": 200,
+    "published_sha256": "7aab3b624cfeb1fe5d1da1bda615992c1e6ca7b6406d6a517fe46e30f7f1046a",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "bible_unfolded_core_part5.js",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/bible_unfolded_core_part5.js",
+    "expected_sha256": "9d0615eabf4faedf985e2881b44a192e33578bd2733a2872ca11d0e44c8d387e",
+    "status": 200,
+    "published_sha256": "9d0615eabf4faedf985e2881b44a192e33578bd2733a2872ca11d0e44c8d387e",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "bu-platform-saves-v2.js",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/bu-platform-saves-v2.js",
+    "expected_sha256": "94b4aa284e79b979264fa612a53cd9aac6a9222f256ca902be4a457427d1eead",
+    "status": 200,
+    "published_sha256": "94b4aa284e79b979264fa612a53cd9aac6a9222f256ca902be4a457427d1eead",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "bu-platform-rewards-v1.js",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/bu-platform-rewards-v1.js",
+    "expected_sha256": "aceb1563d17a4c9e00b9380a796a466c2f2d1b215372debbd49e3dcaeefa77a6",
+    "status": 200,
+    "published_sha256": "aceb1563d17a4c9e00b9380a796a466c2f2d1b215372debbd49e3dcaeefa77a6",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "family-worship-gathering-v1.js",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/family-worship-gathering-v1.js",
+    "expected_sha256": "7117a1f51c6ee3851ce79cc2e7be31e12079e9a3c8494cff372c1c904cd9a2f6",
+    "status": 200,
+    "published_sha256": "7117a1f51c6ee3851ce79cc2e7be31e12079e9a3c8494cff372c1c904cd9a2f6",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "family-worship-gathering-v1.css",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/family-worship-gathering-v1.css",
+    "expected_sha256": "04153981d9a5618b366dbc977eba6f68c5044bdac20c8546a8aadb21641753af",
+    "status": 200,
+    "published_sha256": "04153981d9a5618b366dbc977eba6f68c5044bdac20c8546a8aadb21641753af",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "family-fresh-mix-native-relay-v1.js",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/family-fresh-mix-native-relay-v1.js",
+    "expected_sha256": "f9cb1357d3b87fe6ff5863cc7dc5156a6f8b093c41cb912e20c9eaafe2fb2e51",
+    "status": 200,
+    "published_sha256": "f9cb1357d3b87fe6ff5863cc7dc5156a6f8b093c41cb912e20c9eaafe2fb2e51",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "family-fresh-mix-native-v1.css",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/family-fresh-mix-native-v1.css",
+    "expected_sha256": "e931a69868f82728cfca196bce21dc83dd830487abb69b4b8a65a5a61907115d",
+    "status": 200,
+    "published_sha256": "e931a69868f82728cfca196bce21dc83dd830487abb69b4b8a65a5a61907115d",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "family-fresh-mix/friendship-prompts-v1.js",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/family-fresh-mix/friendship-prompts-v1.js",
+    "expected_sha256": "9bdeba408418b11446efd600f8a8bf2c502894b6c8232276561ebb521e4c9b1e",
+    "status": 200,
+    "published_sha256": "9bdeba408418b11446efd600f8a8bf2c502894b6c8232276561ebb521e4c9b1e",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "family-fresh-mix/friendship-activities-v1.js",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/family-fresh-mix/friendship-activities-v1.js",
+    "expected_sha256": "491bc3ad97445aa6e26d21ec6d4baf4a734b4e635fb2e933b710f1a4538148a7",
+    "status": 200,
+    "published_sha256": "491bc3ad97445aa6e26d21ec6d4baf4a734b4e635fb2e933b710f1a4538148a7",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "family-worship-picker-gallery-v3.js",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/family-worship-picker-gallery-v3.js",
+    "expected_sha256": "6b3dc2b6815b22887c903cc583179664f42910c4155d360cbb62c4ff5c81ff97",
+    "status": 200,
+    "published_sha256": "6b3dc2b6815b22887c903cc583179664f42910c4155d360cbb62c4ff5c81ff97",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "experiments/word-trails-next-v1.js",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/experiments/word-trails-next-v1.js",
+    "expected_sha256": "186f8c1ec13487c4e5e97a8fdf3b5597b9218b91c60fbd8c11b4de1c33092e1c",
+    "status": 200,
+    "published_sha256": "186f8c1ec13487c4e5e97a8fdf3b5597b9218b91c60fbd8c11b4de1c33092e1c",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "experiments/word-trails-levels-51-55-v1.js",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/experiments/word-trails-levels-51-55-v1.js",
+    "expected_sha256": "57790cd999a84db8cd4e714a4ac4f397960a5418bb67b1801c104666f2750f4f",
+    "status": 200,
+    "published_sha256": "57790cd999a84db8cd4e714a4ac4f397960a5418bb67b1801c104666f2750f4f",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "bible-book-guides/books-v3.js",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/bible-book-guides/books-v3.js",
+    "expected_sha256": "ae2a5e1f839de09ee6f84a9b931a02a0bee02ef615f8ff6823057d13a7130847",
+    "status": 200,
+    "published_sha256": "ae2a5e1f839de09ee6f84a9b931a02a0bee02ef615f8ff6823057d13a7130847",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "bible-book-guides/genesis-draft.json",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/bible-book-guides/genesis-draft.json",
+    "expected_sha256": "569cb69d58f42b71fcd52d36272a00680071c47e7223db8b3a9f7728ae9942c1",
+    "status": 200,
+    "published_sha256": "569cb69d58f42b71fcd52d36272a00680071c47e7223db8b3a9f7728ae9942c1",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "bible-book-guides/exodus-draft.json",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/bible-book-guides/exodus-draft.json",
+    "expected_sha256": "cc2f638d2690a546955789370198ccbc0f4999517c883ce2cb707adbe93b5767",
+    "status": 200,
+    "published_sha256": "cc2f638d2690a546955789370198ccbc0f4999517c883ce2cb707adbe93b5767",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "bible-book-guides/leviticus-draft.json",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/bible-book-guides/leviticus-draft.json",
+    "expected_sha256": "05539a016e7a74df5444f9846d945195e5031549b5ca913a2a101bf08ddd7c74",
+    "status": 200,
+    "published_sha256": "05539a016e7a74df5444f9846d945195e5031549b5ca913a2a101bf08ddd7c74",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "bible-book-guides/numbers-draft.json",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/bible-book-guides/numbers-draft.json",
+    "expected_sha256": "3d5e480b5ca2dc23585aec3f23b2368d926a9d35257efbddd8331d55f59f50b0",
+    "status": 200,
+    "published_sha256": "3d5e480b5ca2dc23585aec3f23b2368d926a9d35257efbddd8331d55f59f50b0",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "daily-discovery-insights-content-test-v1.js",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/daily-discovery-insights-content-test-v1.js",
+    "expected_sha256": "021c53a3779c14950fbc5e3bd43e3e4aa26d135b09efbbf75344e4db1107325f",
+    "status": 200,
+    "published_sha256": "021c53a3779c14950fbc5e3bd43e3e4aa26d135b09efbbf75344e4db1107325f",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "story-adventure-episode13-integration-test.js",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/story-adventure-episode13-integration-test.js",
+    "expected_sha256": "6cc52bf7b72d65eea3d25feb2691446cc8fc63f32b5ef447d654ae417c5a7ae9",
+    "status": 200,
+    "published_sha256": "6cc52bf7b72d65eea3d25feb2691446cc8fc63f32b5ef447d654ae417c5a7ae9",
+    "matches": true
+  },
+  {
+    "environment": "test",
+    "path": "story-adventure-episode14-integration-test.js",
+    "url": "https://basilejoseph325-jpg.github.io/Bible-Unfolded-Visual-Lab/story-adventure-episode14-integration-test.js",
+    "expected_sha256": "678a763820d056ea9274174cd4c0734b17753a4846f28af2553430e3d924c0fb",
+    "status": 200,
+    "published_sha256": "678a763820d056ea9274174cd4c0734b17753a4846f28af2553430e3d924c0fb",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "index.html",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/index.html",
+    "expected_sha256": "daa3018bbaee9789785efead872cef61879b3fa11a72e9b4cf3b6b2932a5a231",
+    "status": 200,
+    "published_sha256": "daa3018bbaee9789785efead872cef61879b3fa11a72e9b4cf3b6b2932a5a231",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "bible_unfolded_core_part1.js",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/bible_unfolded_core_part1.js",
+    "expected_sha256": "7edb6b70f8067eac5f68a6b8e8a1902888c5714f39fc7502edae0500e05ba1df",
+    "status": 200,
+    "published_sha256": "7edb6b70f8067eac5f68a6b8e8a1902888c5714f39fc7502edae0500e05ba1df",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "bible_unfolded_core_part2.js",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/bible_unfolded_core_part2.js",
+    "expected_sha256": "2562f73365c884b39974b2a661341465c76b7f37458ddd9773c632fb5424c3e7",
+    "status": 200,
+    "published_sha256": "2562f73365c884b39974b2a661341465c76b7f37458ddd9773c632fb5424c3e7",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "bible_unfolded_core_part3.js",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/bible_unfolded_core_part3.js",
+    "expected_sha256": "3bb4627e11052d16178769c04b1a1f6adbeca165fb2e1a125ad68f6b7841b41e",
+    "status": 200,
+    "published_sha256": "3bb4627e11052d16178769c04b1a1f6adbeca165fb2e1a125ad68f6b7841b41e",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "bible_unfolded_core_part4.js",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/bible_unfolded_core_part4.js",
+    "expected_sha256": "7aab3b624cfeb1fe5d1da1bda615992c1e6ca7b6406d6a517fe46e30f7f1046a",
+    "status": 200,
+    "published_sha256": "7aab3b624cfeb1fe5d1da1bda615992c1e6ca7b6406d6a517fe46e30f7f1046a",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "bible_unfolded_core_part5.js",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/bible_unfolded_core_part5.js",
+    "expected_sha256": "699b22ed201ea4df1656af8ce9f34da396dd3fccd553dcf9e38f6c939370f361",
+    "status": 200,
+    "published_sha256": "699b22ed201ea4df1656af8ce9f34da396dd3fccd553dcf9e38f6c939370f361",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "bu-platform-saves-v2.js",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/bu-platform-saves-v2.js",
+    "expected_sha256": "a81514524d01bea91b4f05e6bf004ccb8229cbbdce23cc8f78b7cd08eae56a0e",
+    "status": 200,
+    "published_sha256": "a81514524d01bea91b4f05e6bf004ccb8229cbbdce23cc8f78b7cd08eae56a0e",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "bu-platform-rewards-v1.js",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/bu-platform-rewards-v1.js",
+    "expected_sha256": "dfc9ccba24f945786bd56b3affc84abe08c312f3790fa391d1ff899c7b8752b7",
+    "status": 200,
+    "published_sha256": "dfc9ccba24f945786bd56b3affc84abe08c312f3790fa391d1ff899c7b8752b7",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "family-worship-gathering-v1.js",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/family-worship-gathering-v1.js",
+    "expected_sha256": "f8be01cb371b791f296f5f749781ddbb2aac2610c52108f1a28c750678872445",
+    "status": 200,
+    "published_sha256": "f8be01cb371b791f296f5f749781ddbb2aac2610c52108f1a28c750678872445",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "family-worship-gathering-v1.css",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/family-worship-gathering-v1.css",
+    "expected_sha256": "04153981d9a5618b366dbc977eba6f68c5044bdac20c8546a8aadb21641753af",
+    "status": 200,
+    "published_sha256": "04153981d9a5618b366dbc977eba6f68c5044bdac20c8546a8aadb21641753af",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "family-fresh-mix-native-relay-v1.js",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/family-fresh-mix-native-relay-v1.js",
+    "expected_sha256": "f9cb1357d3b87fe6ff5863cc7dc5156a6f8b093c41cb912e20c9eaafe2fb2e51",
+    "status": 200,
+    "published_sha256": "f9cb1357d3b87fe6ff5863cc7dc5156a6f8b093c41cb912e20c9eaafe2fb2e51",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "family-fresh-mix-native-v1.css",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/family-fresh-mix-native-v1.css",
+    "expected_sha256": "e931a69868f82728cfca196bce21dc83dd830487abb69b4b8a65a5a61907115d",
+    "status": 200,
+    "published_sha256": "e931a69868f82728cfca196bce21dc83dd830487abb69b4b8a65a5a61907115d",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "family-fresh-mix/friendship-prompts-v1.js",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/family-fresh-mix/friendship-prompts-v1.js",
+    "expected_sha256": "9bdeba408418b11446efd600f8a8bf2c502894b6c8232276561ebb521e4c9b1e",
+    "status": 200,
+    "published_sha256": "9bdeba408418b11446efd600f8a8bf2c502894b6c8232276561ebb521e4c9b1e",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "family-fresh-mix/friendship-activities-v1.js",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/family-fresh-mix/friendship-activities-v1.js",
+    "expected_sha256": "491bc3ad97445aa6e26d21ec6d4baf4a734b4e635fb2e933b710f1a4538148a7",
+    "status": 200,
+    "published_sha256": "491bc3ad97445aa6e26d21ec6d4baf4a734b4e635fb2e933b710f1a4538148a7",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "family-worship-picker-gallery-v3.js",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/family-worship-picker-gallery-v3.js",
+    "expected_sha256": "6b3dc2b6815b22887c903cc583179664f42910c4155d360cbb62c4ff5c81ff97",
+    "status": 200,
+    "published_sha256": "6b3dc2b6815b22887c903cc583179664f42910c4155d360cbb62c4ff5c81ff97",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "experiments/word-trails-next-v1.js",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/experiments/word-trails-next-v1.js",
+    "expected_sha256": "8ca9529a2b2adb44d12aa397a9739152a7f6723aecfe24d086378b2d620cc256",
+    "status": 200,
+    "published_sha256": "8ca9529a2b2adb44d12aa397a9739152a7f6723aecfe24d086378b2d620cc256",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "experiments/word-trails-levels-51-55-v1.js",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/experiments/word-trails-levels-51-55-v1.js",
+    "expected_sha256": "57790cd999a84db8cd4e714a4ac4f397960a5418bb67b1801c104666f2750f4f",
+    "status": 200,
+    "published_sha256": "57790cd999a84db8cd4e714a4ac4f397960a5418bb67b1801c104666f2750f4f",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "bible-book-guides/books-v3.js",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/bible-book-guides/books-v3.js",
+    "expected_sha256": "3578899859ed68d227f5c45ba2f58a0daab5e43cb51edad4672dfb34766a695f",
+    "status": 200,
+    "published_sha256": "3578899859ed68d227f5c45ba2f58a0daab5e43cb51edad4672dfb34766a695f",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "bible-book-guides/genesis-draft.json",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/bible-book-guides/genesis-draft.json",
+    "expected_sha256": "42b39ec5f6da9d8176c81b7ca249118b2be43fceba7dc40c7adc5d3ea057fb82",
+    "status": 200,
+    "published_sha256": "42b39ec5f6da9d8176c81b7ca249118b2be43fceba7dc40c7adc5d3ea057fb82",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "bible-book-guides/exodus-draft.json",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/bible-book-guides/exodus-draft.json",
+    "expected_sha256": "51875088c71217df68483c2429d22bca58335ee2fd1198a91816492313ee9cf6",
+    "status": 200,
+    "published_sha256": "51875088c71217df68483c2429d22bca58335ee2fd1198a91816492313ee9cf6",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "bible-book-guides/leviticus-draft.json",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/bible-book-guides/leviticus-draft.json",
+    "expected_sha256": "ace7d58be709d251f0adfac970c94313b9b59a5ae4e34d1ee0078fb9c4307c76",
+    "status": 200,
+    "published_sha256": "ace7d58be709d251f0adfac970c94313b9b59a5ae4e34d1ee0078fb9c4307c76",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "bible-book-guides/numbers-draft.json",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/bible-book-guides/numbers-draft.json",
+    "expected_sha256": "74d1eea82e1180fc52c584ac39e4c93d7212a63de52ed2928d0daeaa23fb0234",
+    "status": 200,
+    "published_sha256": "74d1eea82e1180fc52c584ac39e4c93d7212a63de52ed2928d0daeaa23fb0234",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "daily-discovery-insights-content-v1.js",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/daily-discovery-insights-content-v1.js",
+    "expected_sha256": "ff3fe374e1dbe9c93ea15d726f8548289c6ea08ba501aeda13a4bb45d9ccd6f6",
+    "status": 200,
+    "published_sha256": "ff3fe374e1dbe9c93ea15d726f8548289c6ea08ba501aeda13a4bb45d9ccd6f6",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "story-adventure-episode13-release.js",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/story-adventure-episode13-release.js",
+    "expected_sha256": "f651d7bab3860514e480d426c6afc96f10b73b525a5800245c00bc991822b065",
+    "status": 200,
+    "published_sha256": "f651d7bab3860514e480d426c6afc96f10b73b525a5800245c00bc991822b065",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "story-adventure-episode14-release.js",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/story-adventure-episode14-release.js",
+    "expected_sha256": "0a5cb13dbf7301df7607c46cd25d6591f6bc2905f472d95de2d7fe11668785ca",
+    "status": 200,
+    "published_sha256": "0a5cb13dbf7301df7607c46cd25d6591f6bc2905f472d95de2d7fe11668785ca",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "live-shared-wallet-v1.js",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/live-shared-wallet-v1.js",
+    "expected_sha256": "627bc8bff7fdc9434f0132c0695df753e8baf75f9a9bb0a6072c9cc9ca4bcc70",
+    "status": 200,
+    "published_sha256": "627bc8bff7fdc9434f0132c0695df753e8baf75f9a9bb0a6072c9cc9ca4bcc70",
+    "matches": true
+  },
+  {
+    "environment": "live",
+    "path": "live-word-trails-economy-v1.js",
+    "url": "https://basilejoseph325-jpg.github.io/Story-Trails/live-word-trails-economy-v1.js",
+    "expected_sha256": "20956ce3e6b7f0cabe262eb7d33eba183eca86b7659270bfc305597253c2ee60",
+    "status": 200,
+    "published_sha256": "20956ce3e6b7f0cabe262eb7d33eba183eca86b7659270bfc305597253c2ee60",
+    "matches": true
+  }
+]

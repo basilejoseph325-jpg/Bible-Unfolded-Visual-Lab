@@ -1,0 +1,2 @@
+PASS_LIVE_FAMILY_SCOPE 500 existing files byte-identical; 23 scoped paths; 47 existing assets; approved sources and LIVE host retained
+PASS_RELIABLE_RESTORE_MODEL 33 cases; syntax 238 inline scripts; 443 baseline files (shared-wallet scope checked separately when enabled)

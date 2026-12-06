@@ -1,0 +1,27 @@
+PASS_ECONOMY_CONTRACT initialization never imports/grants currency or old free stock
+PASS_ECONOMY_CONTRACT atomic purchase fifty
+PASS_ECONOMY_CONTRACT atomic purchase shield
+PASS_ECONOMY_CONTRACT atomic purchase letter
+PASS_ECONOMY_CONTRACT atomic purchase explorer
+PASS_ECONOMY_CONTRACT atomic purchase scholar
+PASS_ECONOMY_CONTRACT low balance and full stock reject without modifying input
+PASS_ECONOMY_CONTRACT five genuinely new receipts grant once; no old receipts count
+PASS_ECONOMY_CONTRACT revealed answers, duplicate receipts and purchase markers never mint gifts
+PASS_ECONOMY_CONTRACT lens survives serialization/restart and cannot consume twice
+PASS_ECONOMY_CONTRACT Lens coordinates owned letters with native help without changing coins or contextual-only chapters
+PASS_ECONOMY_CONTRACT 50/50 ownership survives reload without a second debit
+PASS_ECONOMY_CONTRACT shield consumes on a genuinely new protected choice only
+PASS_ECONOMY_CONTRACT valid serialized metadata roundtrip preserves all native state
+PASS_ECONOMY_CONTRACT reject damaged negative
+PASS_ECONOMY_CONTRACT reject damaged infinite
+PASS_ECONOMY_CONTRACT reject damaged fraction
+PASS_ECONOMY_CONTRACT reject damaged overflow
+PASS_ECONOMY_CONTRACT reject damaged unknown
+PASS_ECONOMY_CONTRACT reject damaged cursor
+PASS_ECONOMY_CONTRACT reject damaged duplicate
+PASS_ECONOMY_CONTRACT reject damaged foreign
+PASS_ECONOMY_CONTRACT reject damaged extra
+PASS_ECONOMY_CONTRACT reject damaged badEffect
+PASS_ECONOMY_CONTRACT reject damaged giftMismatch
+PASS_ECONOMY_CONTRACT native question identity matches established Trivia algorithm
+PASS_STAGE4_ECONOMY_MODEL 26

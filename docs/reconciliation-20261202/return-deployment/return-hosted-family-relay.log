@@ -1,0 +1,50 @@
+Open chromium 320
+Relay case chromium 320 2 10
+Relay case chromium 320 2 20
+Relay case chromium 320 2 30
+Relay case chromium 320 2 45
+Relay case chromium 320 2 60
+Relay case chromium 320 6 10
+Relay case chromium 320 6 20
+Relay case chromium 320 6 30
+Relay case chromium 320 6 45
+Relay case chromium 320 6 60
+PASS native Relay chromium 320 2/6 players × all durations, scoring, clues, reload, rotation, card and wallet isolation
+Open chromium 430
+Relay case chromium 430 2 10
+Relay case chromium 430 2 20
+Relay case chromium 430 2 30
+Relay case chromium 430 2 45
+Relay case chromium 430 2 60
+Relay case chromium 430 6 10
+Relay case chromium 430 6 20
+Relay case chromium 430 6 30
+Relay case chromium 430 6 45
+Relay case chromium 430 6 60
+PASS native Relay chromium 430 2/6 players × all durations, scoring, clues, reload, rotation, card and wallet isolation
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+Open webkit 320
+Relay case webkit 320 2 10
+Relay case webkit 320 2 20
+Relay case webkit 320 2 30
+Relay case webkit 320 2 45
+Relay case webkit 320 2 60
+Relay case webkit 320 6 10
+Relay case webkit 320 6 20
+Relay case webkit 320 6 30
+Relay case webkit 320 6 45
+Relay case webkit 320 6 60
+PASS native Relay webkit 320 2/6 players × all durations, scoring, clues, reload, rotation, card and wallet isolation
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+Open webkit 430
+Relay case webkit 430 2 10
+Relay case webkit 430 2 20
+Relay case webkit 430 2 30
+Relay case webkit 430 2 45
+Relay case webkit 430 2 60
+Relay case webkit 430 6 10
+Relay case webkit 430 6 20
+Relay case webkit 430 6 30
+Relay case webkit 430 6 45
+Relay case webkit 430 6 60
+PASS native Relay webkit 430 2/6 players × all durations, scoring, clues, reload, rotation, card and wallet isolation

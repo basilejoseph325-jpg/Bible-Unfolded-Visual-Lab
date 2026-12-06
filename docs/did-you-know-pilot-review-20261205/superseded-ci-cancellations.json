@@ -1,0 +1,51 @@
+[
+  {
+    "id": 47586443763,
+    "head_sha": "fe7bae1d7f8987c2957ba99f128c706f3fdd6cb8",
+    "name": "Native Fresh Mix Clue Relay",
+    "result": 0,
+    "output": "\u2713 Request to cancel workflow 47586443763 submitted.\n"
+  },
+  {
+    "id": 47586443750,
+    "head_sha": "fe7bae1d7f8987c2957ba99f128c706f3fdd6cb8",
+    "name": "Did You Know five-note TEST candidate (no publication)",
+    "result": 0,
+    "output": "\u2713 Request to cancel workflow 47586443750 submitted.\n"
+  },
+  {
+    "id": 47586443755,
+    "head_sha": "fe7bae1d7f8987c2957ba99f128c706f3fdd6cb8",
+    "name": "Fresh Mix Strengthening Friendships",
+    "result": 0,
+    "output": "\u2713 Request to cancel workflow 47586443755 submitted.\n"
+  },
+  {
+    "id": 47586143398,
+    "head_sha": "cbfd665a45a51ca6781754c8f2e551402b596972",
+    "name": "Native Fresh Mix Clue Relay",
+    "result": 0,
+    "output": "\u2713 Request to cancel workflow 47586143398 submitted.\n"
+  },
+  {
+    "id": 47586143441,
+    "head_sha": "cbfd665a45a51ca6781754c8f2e551402b596972",
+    "name": "Fresh Mix Strengthening Friendships",
+    "result": 0,
+    "output": "\u2713 Request to cancel workflow 47586143441 submitted.\n"
+  },
+  {
+    "id": 47585869379,
+    "head_sha": "34d5495aa788dfc9a3f44a22485ac42522bd7515",
+    "name": "Fresh Mix Strengthening Friendships",
+    "result": 0,
+    "output": "\u2713 Request to cancel workflow 47585869379 submitted.\n"
+  },
+  {
+    "id": 47585869375,
+    "head_sha": "34d5495aa788dfc9a3f44a22485ac42522bd7515",
+    "name": "Native Fresh Mix Clue Relay",
+    "result": 0,
+    "output": "\u2713 Request to cancel workflow 47585869375 submitted.\n"
+  }
+]

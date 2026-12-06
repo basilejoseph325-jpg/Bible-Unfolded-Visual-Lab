@@ -1,0 +1,47 @@
+LEVEL_BEGIN chromium 320 51
+PASS_LIVE_55_LEVEL {"engine":"chromium","width":320,"level":51,"balance":776,"touchTaps":true,"swipe":"CDP touch","hints":2,"reloadResume":true,"hidden":2,"bonus":3}
+LEVEL_BEGIN chromium 320 52
+PASS_LIVE_55_LEVEL {"engine":"chromium","width":320,"level":52,"balance":768,"touchTaps":true,"swipe":"CDP touch","hints":2,"reloadResume":true,"hidden":2,"bonus":3}
+LEVEL_BEGIN chromium 320 53
+PASS_LIVE_55_LEVEL {"engine":"chromium","width":320,"level":53,"balance":760,"touchTaps":true,"swipe":"CDP touch","hints":2,"reloadResume":true,"hidden":2,"bonus":3}
+LEVEL_BEGIN chromium 320 54
+PASS_LIVE_55_LEVEL {"engine":"chromium","width":320,"level":54,"balance":752,"touchTaps":true,"swipe":"CDP touch","hints":2,"reloadResume":true,"hidden":2,"bonus":3}
+LEVEL_BEGIN chromium 320 55
+PASS_LIVE_55_LEVEL {"engine":"chromium","width":320,"level":55,"balance":747,"touchTaps":true,"swipe":"CDP touch","hints":2,"reloadResume":true,"hidden":2,"bonus":3}
+PASS_LIVE_55_COMPLETE_RESTORE_REPLAY chromium 320 all55, negative native Points, owned wheel, Story/TEST, no duplicate awards, zero page errors
+LEVEL_BEGIN chromium 430 51
+PASS_LIVE_55_LEVEL {"engine":"chromium","width":430,"level":51,"balance":776,"touchTaps":true,"swipe":"CDP touch","hints":2,"reloadResume":true,"hidden":2,"bonus":3}
+LEVEL_BEGIN chromium 430 52
+PASS_LIVE_55_LEVEL {"engine":"chromium","width":430,"level":52,"balance":768,"touchTaps":true,"swipe":"CDP touch","hints":2,"reloadResume":true,"hidden":2,"bonus":3}
+LEVEL_BEGIN chromium 430 53
+PASS_LIVE_55_LEVEL {"engine":"chromium","width":430,"level":53,"balance":760,"touchTaps":true,"swipe":"CDP touch","hints":2,"reloadResume":true,"hidden":2,"bonus":3}
+LEVEL_BEGIN chromium 430 54
+PASS_LIVE_55_LEVEL {"engine":"chromium","width":430,"level":54,"balance":752,"touchTaps":true,"swipe":"CDP touch","hints":2,"reloadResume":true,"hidden":2,"bonus":3}
+LEVEL_BEGIN chromium 430 55
+PASS_LIVE_55_LEVEL {"engine":"chromium","width":430,"level":55,"balance":747,"touchTaps":true,"swipe":"CDP touch","hints":2,"reloadResume":true,"hidden":2,"bonus":3}
+PASS_LIVE_55_COMPLETE_RESTORE_REPLAY chromium 430 all55, negative native Points, owned wheel, Story/TEST, no duplicate awards, zero page errors
+PASS_LIVE_55_OLD50_V2 chromium completed50 unlocks51; old ledger and balance unchanged after restore
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+LEVEL_BEGIN webkit 320 51
+PASS_LIVE_55_LEVEL {"engine":"webkit","width":320,"level":51,"balance":776,"touchTaps":true,"swipe":"mouse pointer drag","hints":2,"reloadResume":true,"hidden":2,"bonus":3}
+LEVEL_BEGIN webkit 320 52
+PASS_LIVE_55_LEVEL {"engine":"webkit","width":320,"level":52,"balance":768,"touchTaps":true,"swipe":"mouse pointer drag","hints":2,"reloadResume":true,"hidden":2,"bonus":3}
+LEVEL_BEGIN webkit 320 53
+PASS_LIVE_55_LEVEL {"engine":"webkit","width":320,"level":53,"balance":760,"touchTaps":true,"swipe":"mouse pointer drag","hints":2,"reloadResume":true,"hidden":2,"bonus":3}
+LEVEL_BEGIN webkit 320 54
+PASS_LIVE_55_LEVEL {"engine":"webkit","width":320,"level":54,"balance":752,"touchTaps":true,"swipe":"mouse pointer drag","hints":2,"reloadResume":true,"hidden":2,"bonus":3}
+LEVEL_BEGIN webkit 320 55
+PASS_LIVE_55_LEVEL {"engine":"webkit","width":320,"level":55,"balance":747,"touchTaps":true,"swipe":"mouse pointer drag","hints":2,"reloadResume":true,"hidden":2,"bonus":3}
+PASS_LIVE_55_COMPLETE_RESTORE_REPLAY webkit 320 all55, negative native Points, owned wheel, Story/TEST, no duplicate awards, zero page errors
+LEVEL_BEGIN webkit 430 51
+PASS_LIVE_55_LEVEL {"engine":"webkit","width":430,"level":51,"balance":776,"touchTaps":true,"swipe":"mouse pointer drag","hints":2,"reloadResume":true,"hidden":2,"bonus":3}
+LEVEL_BEGIN webkit 430 52
+PASS_LIVE_55_LEVEL {"engine":"webkit","width":430,"level":52,"balance":768,"touchTaps":true,"swipe":"mouse pointer drag","hints":2,"reloadResume":true,"hidden":2,"bonus":3}
+LEVEL_BEGIN webkit 430 53
+PASS_LIVE_55_LEVEL {"engine":"webkit","width":430,"level":53,"balance":760,"touchTaps":true,"swipe":"mouse pointer drag","hints":2,"reloadResume":true,"hidden":2,"bonus":3}
+LEVEL_BEGIN webkit 430 54
+PASS_LIVE_55_LEVEL {"engine":"webkit","width":430,"level":54,"balance":752,"touchTaps":true,"swipe":"mouse pointer drag","hints":2,"reloadResume":true,"hidden":2,"bonus":3}
+LEVEL_BEGIN webkit 430 55
+PASS_LIVE_55_LEVEL {"engine":"webkit","width":430,"level":55,"balance":747,"touchTaps":true,"swipe":"mouse pointer drag","hints":2,"reloadResume":true,"hidden":2,"bonus":3}
+PASS_LIVE_55_COMPLETE_RESTORE_REPLAY webkit 430 all55, negative native Points, owned wheel, Story/TEST, no duplicate awards, zero page errors
+PASS_LIVE_55_OLD50_V2 webkit completed50 unlocks51; old ledger and balance unchanged after restore

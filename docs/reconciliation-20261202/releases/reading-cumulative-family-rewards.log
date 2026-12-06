@@ -1,0 +1,6 @@
+PASS mixed native release chromium 320 phase transitions, reward once/replay, private full restore, existing progress/settings, refresh
+PASS mixed native release chromium 430 phase transitions, reward once/replay, private full restore, existing progress/settings, refresh
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+PASS mixed native release webkit 320 phase transitions, reward once/replay, private full restore, existing progress/settings, refresh
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+PASS mixed native release webkit 430 phase transitions, reward once/replay, private full restore, existing progress/settings, refresh

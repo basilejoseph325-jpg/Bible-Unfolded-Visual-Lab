@@ -1,0 +1,21 @@
+{
+  "state": "predeployment-only",
+  "sha": "ef13281d536d7e96fe380035100a80a08701c13f",
+  "files": [
+    {
+      "url": "/",
+      "matches": true,
+      "sha256": "ca79a0da59af4b1cc769b70f7697f17c3a0ec3532ca997c01d6a23dd34a527a0"
+    },
+    {
+      "url": "index.html",
+      "matches": true,
+      "sha256": "ca79a0da59af4b1cc769b70f7697f17c3a0ec3532ca997c01d6a23dd34a527a0"
+    },
+    {
+      "url": "journey-progress-caption.js?v=live-story-stage3-20261204-v1",
+      "matches": true,
+      "sha256": "4c641a8ad2d5b9cf4ad5a12e9b15e611286ef9fdf109d7cc3f4c1ee7c59c2b71"
+    }
+  ]
+}

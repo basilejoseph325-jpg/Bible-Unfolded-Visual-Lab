@@ -1,0 +1,3 @@
+PASS_RESTORE_RESILIENCE chromium cross-tab reload; parent/Word Trails iframe stale-write freeze; silent-save failure alert; unavailable-module fail closed
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+PASS_RESTORE_RESILIENCE webkit cross-tab reload; parent/Word Trails iframe stale-write freeze; silent-save failure alert; unavailable-module fail closed

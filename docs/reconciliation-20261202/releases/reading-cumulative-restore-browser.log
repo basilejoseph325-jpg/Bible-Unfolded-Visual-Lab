@@ -1,0 +1,5 @@
+PASS_RESTORE_BROWSER chromium 320 v2 export/file restore, v1, invalid file, legacy quarantine, interruption/reload, wallet/Story/Trail persistence, Settings layout
+PASS_RESTORE_BROWSER chromium 430 v2 export/file restore, v1, invalid file, legacy quarantine, interruption/reload, wallet/Story/Trail persistence, Settings layout
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+PASS_RESTORE_BROWSER webkit 320 v2 export/file restore, v1, invalid file, legacy quarantine, interruption/reload, wallet/Story/Trail persistence, Settings layout
+PASS_RESTORE_BROWSER webkit 430 v2 export/file restore, v1, invalid file, legacy quarantine, interruption/reload, wallet/Story/Trail persistence, Settings layout

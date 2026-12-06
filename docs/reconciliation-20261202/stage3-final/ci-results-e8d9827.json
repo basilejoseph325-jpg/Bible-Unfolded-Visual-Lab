@@ -1,0 +1,268 @@
+{
+  "candidate": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+  "total": 26,
+  "passed": 26,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "mobile (webkit, setup)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907891049,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668188/job/144907891049",
+      "started_at": "2026-12-04T08:00:39Z",
+      "completed_at": "2026-12-04T08:01:59Z"
+    },
+    {
+      "name": "mobile (webkit, relay)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907891024,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668188/job/144907891024",
+      "started_at": "2026-12-04T08:00:18Z",
+      "completed_at": "2026-12-04T08:03:11Z"
+    },
+    {
+      "name": "mobile (webkit, rewards)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907890957,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668188/job/144907890957",
+      "started_at": "2026-12-04T08:00:49Z",
+      "completed_at": "2026-12-04T08:02:53Z"
+    },
+    {
+      "name": "mobile (chromium, continuity)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907890955,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668188/job/144907890955",
+      "started_at": "2026-12-04T08:00:02Z",
+      "completed_at": "2026-12-04T08:01:00Z"
+    },
+    {
+      "name": "mobile (chromium, rewards)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907890900,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668188/job/144907890900",
+      "started_at": "2026-12-04T07:59:56Z",
+      "completed_at": "2026-12-04T08:01:19Z"
+    },
+    {
+      "name": "mobile (webkit, continuity)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907890892,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668188/job/144907890892",
+      "started_at": "2026-12-04T08:00:15Z",
+      "completed_at": "2026-12-04T08:01:55Z"
+    },
+    {
+      "name": "mobile (chromium, setup)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907890870,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668188/job/144907890870",
+      "started_at": "2026-12-04T07:59:40Z",
+      "completed_at": "2026-12-04T08:01:16Z"
+    },
+    {
+      "name": "mobile (chromium, relay)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907890855,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668188/job/144907890855",
+      "started_at": "2026-12-04T07:59:35Z",
+      "completed_at": "2026-12-04T08:01:40Z"
+    },
+    {
+      "name": "mobile (chromium, social)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907890818,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668188/job/144907890818",
+      "started_at": "2026-12-04T07:59:35Z",
+      "completed_at": "2026-12-04T08:00:54Z"
+    },
+    {
+      "name": "mobile (webkit, social)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907890804,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668188/job/144907890804",
+      "started_at": "2026-12-04T07:59:35Z",
+      "completed_at": "2026-12-04T08:01:57Z"
+    },
+    {
+      "name": "browsers (chromium)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907890381,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668182/job/144907890381",
+      "started_at": "2026-12-04T07:59:34Z",
+      "completed_at": "2026-12-04T08:00:46Z"
+    },
+    {
+      "name": "browsers (webkit)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907890360,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668182/job/144907890360",
+      "started_at": "2026-12-04T07:59:35Z",
+      "completed_at": "2026-12-04T08:02:01Z"
+    },
+    {
+      "name": "preservation",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907890337,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668188/job/144907890337",
+      "started_at": "2026-12-04T07:59:34Z",
+      "completed_at": "2026-12-04T07:59:59Z"
+    },
+    {
+      "name": "family-menu-relay",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907890219,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668178/job/144907890219",
+      "started_at": "2026-12-04T07:59:35Z",
+      "completed_at": "2026-12-04T08:00:15Z"
+    },
+    {
+      "name": "chapter-candidate-compatibility",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907890168,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668151/job/144907890168",
+      "started_at": "2026-12-04T07:59:35Z",
+      "completed_at": "2026-12-04T08:03:37Z"
+    },
+    {
+      "name": "story (chromium)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907890128,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668144/job/144907890128",
+      "started_at": "2026-12-04T07:59:34Z",
+      "completed_at": "2026-12-04T08:03:21Z"
+    },
+    {
+      "name": "native-story (webkit)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907890078,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668217/job/144907890078",
+      "started_at": "2026-12-04T07:59:35Z",
+      "completed_at": "2026-12-04T08:04:58Z"
+    },
+    {
+      "name": "native-story (chromium)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907890039,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668217/job/144907890039",
+      "started_at": "2026-12-04T07:59:34Z",
+      "completed_at": "2026-12-04T08:03:01Z"
+    },
+    {
+      "name": "complete-story-regression",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907890029,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668217/job/144907890029",
+      "started_at": "2026-12-04T07:59:34Z",
+      "completed_at": "2026-12-04T08:03:56Z"
+    },
+    {
+      "name": "contracts",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907889853,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668182/job/144907889853",
+      "started_at": "2026-12-04T07:59:34Z",
+      "completed_at": "2026-12-04T07:59:54Z"
+    },
+    {
+      "name": "story (webkit)",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907889681,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668144/job/144907889681",
+      "started_at": "2026-12-04T07:59:35Z",
+      "completed_at": "2026-12-04T08:04:33Z"
+    },
+    {
+      "name": "approved-source",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907889676,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668217/job/144907889676",
+      "started_at": "2026-12-04T07:59:35Z",
+      "completed_at": "2026-12-04T08:00:12Z"
+    },
+    {
+      "name": "safety",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907889656,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668151/job/144907889656",
+      "started_at": "2026-12-04T07:59:35Z",
+      "completed_at": "2026-12-04T08:01:57Z"
+    },
+    {
+      "name": "selective-word-trails",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907889557,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668152/job/144907889557",
+      "started_at": "2026-12-04T07:59:35Z",
+      "completed_at": "2026-12-04T08:00:47Z"
+    },
+    {
+      "name": "selective-live-story",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907889453,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668201/job/144907889453",
+      "started_at": "2026-12-04T07:59:34Z",
+      "completed_at": "2026-12-04T08:00:37Z"
+    },
+    {
+      "name": "candidate",
+      "status": "completed",
+      "conclusion": "success",
+      "id": 144907889388,
+      "head_sha": "e8d98273c5a8df1eb0051f0c19a7143b3f2cf85f",
+      "details_url": "https://github.com/basilejoseph325-jpg/Story-Trails/actions/runs/47293668191/job/144907889388",
+      "started_at": "2026-12-04T07:59:34Z",
+      "completed_at": "2026-12-04T08:02:07Z"
+    }
+  ]
+}

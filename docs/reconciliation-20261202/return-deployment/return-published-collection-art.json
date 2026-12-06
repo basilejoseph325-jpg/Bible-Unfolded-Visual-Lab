@@ -1,0 +1,47 @@
+{
+  "sha": "ef13281d536d7e96fe380035100a80a08701c13f",
+  "checks": [
+    {
+      "path": "bible-book-art/08_ruth.webp",
+      "status": 200,
+      "matches": true,
+      "sha256": "ebce0c32460128c8f8d9c4e6e86a612c66520a7e131c236fc5013c188aa7bb0b"
+    },
+    {
+      "path": "bible-book-art/27_daniel.webp",
+      "status": 200,
+      "matches": true,
+      "sha256": "c43b9d97ee5cc245c74f01b3755790ccd7d571f1e4f841e125f30acc295e7fe0"
+    },
+    {
+      "path": "bible-book-art/17_esther.webp",
+      "status": 200,
+      "matches": true,
+      "sha256": "bd6ff477ab4948f79c8fbd70bae17140a602593ebd477adc585f326d42546fc1"
+    },
+    {
+      "path": "bible-book-art/54_1_timothy.webp",
+      "status": 200,
+      "matches": true,
+      "sha256": "b7897c38f2769c6e8d5bcb532df463ed2ab1ec25dc096fd9acc87fdec57333e8"
+    },
+    {
+      "path": "bible-book-art/20_proverbs.webp",
+      "status": 200,
+      "matches": true,
+      "sha256": "3e0fec3bbe8d2528a22850c4c1f96a449da1128772e1e1f63b9fe2b56fb81ba1"
+    },
+    {
+      "path": "journey-art/04_judges_kings.webp",
+      "status": 200,
+      "matches": true,
+      "sha256": "ed58462801df8354ae923c8137cdacab75a6921ed046267391761b4795c172a2"
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "matches": true,
+      "sha256": "ca79a0da59af4b1cc769b70f7697f17c3a0ec3532ca997c01d6a23dd34a527a0"
+    }
+  ]
+}

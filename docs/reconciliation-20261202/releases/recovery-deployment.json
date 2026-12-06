@@ -1,0 +1,36 @@
+{
+  "pr": 33,
+  "reviewedHead": "0aa67274ca57dc8a0d5d9ce2c0f7a60f0db39141",
+  "merge": "cd8c83ded288afed121ef9d3e68dda745858bdf2",
+  "checkpoint": "checkpoint/live-before-recovery-resume-20261203",
+  "checkpointCommit": "da038deead189ee9e88642c1ea35b4ed484e8585",
+  "checkpointContains": "code only; no player data",
+  "independentPromotionVerdict": "APPROVE under standing conditional authorization; known accepted Trivia defect retained",
+  "rawCI": {
+    "passed": 27,
+    "failed": 1,
+    "failedJob": 144638475492,
+    "failure": "accepted preexisting font-dependent Family Trivia overlap; not passed"
+  },
+  "nondeferredRegressionGates": "27/27 passed, zero pending",
+  "pagesRun": 47219571946,
+  "pagesResult": "success exact merge",
+  "publishedMatches": 64,
+  "plainRootAndIndex": true,
+  "independentPublishedMatches": 19,
+  "independentVersionedCacheMatches": 5,
+  "publishedSiteWorkflows": "5/5 SUCCESS exact merge",
+  "hostedTests": {
+    "teaching": "4/4 PASS",
+    "readingBackup": "4/4 PASS",
+    "recoveryResume": "4/4 PASS",
+    "sharedWallet": "4/4 PASS plus daily/seal/hint rollback/paid recovery/single writer in both engines",
+    "nativeTouch": "24 real Chromium swipe-to-tap pairs PASS; pointercancel/keyboard/balance preservation",
+    "preservation": "PASS native modes, audio/settings, purchases, version2.2 reading contract, delayed/corrupt checkpoint reads, failed reveal receipts; no imports/restores in this suite",
+    "extraFamilyMixed": "FAILED Chromium320 long John11 answer intercepted by scoreboard; independent baseline32/currentpublished33 paired reproduction proves accepted preexisting Trivia overlap; not passed"
+  },
+  "physicalDevicesTested": false,
+  "actualOwnerDataAccessed": false,
+  "noNewMaterialRegressionFound": true,
+  "stages3to5Deployed": false
+}

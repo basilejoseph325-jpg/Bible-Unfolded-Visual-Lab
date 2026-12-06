@@ -1,5 +1,7 @@
 # Family Worship TEST review and selective LIVE audit — December 1, 2026
 
+> Historical snapshot. Family Worship is now LIVE at `86411fb` (PR #30). The outstanding inventory is superseded by the [complete December 2 reconciliation](TEST_TO_LIVE_RECONCILIATION_2026-12-02.md), which identifies smaller lost Story/Names/recovery changes and corrects already-released Books/Daily counts. Preserve this earlier evidence; do not use its former “excluded” status as current readiness.
+
 ## Boundaries and recovery
 
 - TEST baseline: `b0a24e8ec96d70d41b0d77a73e3afb267d2817e1` (PR #71).

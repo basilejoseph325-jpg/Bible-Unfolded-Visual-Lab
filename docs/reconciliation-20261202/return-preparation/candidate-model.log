@@ -1,0 +1,39 @@
+PASS_RETURN_ELIGIBILITY fresh has no stock, money, lives or retroactive grant
+PASS_RETURN_ELIGIBILITY source prices are fixed; Books and Mastery are unavailable
+PASS_RETURN_ELIGIBILITY new correct adds14 at risk without spendable tokens or Points
+PASS_RETURN_ELIGIBILITY existing native question reward is practice across sessions
+PASS_RETURN_ELIGIBILITY own receipt prevents replay even if native Point save failed
+PASS_RETURN_ELIGIBILITY zero lives, retries and wrong practice cannot change the pot
+PASS_RETURN_ELIGIBILITY first wrong and second correct cannot earn from the same attempt
+PASS_RETURN_ELIGIBILITY fixed first-five rates and first milestones total185
+PASS_RETURN_ELIGIBILITY bank moves exactly185 once, no replayed-question pot
+PASS_RETURN_ELIGIBILITY stale bank command cannot bank a later pot twice
+PASS_RETURN_ELIGIBILITY banking/restarting a streak cannot repeat milestone payouts
+PASS_RETURN_ELIGIBILITY surprise achievements use unique questions and pay69/89/125 once
+PASS_RETURN_ELIGIBILITY wrong uninsured clears pot/streak but preserves receipts
+PASS_RETURN_ELIGIBILITY insurance60 protects an actual pot once; native lives untouched by pure plan
+PASS_RETURN_ELIGIBILITY empty-stake wrong does not waste insurance
+PASS_RETURN_ELIGIBILITY insurance cap20 and low balance never charge
+PASS_RETURN_ELIGIBILITY one-time purchase ruth
+PASS_RETURN_ELIGIBILITY one-time purchase daniel
+PASS_RETURN_ELIGIBILITY one-time purchase esther
+PASS_RETURN_ELIGIBILITY one-time purchase timothy
+PASS_RETURN_ELIGIBILITY one-time purchase scholar
+PASS_RETURN_ELIGIBILITY one-time purchase royal
+PASS_RETURN_ELIGIBILITY profile equip is free and requires owned profile
+PASS_RETURN_ELIGIBILITY question metadata cannot mint extra Power-Up gifts
+PASS_RETURN_ELIGIBILITY whole-wallet serialization preserves pot, receipts, purchases and Points
+PASS_RETURN_ELIGIBILITY reject malformed negative
+PASS_RETURN_ELIGIBILITY reject malformed total
+PASS_RETURN_ELIGIBILITY reject malformed duplicate
+PASS_RETURN_ELIGIBILITY reject malformed streak
+PASS_RETURN_ELIGIBILITY reject malformed achievement
+PASS_RETURN_ELIGIBILITY reject malformed bank
+PASS_RETURN_ELIGIBILITY reject malformed insurance
+PASS_RETURN_ELIGIBILITY reject malformed owned
+PASS_RETURN_ELIGIBILITY reject malformed profile
+PASS_RETURN_ELIGIBILITY reject malformed foreign
+PASS_RETURN_ELIGIBILITY reject malformed balance
+PASS_RETURN_ELIGIBILITY reject malformed session
+PASS_RETURN_ELIGIBILITY failed plan never mutates original, including overflow bank
+PASS_RETURN_ELIGIBILITY_MODEL 38 pure plans only; no native activation or Mastery policy

@@ -1,0 +1,186 @@
+{
+  "production_url": "https://basilejoseph325-jpg.github.io/Story-Trails/",
+  "reviewed_head": "868c24d24f1f2aa0935ca531d644f72a7242735b",
+  "merge": "ef13281d536d7e96fe380035100a80a08701c13f",
+  "previous_live": "d7dd8b51e79c2b04dc1884b821ac0d84e417f00b",
+  "merge_parents": [
+    "d7dd8b51e79c2b04dc1884b821ac0d84e417f00b",
+    "868c24d24f1f2aa0935ca531d644f72a7242735b"
+  ],
+  "tree_identical_to_reviewed": true,
+  "pages_run": 47485229389,
+  "pages_status": "success",
+  "normal_books_run": 47485229929,
+  "normal_books_status": "success",
+  "published_verification": {
+    "critical_files": 91,
+    "active_index_urls": 39,
+    "reused_collection_art": 6,
+    "plain_root_and_index_match": true
+  },
+  "recovery_checkpoints": {
+    "checkpoint/live-before-return-promotion-20261205": "d7dd8b51e79c2b04dc1884b821ac0d84e417f00b",
+    "checkpoint/live-return-published-20261205": "ef13281d536d7e96fe380035100a80a08701c13f"
+  },
+  "current_hosted_executions": 21,
+  "current_hosted_main": [
+    {
+      "name": "powerups",
+      "exit_code": 0,
+      "seconds": 114.5,
+      "log": "/tmp/return-hosted-powerups.log"
+    },
+    {
+      "name": "story-chromium",
+      "exit_code": 0,
+      "seconds": 140.9,
+      "log": "/tmp/return-hosted-story-chromium.log"
+    },
+    {
+      "name": "story-webkit",
+      "exit_code": 0,
+      "seconds": 201.2,
+      "log": "/tmp/return-hosted-story-webkit.log"
+    },
+    {
+      "name": "wallet",
+      "exit_code": 0,
+      "seconds": 335.9,
+      "log": "/tmp/return-hosted-wallet.log"
+    },
+    {
+      "name": "reading",
+      "exit_code": 0,
+      "seconds": 49.4,
+      "log": "/tmp/return-hosted-reading.log"
+    },
+    {
+      "name": "recovery",
+      "exit_code": 0,
+      "seconds": 56.8,
+      "log": "/tmp/return-hosted-recovery.log"
+    },
+    {
+      "name": "preservation-current",
+      "exit_code": 0,
+      "seconds": 31.3,
+      "log": "/tmp/return-hosted-preservation-current.log"
+    },
+    {
+      "name": "family-continuity-legacybaseline",
+      "exit_code": 0,
+      "seconds": 90.4,
+      "log": "/tmp/return-hosted-family-continuity-legacybaseline.log"
+    },
+    {
+      "name": "story-faults-chromium",
+      "exit_code": 0,
+      "seconds": 45.5,
+      "log": "/tmp/return-hosted-story-faults-chromium.log"
+    },
+    {
+      "name": "story-faults-webkit",
+      "exit_code": 0,
+      "seconds": 52.6,
+      "log": "/tmp/return-hosted-story-faults-webkit.log"
+    },
+    {
+      "name": "wordtrails55",
+      "exit_code": 0,
+      "seconds": 310.1,
+      "log": "/tmp/return-hosted-wordtrails55.log"
+    },
+    {
+      "name": "family-setup",
+      "exit_code": 0,
+      "seconds": 57.4,
+      "log": "/tmp/return-hosted-family-setup.log"
+    },
+    {
+      "name": "family-relay",
+      "exit_code": 0,
+      "seconds": 174.1,
+      "log": "/tmp/return-hosted-family-relay.log"
+    },
+    {
+      "name": "family-social",
+      "exit_code": 0,
+      "seconds": 108.3,
+      "log": "/tmp/return-hosted-family-social.log"
+    }
+  ],
+  "current_hosted_recovery": [
+    {
+      "name": "interrupted-claim",
+      "exit_code": 0,
+      "seconds": 108.2,
+      "log": "/tmp/return-hosted-interrupted-claim.log"
+    },
+    {
+      "name": "backup",
+      "exit_code": 0,
+      "seconds": 65.7,
+      "log": "/tmp/return-hosted-backup.log"
+    },
+    {
+      "name": "resilience",
+      "exit_code": 0,
+      "seconds": 63.4,
+      "log": "/tmp/return-hosted-resilience.log"
+    },
+    {
+      "name": "family-rewards",
+      "exit_code": 0,
+      "seconds": 126.1,
+      "log": "/tmp/return-hosted-family-rewards.log"
+    }
+  ],
+  "native_return_profiles": 4,
+  "interrupted_claim_browser_cases": 10,
+  "extra_passed_executions": [
+    "native Return all4profiles",
+    "Daily60/Crosswords33 smoke",
+    "instrumented Chromium touch diagnostic24pairs"
+  ],
+  "retained_initial_failed_executions": [
+    {
+      "name": "preservation",
+      "exit_code": 1,
+      "seconds": 9.8,
+      "log": "/tmp/return-hosted-preservation.log"
+    },
+    {
+      "name": "family-continuity",
+      "exit_code": 1,
+      "seconds": 3.3,
+      "log": "/tmp/return-hosted-family-continuity.log"
+    }
+  ],
+  "failure_classification": "Both retained failures independently verified as obsolete/configured-baseline preconditions, not new runtime regressions. No assertions changed. Maintained/correctly configured checks passed separately.",
+  "known_trivia_overlap": {
+    "reviewed_CI": "27PASS/1FAILED; sole Family WebKit rewards check remains failed",
+    "hosted_320": "blocked by score panel; retained accepted deferral",
+    "hosted_430": "tap succeeds",
+    "fixed": false
+  },
+  "word_trails_touch_observation": {
+    "original_missed_letter": "unresolved",
+    "subsequent_unmodified_hosted_runs": "passed",
+    "diagnostic": "passed; no cause/fix established"
+  },
+  "physical_iPhone_Safari": "deferred, not passed",
+  "physical_audio": "deferred, not passed",
+  "cosmetic_WebKit_crop": "Stage5, not fixed",
+  "mastery": {
+    "unlock": 240,
+    "daily_prize": 120,
+    "period": "UTC calendar day",
+    "success": "5 distinct canonical first-try questions including previously rewarded practice",
+    "issuance_30_days": 3600,
+    "issuance_365_days": 43800,
+    "limitations": "No trusted server clock; durable claim/day high-water protects ordinary rollback but cannot securely prevent deliberate future-clock/full local-data manipulation."
+  },
+  "actual_player_data_accessed_or_manipulated": false,
+  "all_browser_profiles": "fresh disposable contexts",
+  "Stage5_DidYouKnow": "not implemented"
+}

@@ -1,0 +1,12 @@
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+'60' !== '1585'
+
+    at /workspace/Story-Trails-Stage5/scripts/qa_live_stage5_browser.cjs:33:513 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: '60',
+  expected: '1585',
+  operator: 'strictEqual',
+  diff: 'simple'
+}

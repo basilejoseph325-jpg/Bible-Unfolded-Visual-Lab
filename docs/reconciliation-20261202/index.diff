@@ -1,0 +1,419 @@
+diff --git a/index.html b/index.html
+index 0d1a910..169865c 100644
+--- a/index.html
++++ b/index.html
+@@ -1,76 +1,104 @@
+-<!doctype html><html lang="en"><head><script src="live-word-trails-economy-v1.js?v=live-word-trails55-v1"></script><script src="live-shared-wallet-v1.js?v=live-word-trails55-v1"></script>
+-<script id="bu-live-restore-safety-gate">
+-/* Issue #13: fail closed before native import handlers or cached loaders run. */
+-window.BUPlatformSaves=Object.freeze({pendingSafetyLoad:true,restoreDisabled:true,
+- applyBackup:function(){throw Error('Backup restore is paused; no progress was changed.');}});
+-(function(){
+- function report(target){
+-  if(target&&target.id==='save-file')target.value='';
+-  if(window.BUPlatformSaves.reviewRestore)window.BUPlatformSaves.reviewRestore();
+-  else{var status=document.getElementById('bu-live-restore-paused');if(!status){status=document.createElement('p');status.id='bu-live-restore-paused';status.setAttribute('role','status');document.getElementById('save-import').parentNode.appendChild(status);}status.textContent='Backup tools are not ready. Restore stays paused to protect progress. No saved data was replaced.';}
+- }
+- function block(event){
+-  if(window.BUPlatformSaves.bound&&window.BUPlatformSaves.bound())return;
+-  var target=event.target;
+-  if(!((event.type==='click'&&target.closest&&(target.closest('#save-import')||((window.BUPlatformSaves.pendingSafetyLoad||!window.BUPlatformSaves.bound||!window.BUPlatformSaves.bound())&&target.closest('#save-export'))))||(event.type==='change'&&target.id==='save-file')))return;
+-  event.preventDefault();event.stopImmediatePropagation();report(target);
+- }
+- document.addEventListener('click',block,true);document.addEventListener('change',block,true);
+- document.addEventListener('DOMContentLoaded',function(){
+-  if(window.BUPlatformSaves.bound&&window.BUPlatformSaves.bound())return;
+-  var picker=document.getElementById('save-file'),button=document.getElementById('save-import');
+-  if(picker)picker.onchange=function(e){if(e)block(e);else report(picker);};
+-  if(button)button.onclick=function(e){if(e)block(e);else report(button);};
+- },{once:true});
++<!doctype html><html lang="en"><head><script src="experiments/bu-test-shared-backup-v2.js?v=wordtrails55-v1"></script><script src="experiments/bu-test-native-storage-fence-v1.js?v=shared-restore-v2"></script><script src="experiments/bu-test-word-trails-economy-v1.js" defer></script><script src="experiments/bu-test-insight-native-bridge-v2.js?v=shared-restore-v2" defer></script><script src="test-developer-grant-v1.js?v=explicit-topup-v1" defer></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#092c35"><title>Bible Unfolded v3.9.231 WORKING — Genesis Word Adventure</title><meta name="build-version" content="v3.9.72-noah-editorial-working">
++<script id="bu-books-direct-entry-v5">
++/* TEST: capture actual menu entry "Levels / Browse Bible books" before
++   Story Adventure handles the click. The book reader is a separate page.
++   Native adventure remains available with bu_native_story=1. */
++(()=>{'use strict';
++const SHELF='bible-book-guides/index.html?v=shared-restore-v2';
++let nativeOnce=new URLSearchParams(location.search).get('bu_native_story')==='1';
++function levelsMenuItem(target){
++ if(target.closest('#levels'))return false;
++ const element=target.closest(
++  '#menu-levels,#menu-levels-btn,#bu-menu-levels,'+
++  '[data-action="levels"],[data-screen="levels"],[data-target="levels"],'+
++  '[data-route="levels"],[data-page="levels"],[aria-controls="levels"]');
++ if(element&&!element.closest('#levels'))return true;
++ for(let p=target,n=0;p&&n<7;p=p.parentElement,n++){
++  const s=String(p.textContent||'').replace(/\s+/g,' ').trim();
++  if(s.length&&s.length<180&&/\bLevels\b/i.test(s)&&
++     /\bBrowse Bible books\b/i.test(s))return true;
++ }
++ return false;
++}
++window.addEventListener('click',event=>{
++ const target=event.target;
++ if(!target?.closest)return;
++ const home=target.closest('#home-books');
++ const levels=!home && levelsMenuItem(target);
++ if(!home&&!levels)return;
++ if(home&&nativeOnce){nativeOnce=false;return;}
++ // Guard the Books menu before any later click listeners: the standalone shelf
++ // is unlocked only by the existing TEST James economy, not this router.
++ if(home){
++  const economy=window.BUJamesReturnLoopV1;
++  if(!economy?.inspect?.()?.owned?.includes('books')){
++   event.preventDefault();
++   event.stopImmediatePropagation();
++   event.stopPropagation();
++   economy?.requestBookUnlock?.();
++   return;
++  }
++ }
++ event.preventDefault();
++ event.stopImmediatePropagation();
++ event.stopPropagation();
++ window.location.assign(SHELF);
++},true);
++window.BUBibleBooksRouteV5=Object.freeze({installed:true});
+ })();
+ </script>
+-<script src="bu-platform-saves-v2.js?v=live-word-trails55-v1"></script>
+-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#092c35"><title>Bible Unfolded v3.9.231 WORKING — Genesis Word Adventure</title><meta name="build-version" content="v3.9.72-noah-editorial-working">
+-<script id="bu-daily-live-early-gate-v1">
+-/* LIVE: hold rapid Daily Discovery taps until the illustrated reader is ready.
+-   No dropdown, editor, legacy quiz, score, wallet or save migration. */
++<script id="bu-daily-early-gate-v1">
++/* Bible Unfolded Visual Lab only: earliest native-head click interception.
++   Prevent the legacy 5-question Daily quiz opening during slow JS/cached loads.
++   A fast tap opens the NEW 60-discovery illustrated reader exactly once when ready.
++   Does not change LIVE, saves, reward points, or any other mode. */
+ (()=>{'use strict';
+-if(!location.pathname.startsWith('/Story-Trails/') &&
++if(!location.pathname.startsWith('/Bible-Unfolded-Visual-Lab/') &&
+  !['127.0.0.1','localhost'].includes(location.hostname))return;
+ let queued=false,timer=0,attempts=0;
+ const card=()=>document.getElementById('bu375-home-cta');
+ const ready=()=>window.BUDailyInsightV1?.libraryCount?.()===60 &&
+  typeof window.BUDailyInsightV1.open==='function';
+ function feedback(message){
+- const label=document.getElementById('bu375-home-status');
+- if(label)label.textContent=message;
++ const el=document.getElementById('bu375-home-status');
++ if(el)el.textContent=message;
+ }
+ function reset(){
+  if(timer){clearInterval(timer);timer=0;}
+- attempts=0;queued=false;
++ queued=false;attempts=0;
+  card()?.removeAttribute('aria-busy');
+ }
+-function openWhenReady(){
++function finish(){
+  if(!queued)return false;
+- const el=card();
+- if(!el||!el.getClientRects().length){reset();return true;}
++ const button=card();
++ // The user changed modes while loading; never navigate unexpectedly later.
++ if(!button||!button.getClientRects().length){reset();return true;}
+  if(!ready())return false;
+  reset();
+- if(window.BUDailyInsightV1.open()===false)
+-  feedback('Could not open Daily Discovery. Please try again.');
++ const ok=window.BUDailyInsightV1.open();
++ if(ok===false)feedback('Could not open Daily Discovery. Please try again.');
+  return true;
+ }
+ window.addEventListener('click',event=>{
+  if(!event.target?.closest?.('#bu375-home-cta'))return;
+- event.preventDefault();event.stopImmediatePropagation();event.stopPropagation();
++ // This listener is attached in the original HTML head, before legacy scripts.
++ event.preventDefault();
++ event.stopImmediatePropagation();
++ event.stopPropagation();
+  if(queued)return;
+  queued=true;
+- if(openWhenReady())return;
++ if(finish())return;
+  card()?.setAttribute('aria-busy','true');
+  feedback('Opening your Daily Discovery…');
+  timer=setInterval(()=>{
+-  if(openWhenReady())return;
++  if(finish())return;
+   if(++attempts>=450){
+-   reset();feedback('Daily Discovery could not load. Refresh to try again.');
++   reset();
++   feedback('Daily Discovery could not load. Refresh to try again.');
+   }
+  },100);
+ },true);
+-window.BUDailyLiveEarlyGateV1=Object.freeze({installed:true,queued:()=>queued,ready});
++window.BUDailyEarlyGateV1=Object.freeze({installed:true,queued:()=>queued,ready});
+ })();
+ </script>
+ <style>
+@@ -2187,7 +2215,25 @@ html.reduce-motion #home .bu3924-glint{display:none!important}
+ }
+ @media (prefers-reduced-motion:reduce){#bu34-body .bu386-topic-card img{transition:none}}
+ </style>
+-<style id="bu-scholar-illustrated-production-style">
++<link rel="stylesheet" href="trivia-together-premium.css?v=pt-quick-icons-contrast-v11">
++  <link rel="stylesheet" href="journey-cinematic.css">
++  <link rel="stylesheet" href="bible-books-cinematic.css">
++<style id="wb-premium-hub-polish">
++/* Word Builder hub only: no gameplay board, save logic or puzzle state changes. */
++#wb36 .wb-premium-hub .wb36-hero{background:linear-gradient(150deg,#2b493f,#102c32 62%,#09202b);border-color:#d7b77d;box-shadow:inset 0 0 35px #c39a4120,0 12px 35px #0006}
++#wb36 .wb-premium-hub .wb36-card,#wb36 .wb-premium-hub .bu3844-card{border:1px solid #c5a368;border-radius:19px;background:linear-gradient(135deg,#3a4337,#16353a 55%,#10232d);box-shadow:0 12px 28px #0007;overflow:hidden}
++#wb36 .wb-premium-hub .wb36-card h3,#wb36 .wb-premium-hub .bu3844-card h3{color:#ffe1a0;text-shadow:0 2px 8px #0009;font-family:Georgia,serif}
++#wb36 .wb-premium-hub .wb36-btn,#wb36 .wb-premium-hub .bu3844-action{border-color:#f0d294;box-shadow:0 3px 14px #0005}
++#wb36 .wb-premium-hub .wb-premium-rules{background:transparent;color:#f7dca4;border:1px solid #b79a65}
++</style><style>
++.wb-premium-hub .wb-premium-rules-row{margin:18px 0 10px;text-align:center;padding:0 12px}
++.wb-premium-hub .wb-premium-rules-row button{display:block;width:100%;min-height:54px;border:1px solid #d5ae66;border-radius:15px;background:linear-gradient(140deg,#153f49,#082b37);color:#ffe4a0;font:700 19px Georgia,serif;box-shadow:0 5px 20px #0004}
++.wb-premium-hub .wb-premium-rules-row button::before{content:'▤  ';}
++.wb-premium-hub .wb-premium-challenges p{display:none}
++.wb-premium-hub .wb-premium-challenges button{width:100%;max-width:none}
++</style><link rel="stylesheet" href="word-builder-flat-hero-v2.css?v=2">
++<link rel="stylesheet" href="journey-progress-caption.css?v=1">
++<style id="bu-scholar-illustrated-native-style">
+
+ /* Native Scholar Research track selection only; no global trivia changes. */
+ #bu34-trivia:has(.bu3835-tracks.buScholarVisual) .bu34-body{padding:10px 12px 24px!important;display:block!important;overflow-y:auto!important;}
+@@ -2222,16 +2268,10 @@ html.reduce-motion #home .bu3924-glint{display:none!important}
+ @media(min-width:620px){#bu34-body .buScholarHero{min-height:280px}#bu34-body .buScholarCards{grid-template-columns:1fr 1fr}#bu34-body .bu3835-track.buScholarCard{min-height:170px;height:clamp(170px,26vw,225px)}#bu34-body .buScholarCopy strong{font-size:clamp(19px,2.8vw,24px)}}
+ @media(prefers-reduced-motion:reduce){#bu34-body .bu3835-track.buScholarCard{transition:none}}
+
+-</style><link rel="stylesheet" href="trivia-together-premium.css?v=play-together-live-mask-fix-v2">
+-  <link rel="stylesheet" href="journey-cinematic.css">
+-<link rel="stylesheet" href="word-builder-flat-hero-v2.css?v=approved-20261103">
+-<link rel="stylesheet" href="journey-progress-caption.css?v=approved-20261104">
+-<link id="bu-live-trivia-stone-uniform-nov11" rel="stylesheet" href="trivia-stone-uniform-live-v1.css?v=nov11-live-1">
+-<link id="bu-live-trivia-press-nov11" rel="stylesheet" href="trivia-stone-press-live-v1.css?v=nov11-live-1">
+-<link id="bu-live-wordbuilder-score-nov11" rel="stylesheet" href="word-builder-score-layout-live-v1.css?v=nov11-live-1">
+-<link id="bu-live-trivia-lives-css-nov11" rel="stylesheet" href="trivia-lives-live-v1.css?v=nov11-live-1">
+-<script id="bu-live-trivia-press-script-nov11" defer src="trivia-stone-press-live-v1.js?v=nov11-live-1"></script>
+-<script id="bu-live-trivia-lives-script-nov11" defer src="trivia-lives-live-v1.js?v=nov11-live-1"></script>
++</style><link id="bu-trivia-uniform-v7-css" rel="stylesheet" href="trivia-stone-uniform-v7.css?v=20261110-stone-stable-v7">
++<link id="bu-wb-score-layout-test-v1" rel="stylesheet" href="word-builder-score-layout-test-v1.css?v=20261110-wb-score-fix-v1">
++<link id="bu-james-life-direct-style-v2" rel="stylesheet" href="james-return-loop-test-v1.css?v=20261110-recover-life-v2">
++<script id="bu-james-life-direct-script-v2" src="james-return-loop-test-v1.js?v=shared-restore-v2"></script>
+ </head><body><main id="app" role="main">
+ <section id="home" class="screen cinematic-home-screen"><div class="cinematic-dashboard" id="home-hero">
+ <div class="cinematic-vignette" aria-hidden="true"></div>
+@@ -3117,11 +3157,11 @@ Object.defineProperty(window,'BUDailySeededRandom',{value:Object.freeze({hash:bu
+  Object.defineProperty(window,'BUWordTrailsWordClassification',{value:Object.freeze({classify}),writable:false,configurable:false,enumerable:false});
+ })();
+ </script>
+-<script src="bible_unfolded_core_part1.js"></script>
+-<script src="bible_unfolded_core_part2.js"></script>
+-<script src="bible_unfolded_core_part3.js?v=live-genesis11-haran-20261114-v1"></script>
++<script src="bible_unfolded_core_part1.js?v=story-adventure-candidate-1"></script>
++<script src="bible_unfolded_core_part2.js?v=story-adventure-candidate-1"></script>
++<script src="bible_unfolded_core_part3.js?v=story-adventure-candidate-1"></script>
+ <script src="bible_unfolded_core_part4.js"></script>
+-<script src="bible_unfolded_core_part5.js?v=live-genesis11-haran-20261114-v1"></script>
++<script src="bible_unfolded_core_part5.js?v=story-adventure-candidate-1"></script>
+
+
+ <script id="bu3823-glitter-engine">
+@@ -3439,6 +3479,39 @@ wb36HubUI=function(b){
+  const extra=document.createElement('div');extra.className='bu3844-card';
+  extra.innerHTML='<h3>✦ Bible Word Challenges</h3><p>'+WB_ROUNDS.length+' clue-based Bible word puzzles across '+WB_PACKS.length+' collections. Your existing Word Builder match stays saved.</p><button class="bu3844-action primary" id="bu3844-word-open">Play Bible Challenges ↗</button>';
+  b.appendChild(extra);extra.querySelector('button').onclick=()=>{wb36View='biblepacks';wb36Render()};
++ // Word Builder hub cleanup: preserve the original New Game, Continue, Rules and Bible Challenges handlers.
++ // Only remove duplicate navigation and redundant instructional copy on the HUB.
++ const hubButtons=[...b.querySelectorAll('button')];
++ const label=el=>(el.textContent||'').replace(/\s+/g,' ').trim().toLowerCase();
++ const hasNew=hubButtons.some(el=>/new game/.test(label(el)));
++ if(hasNew){
++   hubButtons.filter(el=>/solo challenge/.test(label(el))).forEach(el=>{
++     const parent=el.closest('.wb36-card');
++     if(parent && parent.querySelectorAll('button').length===1)parent.remove();
++     else el.remove();
++   });
++ }
++ // Move the Rules & Tips button out of the instructional card and remove the redundant text.
++ const rulesButton=hubButtons.find(el=>/rules\s*(?:&|and)\s*tips/.test(label(el)));
++ if(rulesButton){
++   const rulesCard=rulesButton.closest('.wb36-card');
++   if(rulesCard){
++     const compact=document.createElement('div');
++     compact.className='wb-premium-rules-row';
++     rulesButton.remove();
++     compact.appendChild(rulesButton);
++     rulesCard.replaceWith(compact);
++   }
++ }
++ b.classList.add('wb-premium-hub');
++ [...b.querySelectorAll('button')].forEach(btn=>{
++   const name=label(btn);
++   if(/new game/.test(name))btn.classList.add('wb-premium-new');
++   if(/continue/.test(name))btn.classList.add('wb-premium-continue');
++   if(/rules\s*(?:&|and)\s*tips/.test(name))btn.classList.add('wb-premium-rules');
++ });
++ extra.classList.add('wb-premium-challenges');
++
+ };
+ const oldWbRender=wb36Render;
+ wb36Render=function(){
+@@ -3848,9 +3921,10 @@ function bu3864HintButton(n){
+  const btn=document.getElementById('scene-hint');if(!btn)return;
+  const label=n===0?'Free hint':n===1?'Next hint: 15 Insight Tokens':n===2?'Next hint: 30 Insight Tokens':'Review hints';
+  btn.textContent='💡';btn.setAttribute('aria-label',label);btn.title=label;
++ if(mode==='clue'&&document.getElementById('wheel'))updateTrace();
+ }
+ function bu3864Modal(title,content,opts={}){
+- document.querySelector('#bu3864-modal-layer')?.remove();
++ document.querySelector('#bu3864-modal-layer')?.buClose?.();
+  const layer=document.createElement('div');layer.id='bu3864-modal-layer';layer.className='bu3864-modal-layer';
+  const box=document.createElement('div');box.className='bu3864-modal';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label',title);
+  const x=document.createElement('button');x.className='bu3864-modal-close';x.type='button';x.setAttribute('aria-label','Close');x.textContent='×';
+@@ -3864,6 +3938,7 @@ function bu3864Modal(title,content,opts={}){
+  box.append(x,h,body,acts);layer.appendChild(box);document.body.appendChild(layer);
+  const restore=document.activeElement;
+  function close(){layer.remove();document.removeEventListener('keydown',keys);if(restore?.isConnected)restore.focus({preventScroll:true});}
++ layer.buClose=close;
+  function keys(e){if(e.key==='Escape'){e.preventDefault();close()}else if(e.key==='Tab'){
+   const buttons=[...layer.querySelectorAll('button')],idx=buttons.indexOf(document.activeElement);
+   if(e.shiftKey&&idx===0){e.preventDefault();buttons[buttons.length-1].focus()}else if(!e.shiftKey&&idx===buttons.length-1){e.preventDefault();buttons[0].focus()}
+@@ -5611,11 +5686,24 @@ window.BUScholarHintInformationController.install({
+   nav.append(prev,label,next);
+  }
+  function startGroup(key){if(!groups[key])return;syncBalances();currentCategory=key;
+- if(!state.sessions[key]){const arr=questions.filter(q=>q.category===key).map(q=>q.id);state.sessions[key]={order:shuffle(arr),index:0};save()}
+- if(state.sessions[key].index>=state.sessions[key].order.length){state.sessions[key].index=0;state.sessions[key].order=shuffle(state.sessions[key].order);save()}
++ const chapterQuestions=questions.filter(q=>q.category===key);
++ if(!state.sessions[key]){const arr=chapterQuestions.map(q=>q.id);state.sessions[key]={order:shuffle(arr),index:0};save()}
++ // Completed chapters replay fresh. Unfinished chapters resume saved question.
++ // Mastery, one-time awards and purchased hints are preserved unchanged.
++ const completed=chapterQuestions.length>0&&chapterQuestions.every(q=>state.done[q.id]===true);
++ const session=state.sessions[key];
++ if(completed||session.index>=session.order.length){
++  session.index=0;session.order=shuffle(session.order);
++  for(const q of chapterQuestions)delete state.wrongChoices[q.id];
++  save();
++ }
+  hideAll();closeMenu();closeDialog();$b('play').hidden=false;$b('play-title').textContent=groups[key].short;nextQuestion();document.title='Bible Unfolded · Behind the Name';syncMusic()}
+  function nextQuestion(){syncBalances();const st=state.sessions[currentCategory];if(!st)return pick();if(st.index>=st.order.length){showFinish(st);return}
+  active=questions.find(q=>q.id===st.order[st.index]);if(!active){st.index++;save();return nextQuestion()}
++ // Wrong selections are temporary feedback for the current attempt.
++ // Resume/replay never re-displays old wrong answers, but a wrong answer
++ // chosen now still stays red until this question is correctly answered.
++ if(Object.prototype.hasOwnProperty.call(state.wrongChoices,active.id))delete state.wrongChoices[active.id];
+  selected=-1;answered=false;hintsUsed={};options=shuffle(active.answers.map((value,index)=>({text:value,correct:index===0})));
+  $b('kind').textContent=groups[currentCategory].title;$b('step').textContent='Discovery '+(st.index+1)+' of '+st.order.length;$b('progress').textContent=(st.index+1)+'/'+st.order.length;
+  $b('points').textContent=state.done[active.id]?'✓ Played before':'✦ One-time reward';$b('meter').style.width=(100*st.index/st.order.length)+'%';
+@@ -5851,7 +5939,19 @@ window.BUScholarHintInformationController.install({
+   }catch(_){try{previousChime.apply(this,args)}catch(__){}}
+  };
+  function normalized(n){return Math.max(0,Math.trunc(Number(n)||0));}
+- function hintPopup(getLines,getPrice,purchase){
++ // Hint level and token debit share the existing wallet write. A Story checkpoint
++ // may fail independently; this durable receipt restores help without a second fee.
++ function saveStoryHelp(key,next,cost){
++  bu3824RefreshWallet();
++  const before=JSON.parse(JSON.stringify(economy));
++  const prior=normalized(economy.hints[key]);
++  if(prior>=next)return true;
++  if(normalized(economy.coins)<cost)return false;
++  economy.hints[key]=next;economy.coins-=cost;
++  if(saveEconomy()!==true){economy=before;updateWallet();return false;}
++  updateWallet();if(cost)playCoinFx('spend');return true;
++ }
++ function hintPopup(getLines,getPrice,purchase,getLabel){
+   // Reuse the APPROVED Story modal chrome and actions; only replace its content.
+   bu3864Modal('Discovery hint','');
+   const layer=document.getElementById(hintWindowId);
+@@ -5872,7 +5972,7 @@ window.BUScholarHintInformationController.install({
+    body.append(warning,buy);
+    const price=getPrice();
+    buy.hidden=!(price>0);
+-   if(price>0){buy.textContent='Stronger hint · '+price+' Insight Tokens';buy.setAttribute('aria-label','Buy stronger hint for '+price+' Insight Tokens');}
++   if(price>0){buy.textContent=(getLabel?.()||'Stronger hint')+' · '+price+' Insight Tokens';buy.setAttribute('aria-label',buy.textContent);}
+   }
+   buy.onclick=()=>{
+    const price=getPrice();if(!price)return;
+@@ -5890,7 +5990,8 @@ window.BUScholarHintInformationController.install({
+   const level=()=>Math.min(3,normalized(economy.hints[key]));
+   const clue=String(beat.hint||STORY_RIDDLES[beat.word]||'Read the scripture and consider the answer.').trim();
+   const answer=String(beat.word||'').toUpperCase();
+-  if(level()===0)storyHint(beat); // Free, uses the unchanged existing hint engine.
++  if(level()===0&&!saveStoryHelp(key,1,0)){bu3864Modal('Hints unavailable','Your hint could not be saved. No tokens were deducted. Please try again.');return;}
++  bu3864HintButton(level());
+   if(document.getElementById('note'))document.getElementById('note').textContent='';
+   const lines=()=>{
+    const n=level(),a=[clue];
+@@ -5900,8 +6001,9 @@ window.BUScholarHintInformationController.install({
+   };
+   const price=()=>level()===1?15:level()===2?30:0;
+   hintPopup(lines,price,()=>{
+-   const was=level();storyHint(beat);if(document.getElementById('note'))document.getElementById('note').textContent='';return level()>was;
+-  });
++   const was=level(),cost=price();if(!saveStoryHelp(key,was+1,cost))return false;
++   bu3864HintButton(level());return level()>was;
++  },()=>level()===1?'Reveal first letter':'Reveal second letter');
+  };
+  // Chapters 7–9 and the Exodus discovery engine: same free-then-optional-paid structure.
+  // All legacy purchase prices, saved hint counters and earned-letter visuals remain intact.
+@@ -5911,7 +6013,10 @@ window.BUScholarHintInformationController.install({
+   const entry=BU_HQ_WORDS[d.id]||null;
+   const ep10=(st.book==='genesis_ep10'||st.book==='genesis_ep11')&&!!entry;
+   const max=ep10?3:(entry?2+entry.answer.length:3);
+-  const level=()=>Math.min(max,normalized(st.hints[d.id]));
++  const receipt='story-assist-v1:'+st.book+':'+d.id;
++  bu3824RefreshWallet();
++  const level=()=>Math.min(max,Math.max(normalized(st.hints[d.id]),normalized(economy.hints[receipt])));
++  st.hints[d.id]=level();
+   const hintText=(n)=>{
+    if(entry){
+     if(n===1)return entry.hint1||'Consider the meaning behind this discovery.';
+@@ -5926,6 +6031,7 @@ window.BUScholarHintInformationController.install({
+    return ep10?(n===1?15:25):(entry?(n===1?15:n===2?20:25):(n===1?15:30));
+   };
+   if(level()===0){
++   if(!saveStoryHelp(receipt,1,0)){bu3864Modal('Hints unavailable','Your hint could not be saved. No tokens were deducted. Please try again.');return;}
+    st.hints[d.id]=1;st.feedback='';bu3857Save();bu3857Render();
+   }
+   hintPopup(()=>{
+@@ -5936,11 +6042,11 @@ window.BUScholarHintInformationController.install({
+    return lines;
+   },price,()=>{
+    const before=level();const cost=price();if(!cost||normalized(economy.coins)<cost)return false;
+-   if(!canSpend(cost,true))return false;
+    const next=before+1;
++   if(!saveStoryHelp(receipt,next,cost))return false;
+    if(entry&&next>=3&&!ep10)buHQHintLetters[d.id]=next-2;
+    st.hints[d.id]=next;st.feedback='';bu3857Save();bu3857Render();return true;
+-  });
++  },()=>entry&&!ep10&&level()>=2?'Reveal letter '+(level()-1):'Stronger hint');
+  };
+ })();
+ </script>
+@@ -7657,9 +7763,8 @@ function bu39226SourceLink(q){
+ <script id="bu39230-cain-city-free-hint">
+ (()=>{'use strict';const q=BU34_BANK?.cain?.[6];if(!q||q.q!=='After Cain left Jehovah’s presence, whom did he name his city after?'||q.correct!==0||q.choices[0]!=='Enoch'||q.cainFreeHint!=="The city was named for Cain’s own son, not for one of the later descendants listed in the next verse.")throw Error('v230 Cain city hint precondition failed');q.cainFreeHint="Jubal was known for music, and Tubal-cain for working metal. Both came later in Cain’s family line than the son honored by the city’s name.";window.BU39230_QA={hintRevisions:1,approved:false};})();
+ </script>
+-<script src="trivia-together-premium.js?v=play-together-live-20261102"></script>
++<script src="trivia-together-premium.js?v=play-together-clean-icons-v8"></script>
+   <script defer src="journey-cinematic.js"></script>
+-
+ <style id="wb-cinematic-final-style">
+ .wb-cinema-hub{padding:0 12px 25px!important;display:flex!important;flex-direction:column!important;gap:14px!important;background:transparent!important}
+ .wb-cinema-hero{display:block;width:100%;aspect-ratio:2.56;background:center/cover no-repeat url('wb-cinematic-hero.webp');border-radius:16px;border:1px solid #b58b4d;box-shadow:0 6px 22px #0006}
+@@ -7693,12 +7798,12 @@ function bu39226SourceLink(q){
+  document.addEventListener('DOMContentLoaded',install,{once:true});
+ })();
+ </script>
+-<script defer src="word-builder-ancient-scroll.js?v=live-1"></script>
+-<script defer src="bible-word-challenges-visual.js?v=approved-20261103"></script>
+-<script defer src="word-builder-players-visual.js?v=live-20261103"></script>
+-<script defer src="journey-progress-caption.js?v=live-family-approved-20261202-v1"></script>
+-<script id="bu-books-made-simple-live-v1" defer src="bible-books-made-simple-card-v1.js?v=20261114-live-books-v1"></script>
+-<!-- Approved Family Worship phases; native production saves/wallet/audio retained. -->
++<script defer src="word-builder-ancient-scroll.js?v=waxseal-20261102-5"></script>
++<script defer src="bible-word-challenges-visual.js?v=4"></script>
++<script defer src="word-builder-players-visual.js?v=1"></script>
++<script defer src="word-builder-landing-banner.js?v=2"></script>
++<link rel="stylesheet" href="story-adventure-assistance.css?v=1">
++<script defer src="journey-progress-caption.js?v=wordtrails55-v1"></script>
+ <link rel="stylesheet" href="family-fresh-mix-native-v1.css?v=1">
+ <script defer src="experiments/family-clue-relay-questions-v1.js"></script>
+ <script defer src="experiments/family-clue-relay-rules-v1.js"></script>

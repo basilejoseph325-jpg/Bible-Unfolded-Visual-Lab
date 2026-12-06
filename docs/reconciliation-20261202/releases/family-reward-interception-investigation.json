@@ -1,0 +1,15 @@
+{
+  "head": "0aa67274ca57dc8a0d5d9ce2c0f7a60f0db39141",
+  "failedJob": 144638475492,
+  "run": 47213983457,
+  "assertion": "real tap on correctanswer3 intercepted by bu35-inline-score",
+  "answer": "People will enjoy what they build and grow rather than see others take the benefits.",
+  "artifact": 15780190389,
+  "artifactMeaning": "first320px replay finished; no failing-screen capture was produced by original test",
+  "classification": "Independently proven preexisting font-dependent Family Trivia overlap within explicitly accepted deferral; not a PR33 regression",
+  "comparativeProof": "independent full mixed/restore/replay exactquestion realtaps PASS baseline32 and candidate33 WebKit320/430, runtimeFamily/core byteidentity; no local repro",
+  "next": "No unchangedrerun requested: withdrawn after rootclassification; preserve failedCI and accepteddeferral; remaining27 nondeferredchecks mustpass plus finalindependentreleaseassessment.",
+  "current": "25success2running1failure; no retryforgreen",
+  "ownerDataAccessed": false,
+  "proof": "Proper standard fontconfig maps system-ui to actualDejaVuSans/Georgia toDejaVuSerif without changing productCSS/fontsize. Independent ownprobe: baseline32/candidate33 both320 centerD blocked by inline score panel, identical y501.4375h61; both430 realtapPASS. ClouddefaultOpenAISans/NotoSerif masked it."
+}
