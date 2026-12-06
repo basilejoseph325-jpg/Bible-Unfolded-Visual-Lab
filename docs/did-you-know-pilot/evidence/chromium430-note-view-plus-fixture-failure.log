@@ -1,0 +1,43 @@
+CASE chromium 430 baseline correct 0
+CASE chromium 430 baseline correct 1
+CASE chromium 430 baseline correct 2
+CASE chromium 430 baseline correct 3
+CASE chromium 430 baseline correct 4
+CASE chromium 430 baseline correct 5
+CASE chromium 430 baseline correct 6
+CASE chromium 430 baseline correct 7
+CASE chromium 430 baseline correct 8
+CASE chromium 430 baseline correct 9
+CASE chromium 430 baseline incorrect/reveal 0
+CASE chromium 430 baseline incorrect/reveal 1
+CASE chromium 430 baseline incorrect/reveal 2
+CASE chromium 430 baseline incorrect/reveal 3
+CASE chromium 430 baseline incorrect/reveal 4
+CASE chromium 430 baseline incorrect/reveal 5
+CASE chromium 430 baseline incorrect/reveal 6
+CASE chromium 430 baseline incorrect/reveal 7
+CASE chromium 430 baseline incorrect/reveal 8
+CASE chromium 430 baseline incorrect/reveal 9
+CASE chromium 430 candidate correct 0
+CASE chromium 430 candidate correct 1
+CASE chromium 430 candidate correct 2
+CASE chromium 430 candidate correct 3
+CASE chromium 430 candidate correct 4
+CASE chromium 430 candidate correct 5
+CASE chromium 430 candidate correct 6
+CASE chromium 430 candidate correct 7
+CASE chromium 430 candidate correct 8
+CASE chromium 430 candidate correct 9
+CASE chromium 430 candidate incorrect/reveal 0
+CASE chromium 430 candidate incorrect/reveal 1
+CASE chromium 430 candidate incorrect/reveal 2
+CASE chromium 430 candidate incorrect/reveal 3
+CASE chromium 430 candidate incorrect/reveal 4
+CASE chromium 430 candidate incorrect/reveal 5
+CASE chromium 430 candidate incorrect/reveal 6
+CASE chromium 430 candidate incorrect/reveal 7
+CASE chromium 430 candidate incorrect/reveal 8
+CASE chromium 430 candidate incorrect/reveal 9
+PASS_DYK_BROWSER {"engine":"chromium","width":430,"wheelInput":"keyboard","correctAndIncorrectWithAndWithoutNotes":true,"all10IdsBothOutcomes":true,"reopenAndReplay":true,"sourceFocusAndClick":true,"scrollAndControls":true,"allStoredDataUnchangedByReading":true,"baselineNativeParity":true,"physicalDevice":false}
+locator.tap: The page does not support tap. Use hasTouch context option to enable touch support.
+    at /workspace/Bible-Unfolded-DidYouKnow/scripts/did-you-know/browser.cjs:56:526

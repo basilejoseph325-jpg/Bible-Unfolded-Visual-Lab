@@ -1,0 +1,28 @@
+[
+  {
+    "engine": "webkit",
+    "width": 320,
+    "wheelInput": "keyboard",
+    "correctAndIncorrectWithAndWithoutNotes": true,
+    "all10IdsBothOutcomes": true,
+    "reopenAndReplay": true,
+    "sourceFocusAndClick": true,
+    "scrollAndControls": true,
+    "allStoredDataUnchangedByReading": true,
+    "baselineNativeParity": true,
+    "physicalDevice": false
+  },
+  {
+    "engine": "webkit",
+    "width": 430,
+    "wheelInput": "keyboard",
+    "correctAndIncorrectWithAndWithoutNotes": true,
+    "all10IdsBothOutcomes": true,
+    "reopenAndReplay": true,
+    "sourceFocusAndClick": true,
+    "scrollAndControls": true,
+    "allStoredDataUnchangedByReading": true,
+    "baselineNativeParity": true,
+    "physicalDevice": false
+  }
+]

@@ -34,7 +34,7 @@ async function controls(p){for(const sel of ['.bu3863-close','.bu3863-dialog-don
    if(id==='g10-d06'&&!reveal)await p.screenshot({path:`work/did-you-know/${engine}-${width}-answer.png`,animations:'disabled'});
    await p.keyboard.press('Tab');if(id==='g10-d07')await p.keyboard.press('Tab');assert(await p.locator('.bu3863-dialog-done').evaluate(e=>e===document.activeElement));await p.keyboard.press('Tab');assert(await p.locator('.bu3863-close').evaluate(e=>e===document.activeElement),'Native focus trap retained');
    if(engine==='webkit'){await p.keyboard.press('Tab');await p.keyboard.press('PageUp');await p.keyboard.press('PageDown')}else{await p.locator('.bu3863-dialog-body').hover();await p.mouse.wheel(0,600)}await controls(p);assert.equal(await p.locator('.bu-story-dyk').count(),1);
-   
+
   }
   assert.deepEqual(await stores(p),settled,'Reading/scroll/focus must not write any save');assert.deepEqual(await state(p),settledState,'Reading must not change native state');
   // Existing Close + native Read explanation reopen: same actual answer content, no duplicate.

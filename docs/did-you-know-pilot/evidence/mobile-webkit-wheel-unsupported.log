@@ -1,0 +1,26 @@
+Skipping host requirements validation logic because `PLAYWRIGHT_SKIP_VALIDATE_HOST_REQUIREMENTS` env variable is set.
+CASE webkit 320 baseline correct 0
+CASE webkit 320 baseline correct 1
+CASE webkit 320 baseline correct 2
+CASE webkit 320 baseline correct 3
+CASE webkit 320 baseline correct 4
+CASE webkit 320 baseline correct 5
+CASE webkit 320 baseline correct 6
+CASE webkit 320 baseline correct 7
+CASE webkit 320 baseline correct 8
+CASE webkit 320 baseline correct 9
+CASE webkit 320 baseline incorrect/reveal 0
+CASE webkit 320 baseline incorrect/reveal 1
+CASE webkit 320 baseline incorrect/reveal 2
+CASE webkit 320 baseline incorrect/reveal 3
+CASE webkit 320 baseline incorrect/reveal 4
+CASE webkit 320 baseline incorrect/reveal 5
+CASE webkit 320 baseline incorrect/reveal 6
+CASE webkit 320 baseline incorrect/reveal 7
+CASE webkit 320 baseline incorrect/reveal 8
+CASE webkit 320 baseline incorrect/reveal 9
+CASE webkit 320 candidate correct 0
+CASE webkit 320 candidate correct 1
+CASE webkit 320 candidate correct 2
+mouse.wheel: Mouse wheel is not supported in mobile WebKit
+    at /workspace/Bible-Unfolded-DidYouKnow/scripts/did-you-know/browser.cjs:35:65

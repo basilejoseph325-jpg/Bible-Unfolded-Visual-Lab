@@ -12,9 +12,12 @@ The native Read explanation reread uses the same answer dialog with Got it rathe
 than Next; it receives the same optional note without replacing its original plain
 surface or controls. No hints/story/scripture dialogs, new modals or pre-answer notes.
 
-One new source module and one bounded loader addition. Build:
+One new source module and one bounded loader addition. One Genesis13 QA branch
+classification adapter is also reconstructed exactly by the builder; it invokes
+the strict pilot scope and then continues all original protected chapters/art/audio
+and native gameplay checks. The released workflow and grant tests are unchanged. Build:
 `node scripts/did-you-know/build.cjs --write`; check scope with
-`node scripts/did-you-know/scope.cjs`.1019 other baseline files untouched, including
+`node scripts/did-you-know/scope.cjs`.1018 other baseline files untouched, including
 all packed engines, data/hints/explanations, artwork, native persistence/wallet/
 rewards/audio/settings and other modes. No external content fetch or analytics.
 Missing entries/module fail open to the original game. No empty heading/gap.
@@ -31,7 +34,7 @@ human/physical-device acceptance.
 [Independent technical review](technical-review.md) is provisional until exact
 commit/browser evidence is checked. No final runtime approval yet.
 
-## Browser verification in progress and retained findings
+## Local browser results and retained findings
 
 `NODE_PATH=<test tools> DYK_INPUT=keyboard node scripts/did-you-know/browser.cjs`
 tests note UI against the exact TEST baseline in Chromium/WebKit320/430: native
@@ -55,5 +58,28 @@ missing-module fixture failed because it had not dismissed the native daily popu
 that fixture now closes it with its real native button. Original failed commands
 remain recorded; no forced input, changed prices, removed gameplay assertions or
 native-engine fix. Broad201 editorial work and unrelated bug fixes are excluded.
-Physical Android/iPhone/Safari acceptance has not occurred. Final results and
-remaining gates will be recorded after current checks.
+Physical Android/iPhone/Safari acceptance has not occurred. Local note-view matrices now PASS in all four Chromium/WebKit320/430 combinations,
+using native keyboard answer entry plus actual touch Close/Continue and source links.
+All10 IDs × correct/wrong→confirmed-reveal, original text/state/rewards parity,
+reread/replay, source focus/safe navigation, scroll reachability and zero save writes
+from reading pass. Missing-module fallback independently PASS. These are not whole
+CLI passes for the two initial Chromium invocations: they completed their note-view
+matrix and then failed the separate fallback fixture setup. Mobile WebKit initially
+rejected mouse.wheel (unsupported API); the corrected WebKit matrix uses native
+Tab/PageUp/PageDown. Latest test adds measured overflowing-body scrollTop assertions
+and stationary page checks; exact-head CI is running for these strengthened checks.
+[Four local profiles](evidence/local-note-view-results.json).
+
+First CI failed the old Episode13-only boundary; an attempted workflow route change
+then failed the released grant's exact workflow pin. The workflow was restored and
+only a strict pilot branch classification was added to the Episode13 QA adapter.
+All existing gameplay checks continue; grant/runtime files remain unchanged.
+[Failed-head history](evidence/ci-failure-history.json). These failures remain failed,
+not historical deployment exceptions or passes.
+
+The unresolved baseline touch observation is NOT a passed full wheel-touch gate.
+No native fix or broader rollout is included. A separate investigation/decision is
+needed before any claim of full touch acceptance/publication readiness. Source and
+shown UI have independent technical approval; final exact-head CI/review remain
+pending. No merge, hosted TEST publication, LIVE change, actual player-data work,
+new economy or201-discovery content sweep is authorized.
