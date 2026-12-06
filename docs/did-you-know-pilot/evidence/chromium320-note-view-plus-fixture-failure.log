@@ -1,0 +1,69 @@
+CASE chromium 320 baseline correct 0
+CASE chromium 320 baseline correct 1
+CASE chromium 320 baseline correct 2
+CASE chromium 320 baseline correct 3
+CASE chromium 320 baseline correct 4
+CASE chromium 320 baseline correct 5
+CASE chromium 320 baseline correct 6
+CASE chromium 320 baseline correct 7
+CASE chromium 320 baseline correct 8
+CASE chromium 320 baseline correct 9
+CASE chromium 320 baseline incorrect/reveal 0
+CASE chromium 320 baseline incorrect/reveal 1
+CASE chromium 320 baseline incorrect/reveal 2
+CASE chromium 320 baseline incorrect/reveal 3
+CASE chromium 320 baseline incorrect/reveal 4
+CASE chromium 320 baseline incorrect/reveal 5
+CASE chromium 320 baseline incorrect/reveal 6
+CASE chromium 320 baseline incorrect/reveal 7
+CASE chromium 320 baseline incorrect/reveal 8
+CASE chromium 320 baseline incorrect/reveal 9
+CASE chromium 320 candidate correct 0
+CASE chromium 320 candidate correct 1
+CASE chromium 320 candidate correct 2
+CASE chromium 320 candidate correct 3
+CASE chromium 320 candidate correct 4
+CASE chromium 320 candidate correct 5
+CASE chromium 320 candidate correct 6
+CASE chromium 320 candidate correct 7
+CASE chromium 320 candidate correct 8
+CASE chromium 320 candidate correct 9
+CASE chromium 320 candidate incorrect/reveal 0
+CASE chromium 320 candidate incorrect/reveal 1
+CASE chromium 320 candidate incorrect/reveal 2
+CASE chromium 320 candidate incorrect/reveal 3
+CASE chromium 320 candidate incorrect/reveal 4
+CASE chromium 320 candidate incorrect/reveal 5
+CASE chromium 320 candidate incorrect/reveal 6
+CASE chromium 320 candidate incorrect/reveal 7
+CASE chromium 320 candidate incorrect/reveal 8
+CASE chromium 320 candidate incorrect/reveal 9
+PASS_DYK_BROWSER {"engine":"chromium","width":320,"wheelInput":"keyboard","correctAndIncorrectWithAndWithoutNotes":true,"all10IdsBothOutcomes":true,"reopenAndReplay":true,"sourceFocusAndClick":true,"scrollAndControls":true,"allStoredDataUnchangedByReading":true,"baselineNativeParity":true,"physicalDevice":false}
+locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('.bu3863-dialog-done')[22m
+[2m    - locator resolved to <button type="button" data-bu-story-wax-v1="1" class="gold-button bu3863-dialog-done">Next Discovery</button>[22m
+[2m  - attempting click action[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is visible, enabled and stable[22m
+[2m      - scrolling into view if needed[22m
+[2m      - done scrolling[22m
+[2m      - <div class="daily-dialog">…</div> from <div role="dialog" id="daily-modal" aria-modal="true" class="daily-mask" aria-labelledby="daily-title">…</div> subtree intercepts pointer events[22m
+[2m    - retrying click action[22m
+[2m    - waiting 20ms[22m
+[2m    2 × waiting for element to be visible, enabled and stable[22m
+[2m      - element is visible, enabled and stable[22m
+[2m      - scrolling into view if needed[22m
+[2m      - done scrolling[22m
+[2m      - <div class="daily-dialog">…</div> from <div role="dialog" id="daily-modal" aria-modal="true" class="daily-mask" aria-labelledby="daily-title">…</div> subtree intercepts pointer events[22m
+[2m    - retrying click action[22m
+[2m      - waiting 100ms[22m
+[2m    56 × waiting for element to be visible, enabled and stable[22m
+[2m       - element is visible, enabled and stable[22m
+[2m       - scrolling into view if needed[22m
+[2m       - done scrolling[22m
+[2m       - <div class="daily-dialog">…</div> from <div role="dialog" id="daily-modal" aria-modal="true" class="daily-mask" aria-labelledby="daily-title">…</div> subtree intercepts pointer events[22m
+[2m     - retrying click action[22m
+[2m       - waiting 500ms[22m
+
+    at /workspace/Bible-Unfolded-DidYouKnow/scripts/did-you-know/browser.cjs:56:676

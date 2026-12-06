@@ -1,0 +1,100 @@
+OPEN_FUNCTION touch function(id,...args){
+      if(id===CHAPTER_ID&&!unlocked()){notify('Complete Genesis Episode 13 to unlock this chapter.');return false;}
+      return open.call(this,id,...args);
+    }
+BEFORE touch {
+  step: 0,
+  id: 'g10-d01',
+  replay: undefined,
+  solved: {},
+  modal: null,
+  path: [],
+  answer: 'PROMISE'
+}
+AFTER touch {
+  step: 0,
+  id: 'g10-d01',
+  replay: undefined,
+  solved: { 'g10-d01': true },
+  modal: "×BIBLE UNFOLDEDDiscovery completeIsaac and Ishmael buried Abraham together, and God continued blessing Isaac after his father's death. Abraham's life had ended, but the promise concerning his offspring continued through the next generation.Next Discovery",
+  path: [],
+  answer: 'PROMISE'
+}
+PERSISTENCE touch {
+  coins: 70,
+  earned: [ 'story-genesis_ep10-g10-d01' ],
+  story: {
+    book: 'genesis_ep10',
+    step: 0,
+    complete: false,
+    wasComplete: false,
+    solved: { 'g10-d01': true },
+    revealed: {},
+    hints: {
+      'g10-d01': 0,
+      'g10-d02': 0,
+      'g10-d03': 0,
+      'g10-d04': 0,
+      'g10-d05': 0,
+      'g10-d06': 0,
+      'g10-d07': 0,
+      'g10-d08': 0,
+      'g10-d09': 0,
+      'g10-d10': 0
+    },
+    work: { 'g10-d01': [] },
+    pick: null,
+    feedback: '',
+    _modalShownFor: 'g10-d01'
+  }
+}
+OPEN_FUNCTION keyboard function(id,...args){
+      if(id===CHAPTER_ID&&!unlocked()){notify('Complete Genesis Episode 13 to unlock this chapter.');return false;}
+      return open.call(this,id,...args);
+    }
+BEFORE keyboard {
+  step: 0,
+  id: 'g10-d01',
+  replay: undefined,
+  solved: {},
+  modal: null,
+  path: [],
+  answer: 'PROMISE'
+}
+AFTER keyboard {
+  step: 0,
+  id: 'g10-d01',
+  replay: undefined,
+  solved: { 'g10-d01': true },
+  modal: "×BIBLE UNFOLDEDDiscovery completeIsaac and Ishmael buried Abraham together, and God continued blessing Isaac after his father's death. Abraham's life had ended, but the promise concerning his offspring continued through the next generation.Next Discovery",
+  path: [],
+  answer: 'PROMISE'
+}
+PERSISTENCE keyboard {
+  coins: 70,
+  earned: [ 'story-genesis_ep10-g10-d01' ],
+  story: {
+    book: 'genesis_ep10',
+    step: 0,
+    complete: false,
+    wasComplete: false,
+    solved: { 'g10-d01': true },
+    revealed: {},
+    hints: {
+      'g10-d01': 0,
+      'g10-d02': 0,
+      'g10-d03': 0,
+      'g10-d04': 0,
+      'g10-d05': 0,
+      'g10-d06': 0,
+      'g10-d07': 0,
+      'g10-d08': 0,
+      'g10-d09': 0,
+      'g10-d10': 0
+    },
+    work: { 'g10-d01': [] },
+    pick: null,
+    feedback: '',
+    _modalShownFor: 'g10-d01'
+  }
+}

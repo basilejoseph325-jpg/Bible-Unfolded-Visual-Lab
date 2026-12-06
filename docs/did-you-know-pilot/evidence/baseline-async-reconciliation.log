@@ -1,0 +1,20 @@
+CASE chromium 320 baseline correct 0
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
+    'bu-visual-lab-shared-standard-v1:__imported_regular_test_v1__': '1',
+    'bu-visual-lab-shared-standard-v1:bible-unfolded-genesis-adventure-v3860': '{"genesis_ep10":{"step":0,"complete":false,"solved":{"g10-d01":true},"revealed":{},"hints":{"g10-d01":0,"g10-d02":0,"g10-d03":0,"g10-d04":0,"g10-d05":0,"g10-d06":0,"g10-d07":0,"g10-d08":0,"g10-d09":0,"g10-d10":0},"work":{"g10-d01":[]}}}',
+    'bu-visual-lab-shared-standard-v1:bible-unfolded-genesis-adventure-v3860-recovery-v1': '{"genesis_ep10":{"step":0,"complete":false,"solved":{"g10-d01":true},"revealed":{},"hints":{"g10-d01":0,"g10-d02":0,"g10-d03":0,"g10-d04":0,"g10-d05":0,"g10-d06":0,"g10-d07":0,"g10-d08":0,"g10-d09":0,"g10-d10":0},"work":{"g10-d01":[]}}}',
+    'bu-visual-lab-shared-standard-v1:bible-unfolded-private-voice-pref-v381': '{"mode":"rotate","volume":65}',
++   'bu-visual-lab-shared-standard-v1:bible-unfolded-rewards-v17': '{"points":70,"coins":70,"earned":["story-genesis_ep10-g10-d01"],"spent":[],"purchases":[],"hints":{},"streak":1,"lastDay":"2026-12-05","lastPopup":"2026-12-05","rank":0,"equippedWheel":"classic","buNativeBoostState":{"version":1,"tokens":70,"sourceCoins":70,"inventory":{"fifty":0,"shield":0,"letter":0},"stars":1,"earnedSet":["story-genesis_ep10-g10-d01"],"granted":0}}',
++   'bu-visual-lab-shared-standard-v1:bible-unfolded-rewards-v17-recovery-v3811': '{"points":70,"coins":70,"earned":["story-genesis_ep10-g10-d01"],"spent":[],"purchases":[],"hints":{},"streak":1,"lastDay":"2026-12-05","lastPopup":"2026-12-05","rank":0,"equippedWheel":"classic","buNativeBoostState":{"version":1,"tokens":70,"sourceCoins":70,"inventory":{"fifty":0,"shield":0,"letter":0},"stars":1,"earnedSet":["story-genesis_ep10-g10-d01"],"granted":0}}',
+-   'bu-visual-lab-shared-standard-v1:bible-unfolded-rewards-v17': '{"points":70,"coins":70,"earned":["story-genesis_ep10-g10-d01"],"spent":[],"purchases":[],"hints":{},"streak":1,"lastDay":"2026-12-05","lastPopup":"2026-12-05","rank":0,"equippedWheel":"classic"}',
+-   'bu-visual-lab-shared-standard-v1:bible-unfolded-rewards-v17-recovery-v3811': '{"points":70,"coins":70,"earned":["story-genesis_ep10-g10-d01"],"spent":[],"purchases":[],"hints":{},"streak":1,"lastDay":"2026-12-05","lastPopup":"2026-12-05","rank":0,"equippedWheel":"classic"}',
+    'bu-visual-lab-shared-standard-v1:bible-unfolded-single-engine-v13': '{"chapterProgress":{"genesis":{"stage":0,"mode":"clue"},"eden":{"stage":0,"mode":"clue"},"cain":{"stage":0,"mode":"clue"},"noah":{"stage":0,"mode":"clue"},"babel":{"stage":0,"mode":"clue"},"abraham":{"stage":0,"mode":"clue"},"moses":{"stage":0,"mode":"clue"},"moses_midian":{"stage":0,"mode":"clue"},"moses_bush":{"stage":0,"mode":"clue"}},"activeBook":"genesis","mosesDone":false,"completedChapters":{"genesis":false,"eden":false,"cain":false,"noah":false,"babel":false,"abraham":false,"moses":false,"moses_midian":false,"moses_bush":false,"genesis_ep09":true}}',
+    'bu-visual-lab-shared-standard-v1:bible-unfolded-voice-pref-recovery-v3813': '{"mode":"rotate","volume":65}',
+    'bu-visual-lab-shared-standard-v1:bible-unfolded-wheel-ownership-v3825': '{"version":1,"owned":[]}',
+    'bu-visual-lab-shared-standard-v1:bible-unfolded-wheel-ownership-v3825-backup': '{"version":1,"owned":[]}',
+    'bu-visual-lab-shared-standard-v1:bu-platform-audio-preferences-v1': '{"music":true,"sfx":true,"musicVolume":42,"sfxVolume":20,"motion":true,"updated":1796514705671,"source":"main"}'
+
+    at /workspace/Bible-Unfolded-DidYouKnow/scripts/did-you-know/browser.cjs:41:10
