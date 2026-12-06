@@ -1,0 +1,20 @@
+[
+  {
+    "head": "3d1cf33cf5ff5562c740d3d584235d0acf51093a",
+    "job": 145879480516,
+    "result": "FAILED",
+    "cause": "Original Genesis13 genesis-only source allowlist rejected pilot files after its12 native puzzles passed. Exact pilot branch now invokes stronger pilot scope before all original cross-mode protected-file/art/navigation checks."
+  },
+  {
+    "head": "34d5495aa788dfc9a3f44a22485ac42522bd7515",
+    "job": 145880614669,
+    "result": "FAILED",
+    "cause": "Attempted workflow classification change conflicted with released grant workflow pin. Workflow restored byte-exact baseline; grant tests unchanged. Pilot classification now confined to Genesis13 QA adapter plus strict pilot scope, all gameplay checks continue."
+  },
+  {
+    "head": "cbfd665a45a51ca6781754c8f2e551402b596972",
+    "job": 145881503054,
+    "result": "FAILED",
+    "cause": "Test assumed the first source must scroll whenever whole body overflowed;430px Shibah firstsource was alreadyvisible while second was below. Finaltest tabs every source, checks eachinside nativebody+viewport, and asserts measuredscrollTop change when lastsource initiallyoffscreen. Finalexactheadbothviewjobs pass, no runtime/CSS changes."
+  }
+]
