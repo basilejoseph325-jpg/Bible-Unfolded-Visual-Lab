@@ -29,11 +29,12 @@ async function controls(p){for(const sel of ['.bu3863-close','.bu3863-dialog-don
   await controls(p);const settled=await stores(p),settledState=await state(p);
   if(expectedNote){
    const links=p.locator('.bu-story-dyk a');assert.equal(await p.locator('.bu-story-dyk-heading').textContent(),'Did you know?');assert.equal(await links.count(),id==='g10-d07'?2:1);
-   await p.locator('.bu3863-close').focus();await p.keyboard.press('Tab');assert(await links.first().evaluate(e=>e===document.activeElement),'Source reachable by native Tab order');
+   const scrollBefore=await p.locator('.bu3863-dialog-body').evaluate(e=>({top:e.scrollTop,overflow:e.scrollHeight>e.clientHeight+1}));await p.locator('.bu3863-close').focus();await p.keyboard.press('Tab');assert(await links.first().evaluate(e=>e===document.activeElement),'Source reachable by native Tab order');if(scrollBefore.overflow)assert(await p.locator('.bu3863-dialog-body').evaluate(e=>e.scrollTop>0),'Native focus must scroll overflowing explanation to its source');assert.equal(await p.evaluate(()=>scrollY),0,'Only parchment content scrolls');
    const linkRect=await links.first().boundingBox();assert(linkRect.width>50&&linkRect.y>=0&&linkRect.y+linkRect.height<=await p.evaluate(()=>innerHeight));
+   if(id==='g10-d06'&&!reveal)await p.screenshot({path:`work/did-you-know/${engine}-${width}-answer.png`,animations:'disabled'});
    await p.keyboard.press('Tab');if(id==='g10-d07')await p.keyboard.press('Tab');assert(await p.locator('.bu3863-dialog-done').evaluate(e=>e===document.activeElement));await p.keyboard.press('Tab');assert(await p.locator('.bu3863-close').evaluate(e=>e===document.activeElement),'Native focus trap retained');
    if(engine==='webkit'){await p.keyboard.press('Tab');await p.keyboard.press('PageUp');await p.keyboard.press('PageDown')}else{await p.locator('.bu3863-dialog-body').hover();await p.mouse.wheel(0,600)}await controls(p);assert.equal(await p.locator('.bu-story-dyk').count(),1);
-   if(id==='g10-d06'&&!reveal)await p.screenshot({path:`work/did-you-know/${engine}-${width}-answer.png`,animations:'disabled'});
+   
   }
   assert.deepEqual(await stores(p),settled,'Reading/scroll/focus must not write any save');assert.deepEqual(await state(p),settledState,'Reading must not change native state');
   // Existing Close + native Read explanation reopen: same actual answer content, no duplicate.

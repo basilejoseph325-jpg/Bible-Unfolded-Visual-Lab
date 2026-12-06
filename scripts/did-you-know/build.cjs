@@ -7,8 +7,8 @@ const expected=baseline.replace(anchor,'<script defer src="story-did-you-know-pi
 if(process.argv.includes('--write'))fs.writeFileSync('index.html',expected);else assert.equal(fs.readFileSync('index.html','utf8'),expected,'Only one bounded optional-module loader addition');
 console.log('PASS_DYK_BUILD no packed output edited');
 
-const workflow='.github/workflows/qa-genesis13-test-integration.yml';
-const previous=cp.execFileSync('git',['show',BASE+':'+workflow],{encoding:'utf8'});
-const route=") && 'cross-mode' || ''";assert.equal(previous.split(route).length,2);
-const routed=previous.replace(route," || github.head_ref == 'feature/test-did-you-know-five-notes-20261205' || github.ref_name == 'feature/test-did-you-know-five-notes-20261205'"+route);
-if(process.argv.includes('--write'))fs.writeFileSync(workflow,routed);else assert.equal(fs.readFileSync(workflow,'utf8'),routed,'Only exact pilot branch added to established cross-mode route; all existing checks retained');
+const boundary='scripts/qa_genesis13_integration_boundaries.cjs';
+const previous=cp.execFileSync('git',['show',BASE+':'+boundary],{encoding:'utf8'});
+const anchorBoundary='const crossMode=';assert.equal(previous.split(anchorBoundary).length,2);
+const routed=previous.replace(anchorBoundary,"const dykPilot=event.pull_request?.head?.ref==='feature/test-did-you-know-five-notes-20261205';\nif(dykPilot)require('./did-you-know/scope.cjs');\nconst crossMode=dykPilot||");
+if(process.argv.includes('--write'))fs.writeFileSync(boundary,routed);else assert.equal(fs.readFileSync(boundary,'utf8'),routed,'Only exact pilot classification; strict pilot scope plus all original Genesis gameplay checks retained');
