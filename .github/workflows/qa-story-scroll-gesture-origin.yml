@@ -1,0 +1,53 @@
+name: Story answer scroll gesture origin (no publication)
+on:
+  pull_request:
+    paths:
+      - 'story-adventure-discovery-scroll-v1.js'
+      - 'journey-progress-caption.js'
+      - 'scripts/qa_story_scroll_gesture_*.cjs'
+      - '.github/workflows/qa-story-scroll-gesture-origin.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native-input:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm install --prefix work --no-audit --no-fund playwright@1.65.1
+      - run: work/node_modules/.bin/playwright install --with-deps ${{ matrix.browser }}
+      - name: Start disposable local game
+        run: |
+          python3 -m http.server 8182 --bind 127.0.0.1 > /tmp/story-guard-http.log 2>&1 &
+          for attempt in $(seq 1 20); do
+            if curl --silent --fail http://127.0.0.1:8182/index.html -o /dev/null; then exit 0; fi
+            sleep 1
+          done
+          exit 1
+      - name: Syntax and event boundary
+        env:
+          NODE_PATH: '${{ github.workspace }}/work/node_modules'
+          BROWSERS: '${{ matrix.browser }}'
+        run: |
+          node --check story-adventure-discovery-scroll-v1.js
+          node --check journey-progress-caption.js
+          node scripts/qa_story_scroll_gesture_boundary.cjs
+      - name: Native wheel, wrong/reveal, rapid Next, reward and resume parity
+        env:
+          NODE_PATH: '${{ github.workspace }}/work/node_modules'
+          BROWSERS: '${{ matrix.browser }}'
+          STORY_EVIDENCE: 'work/story-gesture-${{ matrix.browser }}.json'
+        run: node scripts/qa_story_scroll_gesture_origin.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: 'story-gesture-${{ matrix.browser }}'
+          path: work/story-gesture-*.json

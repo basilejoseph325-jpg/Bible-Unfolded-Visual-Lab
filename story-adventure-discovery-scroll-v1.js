@@ -1,5 +1,5 @@
 /* VISUAL LAB ONLY — Story Adventure post-question discovery scroll V1.
- * Approved existing Daily Discovery V3 scroll and wax; presentation-only.
+ * Approved existing Daily Discovery V3 scroll and wax; native actions preserved.
  * Legacy Genesis/Exodus: #bu3864-modal-layer, only Next Discovery / Complete Chapter.
  * Later episodes: #bu3863-dialog-layer, only Next Discovery.
  * Other story modals (hints, story context, scripture, purchases) untouched.
@@ -7,6 +7,33 @@
 (()=>{'use strict';
   if(window.BU_STORY_DISCOVERY_SCROLL_V1)return;
   window.BU_STORY_DISCOVERY_SCROLL_V1=true;
+  // A solve may replace the wheel during pointerdown. Its later compatibility
+  // click must not activate a control which did not receive that pointerdown.
+  // Keep this boundary local to each post-answer scroll; no timing delay and no
+  // changes to native close/progression/reward handlers.
+  const control=target=>target?.closest?.('button,a[href],input,[role="button"]');
+  let gestureOrigin=null;
+  // Observe every new gesture so an outside pointerdown cannot leave a stale
+  // origin. These passive observers never alter input in any game mode.
+  document.addEventListener('pointerdown',event=>{
+    gestureOrigin=control(event.target);
+  },{capture:true,passive:true});
+  document.addEventListener('pointercancel',()=>{gestureOrigin=null;},
+    {capture:true,passive:true});
+  function guardGestureOrigin(layer){
+    layer.addEventListener('click',event=>{
+      const target=control(event.target);
+      if(!target||!layer.contains(target))return;
+      const started=gestureOrigin;
+      gestureOrigin=null;
+      // Keyboard, assistive and programmatic clicks have zero click count.
+      // WebKit can change pointer ID/type for a touch compatibility click, so
+      // use the actual starting control, not pointer IDs or a time threshold.
+      if(event.detail===0||started===target)return;
+      event.preventDefault();
+      event.stopImmediatePropagation();
+    },true);
+  }
   function enhance(layer){
     if(!layer||layer.nodeType!==1||layer.dataset.buStoryDiscoveryV1)return;
     const legacy=layer.id==='bu3864-modal-layer';
@@ -27,6 +54,7 @@
       next.textContent=label.replace(/\s*[→›➜]\s*$/u,'').trim();
       next.dataset.buStoryWaxV1='1';
     }
+    guardGestureOrigin(layer);
     layer.classList.add('bu-story-discovery-scroll');
     layer.dataset.buStoryDiscoveryV1='1';
   }
