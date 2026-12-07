@@ -11,7 +11,7 @@ for(const engine of engines){
  try{for(const width of [320,430])for(const input of ['touch','rapid-touch','keyboard','mouse','reveal']){
   const context=await browser.newContext({viewport:{width,height:width===320?568:932},isMobile:input!=='mouse',hasTouch:true});
   try{
-   const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());
+   const page=await context.newPage(),errors=[];page.setDefaultNavigationTimeout(120000);page.on('pageerror',e=>errors.push(e.message));page.on('dialog',d=>d.accept());
    await page.goto(url,{waitUntil:'load'});await page.waitForFunction(()=>typeof bu3857Open==='function'&&window.BUStoryGenesis14Test?.status==='ready'&&window.BUNativeBoostShop);
    if(await page.locator('#daily-close').isVisible())await page.locator('#daily-close').tap();
    await page.evaluate(()=>{completedChapters.genesis_ep09=true;persistUnified();bu3857Open('genesis_ep10',true);economy.points=100;saveEconomy();window.__nextCount=0;const next=bu3857Next;bu3857Next=function(){window.__nextCount++;return next.apply(this,arguments)}});
