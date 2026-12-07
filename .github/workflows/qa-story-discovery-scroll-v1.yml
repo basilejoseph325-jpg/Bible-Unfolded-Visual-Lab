@@ -36,7 +36,7 @@ jobs:
           assert 'daily-discovery-explanation-scroll-v3.webp' in css
           assert 'daily-explanation-wax-next-v2.svg' in css
           assert 'story-adventure-discovery-scroll-v1.css?v=20261106-story-answer-parchment-v1' in loader
-          assert 'story-adventure-discovery-scroll-v1.js?v=20261106-story-answer-parchment-v1' in loader
+          assert 'story-adventure-discovery-scroll-v1.js?v=20261206-gesture-origin-v1' in loader
           assert 'family-worship-picker-gallery-v3.js?v=20261106-cain-abel-v7' in loader
           print('PASS: original V3 parchment and wax images unchanged; isolated Story answer-only enhancer loaded')
           PY
