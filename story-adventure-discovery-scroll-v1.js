@@ -9,7 +9,7 @@
   window.BU_STORY_DISCOVERY_SCROLL_V1=true;
   // A solve may replace the wheel during pointerdown. Its later compatibility
   // click must not activate a control which did not receive that pointerdown.
-  // Keep this boundary local to each post-answer scroll; no timing delay and no
+  // Keep this boundary on Story result controls; no timing delay and no
   // changes to native close/progression/reward handlers.
   const control=target=>target?.closest?.('button,a[href],input,[role="button"]');
   let gestureOrigin=null;
@@ -20,18 +20,27 @@
   },{capture:true,passive:true});
   document.addEventListener('pointercancel',()=>{gestureOrigin=null;},
     {capture:true,passive:true});
+  function guardActivation(event,target){
+    const started=gestureOrigin;
+    gestureOrigin=null;
+    // Keyboard, assistive and programmatic clicks have zero click count.
+    // WebKit can change pointer ID/type for a touch compatibility click, so
+    // use the actual starting control, not pointer IDs or a time threshold.
+    if(event.detail===0||started===target)return;
+    event.preventDefault();
+    event.stopImmediatePropagation();
+  }
+  // Solve renders this native footer before the result dialog's next frame.
+  // Capture synchronously: waiting to discover the dialog leaves a click gap.
+  document.addEventListener('click',event=>{
+    const target=control(event.target);
+    if(target?.matches('#bu3857-screen .bu3863-footer #bu3857-continue')&&
+        target.closest('#bu3857-screen').hidden===false)guardActivation(event,target);
+  },true);
   function guardGestureOrigin(layer){
     layer.addEventListener('click',event=>{
       const target=control(event.target);
-      if(!target||!layer.contains(target))return;
-      const started=gestureOrigin;
-      gestureOrigin=null;
-      // Keyboard, assistive and programmatic clicks have zero click count.
-      // WebKit can change pointer ID/type for a touch compatibility click, so
-      // use the actual starting control, not pointer IDs or a time threshold.
-      if(event.detail===0||started===target)return;
-      event.preventDefault();
-      event.stopImmediatePropagation();
+      if(target&&layer.contains(target))guardActivation(event,target);
     },true);
   }
   function enhance(layer){
